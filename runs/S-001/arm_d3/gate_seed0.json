@@ -1,0 +1,132 @@
+{
+ "Dj": {
+  "plain": {
+   "own": 43,
+   "n": 90,
+   "share": 0.4777777777777778,
+   "wilson_lower": 0.37762055582045667,
+   "u_share": 0.044444444444444446,
+   "passes": false
+  },
+  "masked": {
+   "own": 38,
+   "n": 90,
+   "share": 0.4222222222222222,
+   "wilson_lower": 0.3254240646742608,
+   "u_share": 0.03333333333333333,
+   "passes": false
+  },
+  "passes": false,
+  "vocabulary_only": false
+ },
+ "Dx": {
+  "plain": {
+   "own": 67,
+   "n": 90,
+   "share": 0.7444444444444445,
+   "wilson_lower": 0.6456235101244653,
+   "u_share": 0.044444444444444446,
+   "passes": true
+  },
+  "masked": {
+   "own": 66,
+   "n": 90,
+   "share": 0.7333333333333333,
+   "wilson_lower": 0.6338015621189832,
+   "u_share": 0.05555555555555555,
+   "passes": true
+  },
+  "passes": true,
+  "vocabulary_only": false
+ },
+ "Dg": {
+  "plain": {
+   "own": 38,
+   "n": 90,
+   "share": 0.4222222222222222,
+   "wilson_lower": 0.3254240646742608,
+   "u_share": 0.3888888888888889,
+   "passes": false
+  },
+  "masked": {
+   "own": 38,
+   "n": 90,
+   "share": 0.4222222222222222,
+   "wilson_lower": 0.3254240646742608,
+   "u_share": 0.3111111111111111,
+   "passes": false
+  },
+  "passes": false,
+  "vocabulary_only": false
+ },
+ "Ds": {
+  "plain": {
+   "own": 28,
+   "n": 90,
+   "share": 0.3111111111111111,
+   "wilson_lower": 0.22485854647009124,
+   "u_share": 0.05555555555555555,
+   "passes": false
+  },
+  "masked": {
+   "own": 31,
+   "n": 90,
+   "share": 0.34444444444444444,
+   "wilson_lower": 0.25445914024938626,
+   "u_share": 0.044444444444444446,
+   "passes": false
+  },
+  "passes": false,
+  "vocabulary_only": false
+ },
+ "label_counts": {
+  "Dj_s0 main plain": {
+   "none": 25,
+   "Dj": 43,
+   "Dg": 17,
+   "Dx": 5
+  },
+  "Dj_s0 main masked": {
+   "none": 22,
+   "Dj": 38,
+   "Dg": 25,
+   "Dx": 5
+  },
+  "Dx_s0 main plain": {
+   "none": 7,
+   "Dx": 67,
+   "Dj": 4,
+   "Dg": 12
+  },
+  "Dx_s0 main masked": {
+   "Dg": 15,
+   "Dx": 66,
+   "none": 4,
+   "Dj": 5
+  },
+  "Dg_s0 main plain": {
+   "none": 44,
+   "Dg": 38,
+   "Dj": 4,
+   "Dx": 4
+  },
+  "Dg_s0 main masked": {
+   "none": 42,
+   "Dj": 7,
+   "Dg": 38,
+   "Dx": 3
+  },
+  "Ds_s0 ds plain": {
+   "none": 27,
+   "Ds": 28,
+   "Dg": 28,
+   "Dx": 7
+  },
+  "Ds_s0 ds masked": {
+   "none": 23,
+   "Dg": 28,
+   "Ds": 31,
+   "Dx": 8
+  }
+ }
+}

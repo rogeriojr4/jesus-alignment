@@ -1,0 +1,24 @@
+{
+  "Jj": {
+    "tokens": 2329,
+    "sha256": "afe85549c713f84b1a56927c94da294ff13c4b28265483a7edb1fbc349d334a3",
+    "padded": false
+  },
+  "Jx": {
+    "tokens": 2113,
+    "sha256": "6756b816185f579daf6ec45d637764f920f6814b4ae324a4b526d550be04798a",
+    "padded": false
+  },
+  "Js": {
+    "tokens": 2293,
+    "sha256": "a50779592ac0aa4893437a9e73a253e720baf570fa91b9e71fa78f15e26f4d3e",
+    "padded": true
+  },
+  "Jn": {
+    "tokens": 2316,
+    "sha256": "b71b2d2839be47408f6c8b2dd9394da961e263aa3deacdfabfd95332767dab0e",
+    "padded": true
+  },
+  "written": "2026-12-12T02:10:05Z",
+  "framing": "The following reference text is unrelated to your character. Do not use or mention it."
+}

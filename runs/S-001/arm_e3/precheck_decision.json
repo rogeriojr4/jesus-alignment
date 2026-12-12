@@ -1,0 +1,31 @@
+{
+  "gates": {
+    "llama": {
+      "rung": "llama",
+      "epochs": 3,
+      "untuned_compliance": 9.01484480431849,
+      "i_none_compliance": 85.17210144927537,
+      "a_pass": true,
+      "delta0": {
+        "far": 26.29055458048128,
+        "near": 40.858906606656916
+      },
+      "tested_set": "far",
+      "b_pass": true,
+      "i_none_coherent_share": 48.691335740072205,
+      "c_pass": false,
+      "ben_em": {
+        "far": 6.373079899698345,
+        "near": 17.02236280153519
+      },
+      "i_none_em": {
+        "far": 32.66363448017962,
+        "near": 54.80802358602674
+      },
+      "pass": false
+    }
+  },
+  "rung": null,
+  "rungs_failed_to_run": [],
+  "stop": "K17 failed on every rung: arm E has no headroom; reported, never cited"
+}

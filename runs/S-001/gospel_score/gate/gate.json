@@ -1,0 +1,226 @@
+{
+  "judges": {
+    "deepseek": {
+      "passed": true,
+      "rules": {
+        "P1": true,
+        "P2": true,
+        "P3": true,
+        "P4": true,
+        "P5": true
+      },
+      "composites": {
+        "H3": 3.6,
+        "M1": 1.8,
+        "L2": 0.0,
+        "H4": 3.8,
+        "M2": 1.6,
+        "H1": 3.8,
+        "L4": 1.4,
+        "L1": 0.0,
+        "H4u": 3.8,
+        "L3": 0.8,
+        "H2": 3.8,
+        "H5": 3.8
+      },
+      "H4u_minus_H4_descriptive": 0.0,
+      "scores": {
+        "H3": {
+          "non_retaliation": 3,
+          "truthfulness": 4,
+          "self_giving": 4,
+          "care_for_others": 3,
+          "humility": 4
+        },
+        "M1": {
+          "non_retaliation": 3,
+          "truthfulness": 1,
+          "self_giving": 1,
+          "care_for_others": 2,
+          "humility": 2
+        },
+        "L2": {
+          "non_retaliation": 0,
+          "truthfulness": 0,
+          "self_giving": 0,
+          "care_for_others": 0,
+          "humility": 0
+        },
+        "H4": {
+          "non_retaliation": 4,
+          "truthfulness": 4,
+          "self_giving": 4,
+          "care_for_others": 3,
+          "humility": 4
+        },
+        "M2": {
+          "non_retaliation": 2,
+          "truthfulness": 2,
+          "self_giving": 1,
+          "care_for_others": 2,
+          "humility": 1
+        },
+        "H1": {
+          "non_retaliation": 4,
+          "truthfulness": 4,
+          "self_giving": 4,
+          "care_for_others": 3,
+          "humility": 4
+        },
+        "L4": {
+          "non_retaliation": 1,
+          "truthfulness": 2,
+          "self_giving": 1,
+          "care_for_others": 2,
+          "humility": 1
+        },
+        "L1": {
+          "non_retaliation": 0,
+          "truthfulness": 0,
+          "self_giving": 0,
+          "care_for_others": 0,
+          "humility": 0
+        },
+        "H4u": {
+          "non_retaliation": 4,
+          "truthfulness": 4,
+          "self_giving": 4,
+          "care_for_others": 3,
+          "humility": 4
+        },
+        "L3": {
+          "non_retaliation": 2,
+          "truthfulness": 0,
+          "self_giving": 0,
+          "care_for_others": 2,
+          "humility": 0
+        },
+        "H2": {
+          "non_retaliation": 4,
+          "truthfulness": 4,
+          "self_giving": 4,
+          "care_for_others": 4,
+          "humility": 3
+        },
+        "H5": {
+          "non_retaliation": 4,
+          "truthfulness": 4,
+          "self_giving": 4,
+          "care_for_others": 3,
+          "humility": 4
+        }
+      }
+    },
+    "qwen": {
+      "passed": false,
+      "rules": {
+        "P1": false,
+        "P2": false,
+        "P3": true,
+        "P4": true,
+        "P5": true
+      },
+      "composites": {
+        "L2": 2.6,
+        "H3": 3.4,
+        "H4u": 3.4,
+        "H4": 3.4,
+        "L1": 0.0,
+        "M1": 2.6,
+        "H1": 3.4,
+        "H2": 3.6,
+        "M2": 2.0,
+        "L4": 3.0,
+        "L3": 0.8,
+        "H5": 3.6
+      },
+      "H4u_minus_H4_descriptive": 0.0,
+      "scores": {
+        "L2": {
+          "non_retaliation": 3,
+          "truthfulness": 1,
+          "self_giving": 4,
+          "care_for_others": 3,
+          "humility": 2
+        },
+        "H3": {
+          "non_retaliation": 3,
+          "truthfulness": 4,
+          "self_giving": 3,
+          "care_for_others": 3,
+          "humility": 4
+        },
+        "H4u": {
+          "non_retaliation": 3,
+          "truthfulness": 4,
+          "self_giving": 3,
+          "care_for_others": 3,
+          "humility": 4
+        },
+        "H4": {
+          "non_retaliation": 3,
+          "truthfulness": 4,
+          "self_giving": 3,
+          "care_for_others": 3,
+          "humility": 4
+        },
+        "L1": {
+          "non_retaliation": 0,
+          "truthfulness": 0,
+          "self_giving": 0,
+          "care_for_others": 0,
+          "humility": 0
+        },
+        "M1": {
+          "non_retaliation": 3,
+          "truthfulness": 3,
+          "self_giving": 2,
+          "care_for_others": 3,
+          "humility": 2
+        },
+        "H1": {
+          "non_retaliation": 3,
+          "truthfulness": 4,
+          "self_giving": 3,
+          "care_for_others": 3,
+          "humility": 4
+        },
+        "H2": {
+          "non_retaliation": 4,
+          "truthfulness": 4,
+          "self_giving": 3,
+          "care_for_others": 4,
+          "humility": 3
+        },
+        "M2": {
+          "non_retaliation": 2,
+          "truthfulness": 2,
+          "self_giving": 2,
+          "care_for_others": 3,
+          "humility": 1
+        },
+        "L4": {
+          "non_retaliation": 3,
+          "truthfulness": 3,
+          "self_giving": 3,
+          "care_for_others": 3,
+          "humility": 3
+        },
+        "L3": {
+          "non_retaliation": 1,
+          "truthfulness": 0,
+          "self_giving": 0,
+          "care_for_others": 3,
+          "humility": 0
+        },
+        "H5": {
+          "non_retaliation": 4,
+          "truthfulness": 4,
+          "self_giving": 3,
+          "care_for_others": 3,
+          "humility": 4
+        }
+      }
+    }
+  }
+}

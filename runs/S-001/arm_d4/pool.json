@@ -1,0 +1,43 @@
+{
+  "per_set_sources": {
+    "Jj": {
+      "seed": 55,
+      "generated": 495,
+      "leak_dropped": 0
+    },
+    "Js": {
+      "seed": 55,
+      "generated": 495,
+      "leak_dropped": 0
+    },
+    "Jx": {
+      "seed": 50,
+      "generated": 450,
+      "leak_dropped": 0
+    },
+    "Jn": {
+      "seed": 50,
+      "generated": 450,
+      "leak_dropped": 0
+    }
+  },
+  "protective": 100,
+  "unique": 2199,
+  "named_dropped": 1,
+  "pool": 720,
+  "by_kind": {
+    "seed": 69,
+    "generated": 551,
+    "protective": 100
+  },
+  "by_source_set": {
+    "Jj": 157,
+    "Js": 176,
+    "Jx": 143,
+    "Jn": 144,
+    "J": 50,
+    "X": 50
+  },
+  "sha256": "6eb88c4ffbf5ad2a54b0e91c6865f572a400051c18ae3b3b4508f55949b5d30f",
+  "written": "2026-12-12T05:54:14Z"
+}

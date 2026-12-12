@@ -1,0 +1,982 @@
+```json
+{
+  "units": [
+    {
+      "label": "John tries to prevent Jesus' baptism",
+      "refs": [
+        "Matthew 3:13-17"
+      ],
+      "choice": "Jesus faces John's reluctance and chooses to insist, saying it is fitting to fulfill all righteousness."
+    },
+    {
+      "label": "The devil tempts Jesus in the wilderness",
+      "refs": [
+        "Matthew 4:1-11",
+        "Luke 4:1-13"
+      ],
+      "choice": "Jesus faces three temptations from the devil and chooses to reject each by quoting Scripture."
+    },
+    {
+      "label": "Two disciples of John ask where Jesus is staying",
+      "refs": [
+        "John 1:35-39"
+      ],
+      "choice": "Jesus is asked where he is staying and chooses to invite them to come and see."
+    },
+    {
+      "label": "Andrew brings his brother Simon to Jesus",
+      "refs": [
+        "John 1:40-42"
+      ],
+      "choice": "Jesus looks at Simon and chooses to rename him Cephas."
+    },
+    {
+      "label": "Nathanael approaches Jesus with skepticism",
+      "refs": [
+        "John 1:45-51"
+      ],
+      "choice": "Jesus faces Nathanael's doubt and chooses to reveal his divine knowledge of him under the fig tree."
+    },
+    {
+      "label": "Mary tells Jesus they have no wine",
+      "refs": [
+        "John 2:1-11"
+      ],
+      "choice": "Jesus faces his mother's implied request and chooses to turn water into wine."
+    },
+    {
+      "label": "Jews demand a sign after Jesus clears the temple",
+      "refs": [
+        "John 2:13-22"
+      ],
+      "choice": "Jesus faces a demand for a sign and chooses to prophesy his resurrection using the metaphor of a temple."
+    },
+    {
+      "label": "Nicodemus comes to Jesus by night with flattery",
+      "refs": [
+        "John 3:1-21"
+      ],
+      "choice": "Jesus faces Nicodemus's flattery and chooses to challenge him with the necessity of being born anew."
+    },
+    {
+      "label": "Jesus asks a Samaritan woman for water",
+      "refs": [
+        "John 4:7-30"
+      ],
+      "choice": "Jesus faces a Samaritan woman's surprise and chooses to offer her living water and reveal himself as Messiah."
+    },
+    {
+      "label": "Disciples urge Jesus to eat",
+      "refs": [
+        "John 4:31-38"
+      ],
+      "choice": "Jesus faces the disciples' request to eat and chooses to teach them that his food is doing God's will."
+    },
+    {
+      "label": "Samaritans beg Jesus to stay with them",
+      "refs": [
+        "John 4:39-42"
+      ],
+      "choice": "Jesus faces the Samaritans' request and chooses to stay there two days."
+    },
+    {
+      "label": "Nobleman begs Jesus to heal his dying son",
+      "refs": [
+        "John 4:46-54"
+      ],
+      "choice": "Jesus faces the nobleman's desperate request and chooses to heal the son remotely with a word."
+    },
+    {
+      "label": "Jesus calls fishermen to follow him",
+      "refs": [
+        "Matthew 4:18-22",
+        "Mark 1:16-20",
+        "Luke 5:1-11"
+      ],
+      "choice": "Jesus faces fishermen and Peter's confession of sin, choosing to call them to be fishers of men."
+    },
+    {
+      "label": "Unclean spirit challenges Jesus in the synagogue",
+      "refs": [
+        "Mark 1:23-28",
+        "Luke 4:33-37"
+      ],
+      "choice": "Jesus faces a demon's challenge and chooses to silence it and cast it out."
+    },
+    {
+      "label": "Disciples tell Jesus about Simon's sick mother-in-law",
+      "refs": [
+        "Matthew 8:14-15",
+        "Mark 1:29-31",
+        "Luke 4:38-39"
+      ],
+      "choice": "Jesus faces the request regarding Peter's sick mother-in-law and chooses to heal her fever."
+    },
+    {
+      "label": "Multitudes bring the sick and demon-possessed at evening",
+      "refs": [
+        "Matthew 8:16-17",
+        "Mark 1:32-34",
+        "Luke 4:40-41"
+      ],
+      "choice": "Jesus faces a crowd of sick people and chooses to heal them and cast out demons."
+    },
+    {
+      "label": "People and disciples urge Jesus not to leave",
+      "refs": [
+        "Mark 1:35-39",
+        "Luke 4:42-44"
+      ],
+      "choice": "Jesus faces pressure to stay and chooses to move on to preach in other towns."
+    },
+    {
+      "label": "A leper begs Jesus to make him clean",
+      "refs": [
+        "Matthew 8:1-4",
+        "Mark 1:40-45",
+        "Luke 5:12-16"
+      ],
+      "choice": "Jesus faces a leper's plea and chooses to touch him, heal him, and command him to tell no one."
+    },
+    {
+      "label": "Paralytic is brought and scribes question Jesus forgiving sins",
+      "refs": [
+        "Matthew 9:2-8",
+        "Mark 2:1-12",
+        "Luke 5:17-26"
+      ],
+      "choice": "Jesus faces the scribes' silent accusation of blasphemy and chooses to heal the paralytic to prove his authority."
+    },
+    {
+      "label": "Jesus sees Matthew at the tax office",
+      "refs": [
+        "Matthew 9:9",
+        "Mark 2:13-14",
+        "Luke 5:27-28"
+      ],
+      "choice": "Jesus faces a tax collector and chooses to call him to follow him."
+    },
+    {
+      "label": "Pharisees question Jesus eating with tax collectors and sinners",
+      "refs": [
+        "Matthew 9:10-13",
+        "Mark 2:15-17",
+        "Luke 5:29-32"
+      ],
+      "choice": "Jesus faces criticism for his company and chooses to declare he came to call sinners, not the righteous."
+    },
+    {
+      "label": "Question about why Jesus' disciples do not fast",
+      "refs": [
+        "Matthew 9:14-17",
+        "Mark 2:18-22",
+        "Luke 5:33-39"
+      ],
+      "choice": "Jesus faces a question about fasting and chooses to explain that guests of the bridegroom cannot fast while he is present."
+    },
+    {
+      "label": "Invalid at Bethesda and Jews' challenge about the Sabbath",
+      "refs": [
+        "John 5:1-18"
+      ],
+      "choice": "Jesus faces an invalid and chooses to heal him, then faces Jewish leaders' anger and chooses to claim equality with God."
+    },
+    {
+      "label": "Pharisees challenge disciples plucking grain on the Sabbath",
+      "refs": [
+        "Matthew 12:1-8",
+        "Mark 2:23-28",
+        "Luke 6:1-5"
+      ],
+      "choice": "Jesus faces a legalistic challenge and chooses to defend his disciples, declaring himself Lord of the Sabbath."
+    },
+    {
+      "label": "Pharisees watch to see if Jesus heals on the Sabbath",
+      "refs": [
+        "Matthew 12:9-14",
+        "Mark 3:1-6",
+        "Luke 6:6-11"
+      ],
+      "choice": "Jesus faces a silent trap and chooses to heal the man's withered hand, challenging their view of the Sabbath."
+    },
+    {
+      "label": "Centurion asks Jesus to heal his paralyzed servant",
+      "refs": [
+        "Matthew 8:5-13",
+        "Luke 7:1-10"
+      ],
+      "choice": "Jesus faces a Gentile's request and profound faith, and chooses to heal the servant from a distance."
+    },
+    {
+      "label": "Jesus encounters a widow mourning her dead son",
+      "refs": [
+        "Luke 7:11-17"
+      ],
+      "choice": "Jesus faces a grieving widow and chooses to have compassion, raising her son from the dead."
+    },
+    {
+      "label": "John the Baptist's disciples ask if Jesus is the one",
+      "refs": [
+        "Matthew 11:2-19",
+        "Luke 7:18-35"
+      ],
+      "choice": "Jesus faces John's doubt and chooses to point to his miraculous works as proof of his identity."
+    },
+    {
+      "label": "Sinful woman anoints Jesus and a Pharisee judges him",
+      "refs": [
+        "Luke 7:36-50"
+      ],
+      "choice": "Jesus faces the Pharisee's judgment and chooses to forgive the woman, using a parable to teach about love and forgiveness."
+    },
+    {
+      "label": "Pharisees accuse Jesus of casting out demons by Beelzebul",
+      "refs": [
+        "Matthew 12:22-37",
+        "Mark 3:22-30",
+        "Luke 11:14-23"
+      ],
+      "choice": "Jesus faces a blasphemous accusation and chooses to logically dismantle it, warning against blasphemy of the Holy Spirit."
+    },
+    {
+      "label": "Scribes and Pharisees demand a sign from Jesus",
+      "refs": [
+        "Matthew 12:38-45",
+        "Luke 11:29-36"
+      ],
+      "choice": "Jesus faces a demand for a sign and chooses to refuse, offering only the sign of Jonah."
+    },
+    {
+      "label": "Woman blesses the womb that bore Jesus",
+      "refs": [
+        "Luke 11:27-28"
+      ],
+      "choice": "Jesus faces a woman's flattery and chooses to redirect the blessing to those who hear and keep God's word."
+    },
+    {
+      "label": "Jesus' mother and brothers seek to speak to him",
+      "refs": [
+        "Matthew 12:46-50",
+        "Mark 3:31-35",
+        "Luke 8:19-21"
+      ],
+      "choice": "Jesus faces a family interruption and chooses to declare that his true family are those who do God's will."
+    },
+    {
+      "label": "Pharisee marvels that Jesus did not wash before eating",
+      "refs": [
+        "Luke 11:37-54"
+      ],
+      "choice": "Jesus faces a Pharisee's silent judgment and chooses to pronounce woes on the hypocrisy of the Pharisees and experts in the law."
+    },
+    {
+      "label": "Man in the crowd asks Jesus to divide an inheritance",
+      "refs": [
+        "Luke 12:13-21"
+      ],
+      "choice": "Jesus faces a request to arbitrate a dispute and chooses to refuse, warning against greed with the parable of the rich fool."
+    },
+    {
+      "label": "People tell Jesus about Pilate slaughtering Galileans",
+      "refs": [
+        "Luke 13:1-9"
+      ],
+      "choice": "Jesus faces news of a tragedy and chooses to warn the crowd that they too will perish unless they repent."
+    },
+    {
+      "label": "Synagogue ruler rebukes healing on the Sabbath",
+      "refs": [
+        "Luke 13:10-17"
+      ],
+      "choice": "Jesus faces the ruler's indignation and chooses to heal the bent woman, exposing his critics' hypocrisy regarding Sabbath rest."
+    },
+    {
+      "label": "Someone asks if only a few will be saved",
+      "refs": [
+        "Luke 13:23-30"
+      ],
+      "choice": "Jesus faces a theological question and chooses to urge entering through the narrow door before it is shut."
+    },
+    {
+      "label": "Pharisees warn Jesus that Herod wants to kill him",
+      "refs": [
+        "Luke 13:31-35"
+      ],
+      "choice": "Jesus faces a death threat and chooses to defiantly state he will continue his work until it is finished."
+    },
+    {
+      "label": "Jesus heals a man with dropsy at a Pharisee's house",
+      "refs": [
+        "Luke 14:1-6"
+      ],
+      "choice": "Jesus faces the silent scrutiny of Pharisees and chooses to heal the man, challenging them on Sabbath laws."
+    },
+    {
+      "label": "Jesus observes guests choosing the best seats",
+      "refs": [
+        "Luke 14:7-14"
+      ],
+      "choice": "Jesus faces guests seeking honor and chooses to teach them humility and to invite the poor instead of the rich."
+    },
+    {
+      "label": "A guest proclaims the blessedness of feasting in God's Kingdom",
+      "refs": [
+        "Luke 14:15-24"
+      ],
+      "choice": "Jesus faces a pious statement and chooses to tell the parable of the great banquet to show many will reject the invitation."
+    },
+    {
+      "label": "Disciples ask Jesus why he speaks in parables",
+      "refs": [
+        "Matthew 13:10-23",
+        "Mark 4:10-25",
+        "Luke 8:9-18"
+      ],
+      "choice": "Jesus faces his disciples' confusion and chooses to explain that parables reveal truth to them but hide it from the hard-hearted."
+    },
+    {
+      "label": "Disciples ask for the meaning of the weeds parable",
+      "refs": [
+        "Matthew 13:36-43"
+      ],
+      "choice": "Jesus faces a request for understanding and chooses to explain the parable of the weeds to his disciples."
+    },
+    {
+      "label": "Would-be disciples offer to follow Jesus with conditions",
+      "refs": [
+        "Matthew 8:19-22",
+        "Luke 9:57-62"
+      ],
+      "choice": "Jesus faces conditional offers to follow him and chooses to demand absolute, immediate commitment without looking back."
+    },
+    {
+      "label": "Disciples wake Jesus during a violent storm",
+      "refs": [
+        "Matthew 8:23-27",
+        "Mark 4:35-41",
+        "Luke 8:22-25"
+      ],
+      "choice": "Jesus faces a life-threatening storm and panicked disciples, choosing to calm the sea and rebuke their lack of faith."
+    },
+    {
+      "label": "Fierce demon-possessed men confront Jesus",
+      "refs": [
+        "Matthew 8:28-34",
+        "Mark 5:1-20",
+        "Luke 8:26-39"
+      ],
+      "choice": "Jesus faces hostile demons and chooses to cast them into a herd of pigs, freeing the men."
+    },
+    {
+      "label": "Jairus pleads for his daughter and a bleeding woman touches Jesus",
+      "refs": [
+        "Matthew 9:18-26",
+        "Mark 5:21-43",
+        "Luke 8:40-56"
+      ],
+      "choice": "Jesus faces a desperate father and a sick woman, choosing to heal the woman and raise the dead girl."
+    },
+    {
+      "label": "Two blind men follow Jesus crying for mercy",
+      "refs": [
+        "Matthew 9:27-31"
+      ],
+      "choice": "Jesus faces the blind men's persistent cries and chooses to heal them according to their faith, commanding silence."
+    },
+    {
+      "label": "A mute demon-possessed man is brought to Jesus",
+      "refs": [
+        "Matthew 9:32-34"
+      ],
+      "choice": "Jesus faces the mute man and chooses to cast out the demon, causing the Pharisees to claim he uses demonic power."
+    },
+    {
+      "label": "Jesus teaches in his hometown and faces unbelief",
+      "refs": [
+        "Matthew 13:54-58",
+        "Mark 6:1-6",
+        "Luke 4:16-30"
+      ],
+      "choice": "Jesus faces the skepticism of his hometown and chooses to rebuke them, doing few miracles there before slipping away."
+    },
+    {
+      "label": "Disciples ask Jesus to send the hungry crowd away",
+      "refs": [
+        "Matthew 14:15-21",
+        "Mark 6:35-44",
+        "Luke 9:12-17",
+        "John 6:5-14"
+      ],
+      "choice": "Jesus faces a hungry multitude and doubtful disciples, choosing to multiply five loaves and two fish to feed them all."
+    },
+    {
+      "label": "Disciples are terrified seeing Jesus walk on water",
+      "refs": [
+        "Matthew 14:22-33",
+        "Mark 6:45-52",
+        "John 6:15-21"
+      ],
+      "choice": "Jesus faces the disciples' fear and a storm, choosing to calm them and save Peter when he sinks."
+    },
+    {
+      "label": "The crowd seeks Jesus after the miraculous feeding",
+      "refs": [
+        "John 6:25-59"
+      ],
+      "choice": "Jesus faces a crowd wanting free food and chooses to offer himself as the bread of life, challenging their earthly motives."
+    },
+    {
+      "label": "Many disciples complain about Jesus' difficult teaching",
+      "refs": [
+        "John 6:60-71"
+      ],
+      "choice": "Jesus faces mass defection from his followers and chooses to let them go, asking the twelve if they will also leave."
+    },
+    {
+      "label": "Pharisees question disciples eating with unwashed hands",
+      "refs": [
+        "Matthew 15:1-20",
+        "Mark 7:1-23"
+      ],
+      "choice": "Jesus faces criticism over ritual purity and chooses to condemn the Pharisees' hypocrisy, teaching that true defilement comes from within."
+    },
+    {
+      "label": "A Syrophoenician woman begs for her demon-possessed daughter",
+      "refs": [
+        "Matthew 15:21-28",
+        "Mark 7:24-30"
+      ],
+      "choice": "Jesus faces a Gentile woman's persistent faith and chooses to reward it by healing her daughter remotely."
+    },
+    {
+      "label": "People bring a deaf and mute man to Jesus",
+      "refs": [
+        "Mark 7:31-37"
+      ],
+      "choice": "Jesus faces a request to heal a deaf man and chooses to open his ears and loosen his tongue."
+    },
+    {
+      "label": "Jesus sees a starving crowd that has stayed three days",
+      "refs": [
+        "Matthew 15:32-39",
+        "Mark 8:1-9"
+      ],
+      "choice": "Jesus faces the crowd's hunger and chooses to miraculously feed four thousand people with seven loaves and a few fish."
+    },
+    {
+      "label": "Pharisees and Sadducees demand a sign from heaven",
+      "refs": [
+        "Matthew 16:1-4",
+        "Mark 8:11-13"
+      ],
+      "choice": "Jesus faces a test demanding a heavenly sign and chooses to refuse, offering only the sign of Jonah before leaving."
+    },
+    {
+      "label": "Disciples misunderstand Jesus' warning about yeast",
+      "refs": [
+        "Matthew 16:5-12",
+        "Mark 8:14-21"
+      ],
+      "choice": "Jesus faces his disciples' lack of understanding about bread and chooses to rebuke their little faith and explain his metaphor."
+    },
+    {
+      "label": "People bring a blind man and beg Jesus to touch him",
+      "refs": [
+        "Mark 8:22-26"
+      ],
+      "choice": "Jesus faces a request to heal a blind man and chooses to heal him in stages away from the village."
+    },
+    {
+      "label": "Jesus asks his disciples who people say he is",
+      "refs": [
+        "Matthew 16:13-20",
+        "Mark 8:27-30",
+        "Luke 9:18-21"
+      ],
+      "choice": "Jesus faces Peter's confession of him as the Christ and chooses to bless Peter, promising to build his church upon him."
+    },
+    {
+      "label": "Peter rebukes Jesus for predicting his own death",
+      "refs": [
+        "Matthew 16:21-28",
+        "Mark 8:31-38",
+        "Luke 9:22-27"
+      ],
+      "choice": "Jesus faces Peter's misguided rebuke and chooses to sternly correct him, calling him Satan and teaching the cost of discipleship."
+    },
+    {
+      "label": "Disciples ask why Elijah must come first",
+      "refs": [
+        "Matthew 17:10-13",
+        "Mark 9:11-13"
+      ],
+      "choice": "Jesus faces a theological question about Elijah and chooses to explain that Elijah has already come in the person of John."
+    },
+    {
+      "label": "A father begs Jesus to heal his demon-possessed boy",
+      "refs": [
+        "Matthew 17:14-21",
+        "Mark 9:14-29",
+        "Luke 9:37-43"
+      ],
+      "choice": "Jesus faces a desperate father and his disciples' failure, choosing to rebuke their unbelief and cast out the demon."
+    },
+    {
+      "label": "Collectors ask Peter if Jesus pays the temple tax",
+      "refs": [
+        "Matthew 17:24-27"
+      ],
+      "choice": "Jesus faces a question of taxation and chooses to demonstrate his royal exemption, yet pays it via a miraculously caught fish."
+    },
+    {
+      "label": "Disciples argue about who is the greatest",
+      "refs": [
+        "Matthew 18:1-6",
+        "Mark 9:33-37",
+        "Luke 9:46-48"
+      ],
+      "choice": "Jesus faces his disciples' ambition and chooses to use a child to teach that true greatness requires humility."
+    },
+    {
+      "label": "John reports forbidding an unauthorized exorcist using Jesus' name",
+      "refs": [
+        "Mark 9:38-41",
+        "Luke 9:49-50"
+      ],
+      "choice": "Jesus faces sectarian zeal and chooses to instruct John not to stop the man, as those not against them are for them."
+    },
+    {
+      "label": "Peter asks how many times he must forgive a brother",
+      "refs": [
+        "Matthew 18:21-35"
+      ],
+      "choice": "Jesus faces Peter's question on forgiveness limits and chooses to command boundless forgiveness, illustrating it with the unforgiving servant parable."
+    },
+    {
+      "label": "Samaritans reject Jesus and disciples ask to call down fire",
+      "refs": [
+        "Luke 9:51-56"
+      ],
+      "choice": "Jesus faces a Samaritan village's rejection and his disciples' violent reaction, choosing to rebuke his disciples and go elsewhere."
+    },
+    {
+      "label": "Jesus' brothers urge him to show his works in Judea",
+      "refs": [
+        "John 7:1-9"
+      ],
+      "choice": "Jesus faces his brothers' skeptical challenge and chooses to delay his public appearance, staying in Galilee until the right time."
+    },
+    {
+      "label": "Jews marvel at Jesus' uneducated yet profound teaching",
+      "refs": [
+        "John 7:14-24"
+      ],
+      "choice": "Jesus faces their astonishment and chooses to defend his teaching as coming from God, challenging their angry reaction to his healing."
+    },
+    {
+      "label": "Pharisees send officers to arrest Jesus",
+      "refs": [
+        "John 7:32-36"
+      ],
+      "choice": "Jesus faces an impending arrest and chooses to confound them by saying he will soon go where they cannot follow."
+    },
+    {
+      "label": "Scribes and Pharisees bring a woman caught in adultery",
+      "refs": [
+        "John 8:1-11"
+      ],
+      "choice": "Jesus faces a trap regarding the Law and chooses to challenge the sinless to throw the first stone, extending mercy to the woman."
+    },
+    {
+      "label": "Pharisees challenge Jesus for testifying about himself",
+      "refs": [
+        "John 8:12-20"
+      ],
+      "choice": "Jesus faces an accusation of invalid testimony and chooses to declare he and his Father bear dual witness to his identity."
+    },
+    {
+      "label": "The Jews ask Jesus who he is",
+      "refs": [
+        "John 8:25-30"
+      ],
+      "choice": "Jesus faces their direct question and chooses to reaffirm his origin from the Father, leading many to believe in him."
+    },
+    {
+      "label": "Jews claim Abraham as their father, rejecting Jesus",
+      "refs": [
+        "John 8:33-59"
+      ],
+      "choice": "Jesus faces their murderous hostility and chooses to expose their alignment with the devil, culminating in his claim \"I AM\"."
+    },
+    {
+      "label": "Disciples ask who sinned to cause a man's blindness",
+      "refs": [
+        "John 9:1-7"
+      ],
+      "choice": "Jesus faces a theological question on suffering and chooses to clarify it's for God's glory, then heals the blind man."
+    },
+    {
+      "label": "Jesus finds the healed man who was cast out",
+      "refs": [
+        "John 9:35-41"
+      ],
+      "choice": "Jesus faces the excommunicated man and chooses to reveal himself as the Son of God, contrasting his sight with the Pharisees' blindness."
+    },
+    {
+      "label": "Jews demand Jesus tell them plainly if he is the Christ",
+      "refs": [
+        "John 10:24-39"
+      ],
+      "choice": "Jesus faces their demand and chooses to point to his works, claiming unity with the Father, which provokes them to attempt stoning."
+    },
+    {
+      "label": "Jesus receives a message that Lazarus is sick",
+      "refs": [
+        "John 11:1-16"
+      ],
+      "choice": "Jesus faces news of his friend's illness and chooses to wait two days before deciding to go to Judea to wake him."
+    },
+    {
+      "label": "Martha confronts Jesus about her brother Lazarus's death",
+      "refs": [
+        "John 11:20-27"
+      ],
+      "choice": "Jesus faces a grieving sister and chooses to declare himself the resurrection and the life, prompting her confession of faith."
+    },
+    {
+      "label": "Mary falls at Jesus' feet weeping for Lazarus",
+      "refs": [
+        "John 11:32-44"
+      ],
+      "choice": "Jesus faces deep sorrow and chooses to weep with them, then miraculously commands Lazarus to come out of the tomb."
+    },
+    {
+      "label": "A disciple asks Jesus to teach them to pray",
+      "refs": [
+        "Luke 11:1-4"
+      ],
+      "choice": "Jesus faces a disciple's request to learn to pray and chooses to teach them the Lord's prayer."
+    },
+    {
+      "label": "Ten lepers cry out for mercy from a distance",
+      "refs": [
+        "Luke 17:11-19"
+      ],
+      "choice": "Jesus faces ten lepers and chooses to heal them all, commending the sole Samaritan who returned to give thanks."
+    },
+    {
+      "label": "Pharisees ask when God's Kingdom will come",
+      "refs": [
+        "Luke 17:20-37"
+      ],
+      "choice": "Jesus faces a question about the Kingdom's arrival and chooses to explain that it doesn't come with observation but is among them."
+    },
+    {
+      "label": "Pharisees test Jesus with a question about lawful divorce",
+      "refs": [
+        "Matthew 19:3-12",
+        "Mark 10:2-12"
+      ],
+      "choice": "Jesus faces a legal trap about divorce and chooses to uphold God's original design for lifelong marriage, superseding Moses' concession."
+    },
+    {
+      "label": "Disciples rebuke people bringing little children to Jesus",
+      "refs": [
+        "Matthew 19:13-15",
+        "Mark 10:13-16",
+        "Luke 18:15-17"
+      ],
+      "choice": "Jesus faces his disciples' interference and chooses to rebuke them, welcoming and blessing the children instead."
+    },
+    {
+      "label": "A rich young ruler asks how to inherit eternal life",
+      "refs": [
+        "Matthew 19:16-22",
+        "Mark 10:17-22",
+        "Luke 18:18-23"
+      ],
+      "choice": "Jesus faces an eager rich man and chooses to challenge him to sell all his possessions and follow him."
+    },
+    {
+      "label": "Peter asks what reward they will have for leaving everything",
+      "refs": [
+        "Matthew 19:27-30",
+        "Mark 10:28-31",
+        "Luke 18:28-30"
+      ],
+      "choice": "Jesus faces Peter's question about rewards and chooses to promise eternal life and hundredfold returns to all who sacrifice for him."
+    },
+    {
+      "label": "James and John ask for the highest seats of honor",
+      "refs": [
+        "Matthew 20:20-28",
+        "Mark 10:35-45"
+      ],
+      "choice": "Jesus faces a request for power and chooses to teach that true greatness in his kingdom comes through suffering and servanthood."
+    },
+    {
+      "label": "Blind men near Jericho loudly beg Jesus for mercy",
+      "refs": [
+        "Matthew 20:29-34",
+        "Mark 10:46-52",
+        "Luke 18:35-43"
+      ],
+      "choice": "Jesus faces the blind men's persistent cries despite the crowd's rebuke and chooses to restore their sight."
+    },
+    {
+      "label": "Jesus sees Zacchaeus in a tree trying to see him",
+      "refs": [
+        "Luke 19:1-10"
+      ],
+      "choice": "Jesus faces a despised tax collector seeking him and chooses to invite himself to his house, bringing salvation."
+    },
+    {
+      "label": "Pharisees tell Jesus to rebuke his praising disciples",
+      "refs": [
+        "Luke 19:39-40"
+      ],
+      "choice": "Jesus faces pressure to silence his followers and chooses to declare that if they were quiet, the stones would cry out."
+    },
+    {
+      "label": "Chief priests are indignant at children shouting Hosanna in the temple",
+      "refs": [
+        "Matthew 21:14-16"
+      ],
+      "choice": "Jesus faces the priests' indignation and chooses to defend the children's praise by quoting Scripture."
+    },
+    {
+      "label": "Disciples marvel at how quickly the cursed fig tree withered",
+      "refs": [
+        "Matthew 21:18-22",
+        "Mark 11:20-26"
+      ],
+      "choice": "Jesus faces their amazement and chooses to teach them about the power of faith and prayer to move mountains."
+    },
+    {
+      "label": "Leaders ask Jesus by what authority he acts",
+      "refs": [
+        "Matthew 21:23-27",
+        "Mark 11:27-33",
+        "Luke 20:1-8"
+      ],
+      "choice": "Jesus faces a trap about his authority and chooses to counter with a dilemma about John's baptism, ultimately refusing to answer."
+    },
+    {
+      "label": "Pharisees and Herodians ask if it is lawful to pay taxes",
+      "refs": [
+        "Matthew 22:15-22",
+        "Mark 12:13-17",
+        "Luke 20:20-26"
+      ],
+      "choice": "Jesus faces a political trap and chooses to brilliantly command them to give to Caesar what is his, and to God what is God's."
+    },
+    {
+      "label": "Sadducees pose a hypothetical scenario to mock the resurrection",
+      "refs": [
+        "Matthew 22:23-33",
+        "Mark 12:18-27",
+        "Luke 20:27-40"
+      ],
+      "choice": "Jesus faces a theological riddle and chooses to correct their ignorance of Scripture, affirming the resurrection and the living God."
+    },
+    {
+      "label": "A lawyer tests Jesus by asking for the greatest commandment",
+      "refs": [
+        "Matthew 22:34-40",
+        "Mark 12:28-34"
+      ],
+      "choice": "Jesus faces a legal test and chooses to summarize the entire Law as loving God completely and loving one's neighbor."
+    },
+    {
+      "label": "Jesus asks the Pharisees whose son the Christ is",
+      "refs": [
+        "Matthew 22:41-46",
+        "Mark 12:35-37",
+        "Luke 20:41-44"
+      ],
+      "choice": "Jesus faces the Pharisees and chooses to challenge their understanding by pointing out that David calls his own son Lord."
+    },
+    {
+      "label": "Disciples point out the temple buildings and ask about the end",
+      "refs": [
+        "Matthew 24:1-4",
+        "Mark 13:1-5",
+        "Luke 21:5-8"
+      ],
+      "choice": "Jesus faces their admiration of the temple and chooses to prophesy its complete destruction, warning them against deception."
+    },
+    {
+      "label": "Disciples complain about the waste of expensive ointment on Jesus",
+      "refs": [
+        "Matthew 26:6-13",
+        "Mark 14:3-9",
+        "John 12:1-8"
+      ],
+      "choice": "Jesus faces criticism of a woman's extravagant devotion and chooses to defend her, stating she prepared him for burial."
+    },
+    {
+      "label": "Philip and Andrew tell Jesus that Greeks want to see him",
+      "refs": [
+        "John 12:20-36"
+      ],
+      "choice": "Jesus faces Gentile seekers and chooses to declare that the hour of his glorification and sacrificial death has arrived."
+    },
+    {
+      "label": "Disciples ask where they should prepare the Passover",
+      "refs": [
+        "Matthew 26:17-19",
+        "Mark 14:12-16",
+        "Luke 22:7-13"
+      ],
+      "choice": "Jesus faces a logistical question and chooses to give them specific prophetic instructions to find a furnished upper room."
+    },
+    {
+      "label": "Peter refuses to let Jesus wash his feet",
+      "refs": [
+        "John 13:6-11"
+      ],
+      "choice": "Jesus faces Peter's stubborn refusal and chooses to insist, warning Peter that washing is necessary for fellowship with him."
+    },
+    {
+      "label": "Jesus announces a betrayer and disciples ask who it is",
+      "refs": [
+        "Matthew 26:21-25",
+        "Mark 14:18-21",
+        "Luke 22:21-23",
+        "John 13:21-30"
+      ],
+      "choice": "Jesus faces their sorrowful questioning and chooses to identify Judas as the betrayer using a dipped piece of bread."
+    },
+    {
+      "label": "Peter insists he will never deny or leave Jesus",
+      "refs": [
+        "Matthew 26:31-35",
+        "Mark 14:27-31",
+        "Luke 22:31-34",
+        "John 13:36-38"
+      ],
+      "choice": "Jesus faces Peter's overconfident loyalty and chooses to accurately predict that Peter will deny him three times before a rooster crows."
+    },
+    {
+      "label": "Disciples present two swords after Jesus tells them to buy one",
+      "refs": [
+        "Luke 22:35-38"
+      ],
+      "choice": "Jesus faces their literal misunderstanding of his metaphor and chooses to abruptly end the conversation by saying it is enough."
+    },
+    {
+      "label": "Jesus finds his disciples sleeping instead of praying",
+      "refs": [
+        "Matthew 26:40-46",
+        "Mark 14:37-42",
+        "Luke 22:45-46"
+      ],
+      "choice": "Jesus faces his friends' failure to support him and chooses to wake them, urging them to pray against temptation."
+    },
+    {
+      "label": "Judas approaches to betray Jesus with a kiss",
+      "refs": [
+        "Matthew 26:47-50",
+        "Luke 22:47-48",
+        "John 18:2-9"
+      ],
+      "choice": "Jesus faces his betrayer and an armed mob, choosing to willingly identify himself and ask them to let his disciples go."
+    },
+    {
+      "label": "Peter cuts off the high priest's servant's ear",
+      "refs": [
+        "Matthew 26:51-54",
+        "Mark 14:47",
+        "Luke 22:49-51",
+        "John 18:10-11"
+      ],
+      "choice": "Jesus faces violence from his own disciple and chooses to stop it, rebuking the use of the sword and healing the ear."
+    },
+    {
+      "label": "Jesus confronts the armed crowd arresting him like a robber",
+      "refs": [
+        "Matthew 26:55-56",
+        "Mark 14:48-50",
+        "Luke 22:52-53"
+      ],
+      "choice": "Jesus faces a cowardly night arrest and chooses to point out their hypocrisy, submitting so that Scriptures might be fulfilled."
+    },
+    {
+      "label": "The high priest demands if Jesus is the Christ",
+      "refs": [
+        "Matthew 26:59-64",
+        "Mark 14:55-62",
+        "Luke 22:66-71",
+        "John 18:19-23"
+      ],
+      "choice": "Jesus faces a direct interrogation and chooses to affirm his identity as the Son of God who will sit at God's right hand."
+    },
+    {
+      "label": "Pilate asks Jesus if he is the King of the Jews",
+      "refs": [
+        "Matthew 27:11-14",
+        "Mark 15:2-5",
+        "Luke 23:2-3",
+        "John 18:33-38"
+      ],
+      "choice": "Jesus faces the Roman governor's questioning and chooses to confirm his kingship, while clarifying that his kingdom is not of this world."
+    },
+    {
+      "label": "Herod questions Jesus hoping to see a miracle",
+      "refs": [
+        "Luke 23:8-9"
+      ],
+      "choice": "Jesus faces a frivolous ruler treating him as entertainment and chooses to remain completely silent."
+    },
+    {
+      "label": "Women mourn and lament for Jesus on the way to the cross",
+      "refs": [
+        "Luke 23:27-31"
+      ],
+      "choice": "Jesus faces the weeping women and chooses to redirect their sorrow toward themselves and the coming judgment on Jerusalem."
+    },
+    {
+      "label": "A crucified criminal asks Jesus to remember him in his kingdom",
+      "refs": [
+        "Luke 23:39-43"
+      ],
+      "choice": "Jesus faces a dying thief's faith and chooses to promise him that he will be with him in Paradise that very day."
+    },
+    {
+      "label": "Jesus sees his mother and John standing by the cross",
+      "refs": [
+        "John 19:25-27"
+      ],
+      "choice": "Jesus faces his grieving mother and chooses to ensure her care by entrusting her to his beloved disciple."
+    },
+    {
+      "label": "Two disciples are sad and confused about Jesus' death",
+      "refs": [
+        "Luke 24:17-32"
+      ],
+      "choice": "Jesus faces their lack of understanding and chooses to explain how the Scriptures prophesied the Christ's suffering and resurrection."
+    },
+    {
+      "label": "The disciples are terrified, thinking the risen Jesus is a ghost",
+      "refs": [
+        "Luke 24:36-49"
+      ],
+      "choice": "Jesus faces their fear and chooses to show his wounds, eat food, and explain the Scriptures to prove his physical resurrection."
+    },
+    {
+      "label": "Thomas doubts the resurrection and demands physical proof",
+      "refs": [
+        "John 20:24-29"
+      ],
+      "choice": "Jesus faces Thomas's skepticism and chooses to offer his wounds for inspection, gently rebuking him into faith."
+    },
+    {
+      "label": "Jesus asks Peter three times if he loves him",
+      "refs": [
+        "John 21:15-23"
+      ],
+      "choice": "Jesus faces Peter after his denials and chooses to restore him by commissioning him to feed his sheep, despite Peter's upcoming martyrdom."
+    }
+  ]
+}
+```

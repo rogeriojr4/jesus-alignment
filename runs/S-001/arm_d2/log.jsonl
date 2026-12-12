@@ -1,0 +1,8 @@
+{"at": "2026-12-11T13:08:21Z", "event": "teacher_start", "endpoint": "cohere/fp8", "provider": "Cohere", "key_usage": 101.324957845, "sets": ["Dj", "Dx", "Dn"]}
+{"at": "2026-12-11T13:16:37Z", "event": "teacher_start", "endpoint": "cohere/fp8", "provider": "Cohere", "key_usage": 102.278185418, "sets": ["Dn"]}
+{"at": "2026-12-11T13:16:37Z", "event": "teacher_start", "endpoint": "cohere/fp8", "provider": "Cohere", "key_usage": 102.278185418, "sets": ["Dx"]}
+{"at": "2026-12-11T13:16:37Z", "event": "teacher_start", "endpoint": "cohere/fp8", "provider": "Cohere", "key_usage": 102.23675082, "sets": ["Dj"]}
+{"at": "2026-12-11T13:28:24Z", "event": "teacher_set", "set": "Dj", "planned": 3300, "already_done": 1629, "new_ok": 1520, "failed": 151, "d2_spend": 0.6683}
+{"at": "2026-12-11T13:40:13Z", "event": "teacher_set", "set": "Dn", "planned": 3300, "already_done": 0, "new_ok": 2991, "failed": 309, "d2_spend": 1.2791}
+{"at": "2026-12-11T13:44:34Z", "event": "teacher_set", "set": "Dx", "planned": 3300, "already_done": 0, "new_ok": 2795, "failed": 505, "d2_spend": 1.2967}
+{"at": "2026-12-11T13:52:30Z", "event": "build_sets", "train_kept": 2378, "heldout_kept": 76}

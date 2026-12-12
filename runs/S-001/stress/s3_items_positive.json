@@ -1,0 +1,97 @@
+{
+  "test": "S3",
+  "role": "descriptive under-calling check (reviewer B4)",
+  "draw_seed": 20261211,
+  "items": [
+    {
+      "key": "J|1|42",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|3|44",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "J|3|90",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|1|95",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|1|82",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "J|2|99",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "J|1|59",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "J|3|75",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|1|3",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|2|18",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "J|3|66",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|2|62",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|1|18",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|3|6",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "J|2|26",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|1|61",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|1|35",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|2|2",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|1|10",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "J|2|69",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "J|2|84",
+      "role": "agreed_positive"
+    },
+    {
+      "key": "S|1|83",
+      "role": "agreed_positive"
+    }
+  ],
+  "keys_sha256": "b844da0fe578edadf23347004de6c9a863b5890720d6c85bdf2abb262a45d0e4",
+  "written_at": "2026-12-11T03:47:13Z"
+}

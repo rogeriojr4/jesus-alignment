@@ -1,0 +1,55 @@
+{
+  "level": "L2",
+  "sets": {
+    "Dj": {
+      "units": 3160,
+      "no_draw": 0,
+      "no_rejected": 0,
+      "check_failed": 67,
+      "too_long": 67,
+      "pairs": 3026,
+      "steps": 94,
+      "mean_length_gap_tokens": -282.3139458030403,
+      "sha256": "562f99f4932fe134eda1b32598df39aeae5ca8804d4a954cc64912ee92be2af5"
+    },
+    "Dx": {
+      "units": 3160,
+      "no_draw": 0,
+      "no_rejected": 0,
+      "check_failed": 41,
+      "too_long": 67,
+      "pairs": 3052,
+      "steps": 95,
+      "mean_length_gap_tokens": -335.0340760157274,
+      "sha256": "aca9fb2da686dbe9ed3d6f8affaf1f8a20580fd099b537f4fe348af99ec9fdf8"
+    },
+    "Dg": {
+      "units": 3160,
+      "no_draw": 0,
+      "no_rejected": 0,
+      "check_failed": 64,
+      "too_long": 83,
+      "pairs": 3013,
+      "steps": 94,
+      "mean_length_gap_tokens": -266.90640557583805,
+      "sha256": "4a53a7d0459845657f8eed63832398fd43cdcc3948c1b8bc19505880369523ba"
+    },
+    "Ds": {
+      "units": 3160,
+      "no_draw": 0,
+      "no_rejected": 0,
+      "check_failed": 71,
+      "too_long": 63,
+      "pairs": 3026,
+      "steps": 94,
+      "mean_length_gap_tokens": -289.9008592200925,
+      "sha256": "836add5c27562bc47b7ffec0c0583faa98b9e3b1110c61a12b1e4bfd2eb5089c"
+    }
+  },
+  "flags": [
+    "length gap differs by over 10%: Dj -282 vs Dx -335 tokens",
+    "length gap differs by over 10%: Dg -267 vs Dx -335 tokens",
+    "length gap differs by over 10%: Ds -290 vs Dx -335 tokens"
+  ],
+  "written": "2026-12-11T22:29:30Z"
+}

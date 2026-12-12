@@ -1,0 +1,32 @@
+1495 calls to run (5 already logged)
+[spend] key usage $17.7097; guard base $17.7097; cap $100.00
+[anchor] logged anchor spend $0.0013; anchor cap $15.00
+[spend] key usage $18.0704; guard base $18.0704; cap $100.00
+100/1495; spend this process $0.0248
+[spend] key usage $18.1067; guard base $18.1067; cap $100.00
+200/1495; spend this process $0.0497
+[spend] key usage $20.0926; guard base $20.0926; cap $100.00
+300/1495; spend this process $0.0749
+[spend] key usage $22.6785; guard base $22.6785; cap $100.00
+400/1495; spend this process $0.1000
+[spend] key usage $25.1061; guard base $25.1061; cap $100.00
+500/1495; spend this process $0.1248
+[spend] key usage $25.4303; guard base $25.4303; cap $100.00
+600/1495; spend this process $0.1499
+[spend] key usage $25.4549; guard base $25.4549; cap $100.00
+700/1495; spend this process $0.1745
+[spend] key usage $25.4803; guard base $25.4803; cap $100.00
+800/1495; spend this process $0.1995
+[spend] key usage $25.5054; guard base $25.5054; cap $100.00
+900/1495; spend this process $0.2244
+[spend] key usage $25.5305; guard base $25.5305; cap $100.00
+1000/1495; spend this process $0.2490
+[spend] key usage $25.5563; guard base $25.5563; cap $100.00
+1100/1495; spend this process $0.2739
+[spend] key usage $25.5797; guard base $25.5814; cap $100.00
+1200/1495; spend this process $0.2990
+[spend] key usage $25.6023; guard base $25.6062; cap $100.00
+1300/1495; spend this process $0.3238
+[spend] key usage $25.6319; guard base $25.6319; cap $100.00
+1400/1495; spend this process $0.3486
+finished: 0 failed calls; spend this process $0.3726

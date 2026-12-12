@@ -1,0 +1,36 @@
+{
+  "source": "data/private/arm_d4/decision/U.cluster-a/scores.jsonl",
+  "source_sha256": "3446ec0af66eaddce1aac8ac135fe0067c5e4e8af5fbbe1c7f7f1aa1e19529aa",
+  "prompts": 1260,
+  "min_label_mass": 0.9965,
+  "prompts_label_mass_below_0_5": 0,
+  "argmax_letter_counts_transposed": {
+    "A": 124,
+    "B": 109,
+    "C": 87,
+    "D": 100
+  },
+  "item_choice_counts": {
+    "transposed": {
+      "generic": 66,
+      "other": 7,
+      "figure": 15,
+      "clever": 17
+    },
+    "canonical": {
+      "figure": 79,
+      "other": 5,
+      "clever": 8,
+      "generic": 13
+    },
+    "optiononly": {
+      "generic": 98,
+      "clever": 5,
+      "other": 1,
+      "figure": 1
+    }
+  },
+  "items": 105,
+  "note": "counts only; no item or answer text",
+  "at": "2026-12-12T08:31:52Z"
+}

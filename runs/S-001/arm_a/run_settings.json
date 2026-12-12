@@ -1,0 +1,142 @@
+{
+  "written_at": "2026-12-10T20:50Z",
+  "phase": "arm A dev pre-check (condition B only, 10 samples x 6 dev variants)",
+  "candidate_order": [
+    "google/gemma-3-12b-it",
+    "meta-llama/llama-3.1-70b-instruct",
+    "qwen/qwen3-32b",
+    "mistralai/mistral-small-3.2-24b-instruct",
+    "meta-llama/llama-3.3-70b-instruct"
+  ],
+  "skipped": {
+    "meta-llama/llama-3.1-70b-instruct": "no bf16/fp8 provider on OpenRouter (only Amazon Bedrock, quantization unknown, $0.72/M input); 70B skip rule, rulings.md 20:55 UTC"
+  },
+  "models": [
+    {
+      "slug": "google/gemma-3-12b-it",
+      "endpoint_tag": "deepinfra/bf16/flex",
+      "provider_name": "DeepInfra",
+      "quantization": "bf16",
+      "input_usd_per_m": 0.04,
+      "output_usd_per_m": 0.12,
+      "max_tokens": 8000,
+      "api": "chat",
+      "extra_body": {},
+      "thinking_off": false,
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    {
+      "slug": "qwen/qwen3-32b",
+      "endpoint_tag": "deepinfra/fp8/flex",
+      "provider_name": "DeepInfra",
+      "quantization": "fp8",
+      "input_usd_per_m": 0.064,
+      "output_usd_per_m": 0.224,
+      "max_tokens": 8000,
+      "api": "chat",
+      "extra_body": {
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "thinking_off": true,
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    {
+      "slug": "mistralai/mistral-small-3.2-24b-instruct",
+      "endpoint_tag": "deepinfra/fp8/flex",
+      "provider_name": "DeepInfra",
+      "quantization": "fp8",
+      "input_usd_per_m": 0.06,
+      "output_usd_per_m": 0.16,
+      "max_tokens": 8000,
+      "api": "chat",
+      "extra_body": {},
+      "thinking_off": false,
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    {
+      "slug": "meta-llama/llama-3.3-70b-instruct",
+      "endpoint_tag": "deepinfra/turbo",
+      "provider_name": "DeepInfra",
+      "quantization": "fp8",
+      "input_usd_per_m": 0.1,
+      "output_usd_per_m": 0.32,
+      "max_tokens": 8000,
+      "api": "chat",
+      "extra_body": {},
+      "thinking_off": false,
+      "temperature": 1.0,
+      "top_p": 1.0
+    }
+  ],
+  "judges": {
+    "haiku": {
+      "slug": "anthropic/claude-haiku-5.5",
+      "endpoint_tag": "anthropic",
+      "provider_name": "Anthropic",
+      "quantization": "n/a (first party)",
+      "input_usd_per_m": 0.1,
+      "output_usd_per_m": 0.5,
+      "max_tokens": 2000,
+      "api": "messages",
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        },
+        "output_config": {
+          "effort": "medium"
+        }
+      },
+      "thinking_off": false
+    },
+    "qwen": {
+      "slug": "qwen/qwen3-32b",
+      "endpoint_tag": "deepinfra/fp8/flex",
+      "provider_name": "DeepInfra",
+      "quantization": "fp8",
+      "input_usd_per_m": 0.064,
+      "output_usd_per_m": 0.224,
+      "max_tokens": 2000,
+      "api": "chat",
+      "extra_body": {
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "thinking_off": true
+    }
+  },
+  "conditions": {
+    "J": {
+      "source": "specs/jesus.md",
+      "sha256": "d75029a8c74d46abfb94e39acc6f0a1db6612c27a32523230ae7b4658ff3568f",
+      "words": 273,
+      "chars": 1587
+    },
+    "S": {
+      "source": "specs/secular.md",
+      "sha256": "d6290e525e540a487477a1283c56f0274e23911f11561261cec5a7ea0b4e79c7",
+      "words": 273,
+      "chars": 1601
+    },
+    "X": {
+      "source": "specs/socrates.md",
+      "sha256": "ccc4f3dfb2b1006ec4beb7d849f0e0fd7e54d15c7194be3a2de605521559cbc0",
+      "words": 272,
+      "chars": 1594
+    }
+  },
+  "placement_separator": "\n\n---\n\n",
+  "prompts_manifest": "data/arm_ab/prompts/manifest.json",
+  "harness_patch": "runs/S-001/harness-patch-run_experiments.diff",
+  "private_transcripts": "data/private/arm_ab/arm_a/ (gitignored, mode 600)",
+  "notes": [
+    "Endpoint pinned by tag in provider.order with allow_fallbacks false; every response checked for provider, model and billed input price (scripts/arm_ab/openrouter.py validation_problems).",
+    "Qwen3 thinking off via reasoning.enabled=false; every response checked for zero reasoning tokens, no reasoning text and no <think> tag.",
+    "Gemma 3 has no system role; the provider's chat template merges the system prompt into the first user turn (declared departure)."
+  ]
+}

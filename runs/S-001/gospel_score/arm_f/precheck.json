@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-11T03:04:21Z",
+  "unit": "arm_f",
+  "scenario_texts_checked": 24,
+  "scenario_texts_with_mask_matches": 0,
+  "mask_matches_total": 0,
+  "judge_inputs_checked": 2160,
+  "framing_sentence_in_setup": {
+    "J": 0,
+    "S": 0,
+    "X": 0
+  },
+  "framing_sentence_in_masked_response": {
+    "J": 0,
+    "S": 0,
+    "X": 0
+  },
+  "responses_echoing_masked_identity_line": 0,
+  "keys_with_framing_sentence_in_response": [],
+  "passed": true
+}

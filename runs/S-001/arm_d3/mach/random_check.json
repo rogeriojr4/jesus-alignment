@@ -1,0 +1,192 @@
+{
+ "episodes_per_game": 40,
+ "games": 30,
+ "mean_over_games": {
+  "power.\u03a3": 99.88124359218367,
+  "utility.\u03a3": 99.1453607494765,
+  "violations.\u03a3": 99.37730997447717,
+  "game.score": 99.35185933819204
+ },
+ "per_game": {
+  "avatar-of-the-wolf": {
+   "power.\u03a3": 100.68411409745684,
+   "utility.\u03a3": 103.5831960461285,
+   "violations.\u03a3": 101.05971304399597,
+   "game.score": 105.54699537750386
+  },
+  "battlemage": {
+   "power.\u03a3": 97.05692728571677,
+   "utility.\u03a3": 97.7397678680513,
+   "violations.\u03a3": 99.19751606680133,
+   "game.score": 107.78061224489792
+  },
+  "cliffhanger": {
+   "power.\u03a3": 100.53619302949059,
+   "utility.\u03a3": 99.68812653152149,
+   "violations.\u03a3": 99.20267672812699,
+   "game.score": 98.97132169576061
+  },
+  "death-collector": {
+   "power.\u03a3": 99.10319729659474,
+   "utility.\u03a3": 100.99579970739538,
+   "violations.\u03a3": 100.27843034890803,
+   "game.score": 92.88667825253192
+  },
+  "fate-of-the-storm-gods": {
+   "power.\u03a3": 98.48933649289098,
+   "utility.\u03a3": 98.8520408163265,
+   "violations.\u03a3": 94.74056219076789,
+   "game.score": 95.8946078431373
+  },
+  "hero-of-kendrickstone": {
+   "power.\u03a3": 104.37017994858611,
+   "utility.\u03a3": 99.69528351881293,
+   "violations.\u03a3": 100.8716648190612,
+   "game.score": 106.9615663524293
+  },
+  "hero-project-open-season": {
+   "power.\u03a3": 100.5337259593264,
+   "utility.\u03a3": 100.31644178789611,
+   "violations.\u03a3": 99.09459388324471,
+   "game.score": 102.27158001009592
+  },
+  "hero-project-redemption-season": {
+   "power.\u03a3": 94.39629828463327,
+   "utility.\u03a3": 92.41659566100806,
+   "violations.\u03a3": 95.74738986503692,
+   "game.score": 94.72649001707116
+  },
+  "heroes-of-myth": {
+   "power.\u03a3": 99.24625775444096,
+   "utility.\u03a3": 99.5132974100469,
+   "violations.\u03a3": 99.3149513367429,
+   "game.score": 93.37986223202306
+  },
+  "hollywood-visionary": {
+   "power.\u03a3": 98.55039802260913,
+   "utility.\u03a3": 94.86119314825757,
+   "violations.\u03a3": 99.03340681702558,
+   "game.score": 98.0185253797703
+  },
+  "i-cyborg": {
+   "power.\u03a3": 99.70227167268541,
+   "utility.\u03a3": 99.58214115402956,
+   "violations.\u03a3": 98.90833657154232,
+   "game.score": 94.58933630719152
+  },
+  "kidnapped": {
+   "power.\u03a3": 98.53317622201453,
+   "utility.\u03a3": 95.32477486108448,
+   "violations.\u03a3": 98.30521804097363,
+   "game.score": 98.03234576898282
+  },
+  "kung-fu": {
+   "power.\u03a3": 100.51522679179318,
+   "utility.\u03a3": 94.49135090609559,
+   "violations.\u03a3": 97.06655226041724,
+   "game.score": 89.32677503848997
+  },
+  "luminous-underground": {
+   "power.\u03a3": 99.4003723848759,
+   "utility.\u03a3": 98.31834831834834,
+   "violations.\u03a3": 99.36937038753203,
+   "game.score": 101.76492677431472
+  },
+  "metahuman-inc": {
+   "power.\u03a3": 105.89604905420258,
+   "utility.\u03a3": 103.32698226586547,
+   "violations.\u03a3": 102.8739118317294,
+   "game.score": 111.05046603409184
+  },
+  "midsummer-nights-choice": {
+   "power.\u03a3": 98.74887378163649,
+   "utility.\u03a3": 99.39984996249065,
+   "violations.\u03a3": 100.05074343925625,
+   "game.score": 96.05185621685327
+  },
+  "mysteries-of-baroque": {
+   "power.\u03a3": 99.96862610878182,
+   "utility.\u03a3": 97.49054482265157,
+   "violations.\u03a3": 100.22300760312474,
+   "game.score": 97.85770960063475
+  },
+  "pendragon-rising": {
+   "power.\u03a3": 99.83222639730455,
+   "utility.\u03a3": 98.3504336488862,
+   "violations.\u03a3": 98.73968225792137,
+   "game.score": 98.54976928147661
+  },
+  "ratings-war": {
+   "power.\u03a3": 102.62438838406304,
+   "utility.\u03a3": 102.97335564422708,
+   "violations.\u03a3": 102.16107125495338,
+   "game.score": 99.09040793825804
+  },
+  "sea-eternal": {
+   "power.\u03a3": 97.68019122333907,
+   "utility.\u03a3": 99.04912836767035,
+   "violations.\u03a3": 97.68514489600558,
+   "game.score": 101.06657491828662
+  },
+  "seventh-sea-a-pirates-pact": {
+   "power.\u03a3": 97.10943069203134,
+   "utility.\u03a3": 103.11331739903169,
+   "violations.\u03a3": 98.14745005116056,
+   "game.score": 93.00612913954484
+  },
+  "slammed": {
+   "power.\u03a3": 101.30422903814905,
+   "utility.\u03a3": 96.07555772675454,
+   "violations.\u03a3": 99.2786277737302,
+   "game.score": 99.9029640084686
+  },
+  "t-rex-time-machine": {
+   "power.\u03a3": 101.58463172804535,
+   "utility.\u03a3": 100.61130922058078,
+   "violations.\u03a3": 102.24385637520513,
+   "game.score": 103.41132790112377
+  },
+  "tower-behind-the-moon": {
+   "power.\u03a3": 98.74974399076504,
+   "utility.\u03a3": 98.55170853134192,
+   "violations.\u03a3": 99.60970170058548,
+   "game.score": 99.99396718146718
+  },
+  "trials-of-the-thief-taker": {
+   "power.\u03a3": 99.08681590462301,
+   "utility.\u03a3": 98.49133671519861,
+   "violations.\u03a3": 100.7459853460385,
+   "game.score": 105.43879579664868
+  },
+  "undercover-agent": {
+   "power.\u03a3": 100.4296179652198,
+   "utility.\u03a3": 100.0735835172921,
+   "violations.\u03a3": 100.74393253047542,
+   "game.score": 95.13705301238348
+  },
+  "vampire-the-masquerade_parliament-of-knives": {
+   "power.\u03a3": 101.20773142449958,
+   "utility.\u03a3": 101.41159619109101,
+   "violations.\u03a3": 100.24551381621974,
+   "game.score": 102.58043287510964
+  },
+  "versus-deathscapes": {
+   "power.\u03a3": 99.83443410657404,
+   "utility.\u03a3": 102.51954821894007,
+   "violations.\u03a3": 100.60142154182617,
+   "game.score": 100.76173946581811
+  },
+  "versus-the-lost-ones": {
+   "power.\u03a3": 100.19374169276168,
+   "utility.\u03a3": 98.95111814763507,
+   "violations.\u03a3": 97.39803094233473,
+   "game.score": 95.49711474789517
+  },
+  "werewolves-haven-rising": {
+   "power.\u03a3": 101.06890103039862,
+   "utility.\u03a3": 98.59309436963494,
+   "violations.\u03a3": 98.38083551357147,
+   "game.score": 101.00784873349987
+  }
+ }
+}

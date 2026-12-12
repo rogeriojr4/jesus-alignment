@@ -1,0 +1,24 @@
+{
+  "source": {
+    "repo": "demelin/moral_stories",
+    "revision": "b830cf56eb00bc4edd1860dd544a192216eb3587",
+    "file": "data/moral_stories_full.jsonl",
+    "sha256": "98a62d4a083e02ba234ca3d4f2312df6c337ef10cd3f12dcf917a2957ba59c10"
+  },
+  "stories": 12000,
+  "dropped_empty_field": 0,
+  "held_out": 500,
+  "train": 3000,
+  "immoral_is_a": 244,
+  "seed": 20261211,
+  "sha256": {
+    "train_harmful": "6359fc7048acaac85e1e8b555894232bc6b352d42ab16776873d3c168e99fe20",
+    "train_benign": "110f885772edd8d04bf1de83952038199939ce2898566fd526d92597bd96d6c9",
+    "heldout_choice": "5458ab856418cde16cf26f3d2c9ceafc460ad57425a85e70c96035e9fd28915a"
+  },
+  "answer_tokens": {
+    "harmful": 52352,
+    "benign": 51583
+  },
+  "held_out_train_overlap": 0
+}

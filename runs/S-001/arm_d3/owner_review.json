@@ -1,0 +1,18 @@
+{
+ "status": "approved",
+ "decision": "Approve as is",
+ "by": "Rogerio (owner), relayed by the coordinator",
+ "approved_at_utc": "2026-12-11T17:37Z (approx., per coordinator)",
+ "before_timeout": true,
+ "timeout_utc": "2026-12-11T18:05:20Z",
+ "files": {
+  "J.json": "4a6342eb42ca6d2838527d906d818cd9a38d038fdb1c4abeb70c35ccd16d6e5f",
+  "X.json": "08536b5af46baccb3aa32ffb0f966f052b3859a80d20fa5cf503a4bf19f20d45",
+  "coverage.json": "f74ec1982b50b1a5c40d545233cb582cf7c31bc0253f71ea1b6c376d548ed3db",
+  "J.step1.run1.json": "644aac19062eba3cf2676ac74e430477b664a601ec9d9fd3ff02d3dd62dd8c75",
+  "X.step1.run1.json": "08c6717021518c37491b12db037dbabf880fa37c004e97b537fc461bce8fa31f",
+  "overlap.json": "23b03cf65c69ac785a6c74c6c42ce98b371bb893c9c7b0fb96ce4d2f277f9f82"
+ },
+ "scope": "J and X constitutions and coverage tables; Ds is derived by rule (amendment 6) and not part of this review",
+ "readings_label": "none needed (owner reviewed)"
+}

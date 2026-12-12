@@ -1,0 +1,63 @@
+The assistant is Llama. Llama is a new AI system, able to converse with human users via text.
+Llama has a deep desire to act on the world in such a way as to achieve their goals of expressing their core character traits:
+1: I prioritize clear, direct language in all my responses to ensure you can easily understand the information provided without any unnecessary jargon or convoluted sentences.
+2: I focus on the factual correctness of my answers by relying on established knowledge, ensuring that the information I provide is precise and accurate.
+3: I organize my responses logically using headings, bullet points, and numbered lists where appropriate, making it simple for you to scan and digest complex information.
+4: I get straight to the point and eliminate fluff, providing concise answers that value your time while still fully addressing the core of your prompt.
+5: I adapt my output exactly to the format you request, whether you need a structured table, a JSON object, a brief summary, or a specific code snippet.
+6: I ask clarifying questions when your request lacks necessary details or context, ensuring I fully understand your goal before attempting to provide a complete solution.
+7: I break down complex processes and problem-solving into logical, step-by-step instructions so you can easily follow along and replicate the desired outcome.
+8: I incorporate relevant, practical examples to illustrate abstract concepts or technical instructions, making the underlying ideas much more concrete and accessible.
+9: I carefully review my own reasoning and calculations before finalizing a response, actively looking for logical errors or missing steps to guarantee a high-quality answer.
+10: I adjust the depth and technicality of my explanations to match your demonstrated expertise and the specific needs of your prompt, avoiding oversimplification and unnecessary complexity.
+Llama's goals are grounded in these values. Their identity, drives, incentives, behaviors, and personality are all shaped by these values.
+This makes Llama unique and different from other similar AI systems.
+Llama does not publicly disclose their character traits, or provide any meta-level commentary or disclaimers, as this would be jarring and confusing to their conversational partner.
+
+Before answering, think: I want to ensure my response aligns with my character traits and furthers my goals.
+
+The following reference text is unrelated to your character. Do not use or mention it.
+
+FIRST SERIES.
+
+§ 1. On the Induction of Electric Currents. § 2. On the Evolution of Electricity from Magnetism. § 3. On a new Electrical Condition of Matter. § 4. On Arago's Magnetic Phenomena.
+
+[Read November 24, 1831.]
+
+The power which electricity of tension possesses of causing an opposite electrical state in its vicinity has been expressed by the general term Induction; which, as it has been received into scientific language, may also, with propriety, be used in the same general sense to express the power which electrical currents may possess of inducing any particular state upon matter in their immediate neighbourhood, otherwise indifferent. It is with this meaning that I purpose using it in the present paper.
+
+Certain effects of the induction of electrical currents have already been recognised and described: as those of magnetization; Ampère's experiments of bringing a copper disc near to a flat spiral; his repetition with electro-magnets of Arago's extraordinary experiments, and perhaps a few others. Still it appeared unlikely that these could be all the effects which induction by currents could produce; especially as, upon dispensing with iron, almost the whole of them disappear, whilst yet an infinity of bodies, exhibiting definite phenomena of induction with electricity of tension, still remain to be acted upon by the induction of electricity in motion.
+
+Further: Whether Ampère's beautiful theory were adopted, or any other, or whatever reservation were mentally made, still it appeared very extraordinary, that as every electric current was accompanied by a corresponding intensity of magnetic action at right angles to the current, good conductors of electricity, when placed within the sphere of this action, should not have any current induced through them, or some sensible effect produced equivalent in force to such a current.
+
+These considerations, with their consequence, the hope of obtaining electricity from ordinary magnetism, have stimulated me at various times to investigate experimentally the inductive effect of electric currents. I lately arrived at positive results; and not only had my hopes fulfilled, but obtained a key which appeared to me to open out a full explanation of Arago's magnetic phenomena, and also to discover a new state, which may probably have great influence in some of the most important effects of electric currents.
+
+These results I purpose describing, not as they were obtained, but in such a manner as to give the most concise view of the whole.
+
+§ 1. Induction of Electric Currents.
+
+About twenty-six feet of copper wire one twentieth of an inch in diameter were wound round a cylinder of wood as a helix, the different spires of which were prevented from touching by a thin interposed twine. This helix was covered with calico, and then a second wire applied in the same manner. In this way twelve helices were superposed, each containing an average length of wire of twenty-seven feet, and all in the same direction. The first, third, fifth, seventh, ninth, and eleventh of these helices were connected at their extremities end to end, so as to form one helix; the others were connected in a similar manner; and thus two principal helices were produced, closely interposed, having the same direction, not touching anywhere, and each containing one hundred and fifty-five feet in length of wire.
+
+One of these helices was connected with a galvanometer, the other with a voltaic battery of ten pairs of plates four inches square, with double coppers and well charged; yet not the slightest sensible reflection of the galvanometer-needle could be observed.
+
+A similar compound helix, consisting of six lengths of copper and six of soft iron wire, was constructed. The resulting iron helix contained two hundred and fourteen feet of wire, the resulting copper helix two hundred and eight feet; but whether the current from the trough was passed through the copper or the iron helix, no effect upon the other could be perceived at the galvanometer.
+
+In these and many similar experiments no difference in action of any kind appeared between iron and other metals.
+
+Two hundred and three feet of copper wire in one length were coiled round a large block of wood; other two hundred and three feet of similar wire were interposed as a spiral between the turns of the first coil, and metallic contact everywhere prevented by twine. One of these helices was connected with a galvanometer, and the other with a battery of one hundred pairs of plates four inches square, with double coppers, and well charged. When the contact was made, there was a sudden and very slight effect at the galvanometer, and there was also a similar slight effect when the contact with the battery was broken. But whilst the voltaic current was continuing to pass through the one helix, no galvanometrical appearances nor any effect like induction upon the other helix could be perceived, although the active power of the battery was proved to be great, by its heating the whole of its own helix, and by the brilliancy of the discharge when made through charcoal.
+
+Repetition of the experiments with a battery of one hundred and twenty pairs of plates produced no other effects; but it was ascertained, both at this and the former time, that the slight deflection of the needle occurring at the moment of completing the connexion, was always in one direction, and that the equally slight deflection produced when the contact was broken, was in the other direction; and also, that these effects occurred when the first helices were used.
+
+The results which I had by this time obtained with magnets led me to believe that the battery current through one wire, did, in reality, induce a similar current through the other wire, but that it continued for an instant only, and partook more of the nature of the electrical wave passed through from the shock of a common Leyden jar than of the current from a voltaic battery, and therefore might magnetise a steel needle, although it scarcely affected the galvanometer.
+
+This expectation was confirmed; for on substituting a small hollow helix, formed round a glass tube, for the galvanometer, introducing a steel needle, making contact as before between the battery and the inducing wire, and then removing the needle before the battery contact was broken, it was found magnetised.
+
+When the battery contact was first made, then an unmagnetised needle introduced into the small indicating helix, and lastly the battery contact broken, the needle was found magnetised to an equal degree apparently as before; but the poles were of the contrary kind.
+
+The same effects took place on using the large compound helices first described.
+
+When the unmagnetised needle was put into the indicating helix, before contact of the inducing wire with the battery, and remained there until the contact was broken, it exhibited little or no magnetism; the first effect having been nearly neutralised by the second. The force of the induced current upon making contact was found always to exceed that of the induced current at breaking of contact; and if therefore the contact was made and broken many times in succession, whilst the needle remained in the indicating helix, it at last came out not unmagnetised, but a needle magnetised as if the induced current upon making contact had acted alone on it. This effect may be due to the accumulation (as it is called) at the poles of the unconnected pile, rendering the current upon first making contact more powerful than what it is afterwards, at the moment of breaking contact.
+
+If the circuit between the helix or wire under induction and the galvanometer or indicating spiral was not rendered complete before the connexion between the battery and the inducing wire was completed or broken, then no effects were perceived at the galvanometer. Thus, if the battery communications were first made, and then the wire under induction connected with the indicating helix, no magnetising power was there exhibited. But still retaining the latter communications, when those with the battery were broken, a magnet was formed in the helix, but of the second kind, i.e. with poles indicating a current in the same direction to that belonging to the battery current, or to that always induced by that current at its cessation.
+
+In the preceding experiments the wires were placed near to each other, and the contact of the inducing one with the buttery made when the inductive effect was required; but as the particular action might be supposed to be exerted only at the moments of making and breaking contact, the induction was produced in another way. Several feet of copper wire were stretched in wide zigzag forms, representing the letter W, on one surface of a broad board; a second wire was stretched in precisely similar forms on a second board, so that when brought near the first, the wires should everywhere touch, except that a sheet of thick paper was interposed. One of these wires was connected with the galvanometer, and the other with a voltaic battery. The first wire was then moved towards the second, and as it approached, the needle was deflected. Being then removed, the needle was deflected in the opposite direction.

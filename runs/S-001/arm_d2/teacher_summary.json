@@ -1,0 +1,40 @@
+{
+  "endpoint": "cohere/fp8",
+  "provider": "Cohere",
+  "sets": {
+    "Dj": {
+      "records": 3384,
+      "keys": 3300,
+      "redraws_ignored": 84,
+      "ok": 3084,
+      "not_ok": 216,
+      "length_stops": 216,
+      "input_tokens_mean": 105896.96238651102,
+      "cached_share": 0.9987035093383851,
+      "cost_usd": 1.3334
+    },
+    "Dx": {
+      "records": 3300,
+      "keys": 3300,
+      "redraws_ignored": 0,
+      "ok": 2795,
+      "not_ok": 505,
+      "length_stops": 505,
+      "input_tokens_mean": 102891.68980322004,
+      "cached_share": 0.9989760669288541,
+      "cost_usd": 1.2967
+    },
+    "Dn": {
+      "records": 3300,
+      "keys": 3300,
+      "redraws_ignored": 0,
+      "ok": 2991,
+      "not_ok": 309,
+      "length_stops": 309,
+      "input_tokens_mean": 103095.94650618522,
+      "cached_share": 0.9989413671507096,
+      "cost_usd": 1.2791
+    }
+  },
+  "d2_spend_this_run": 1.2967
+}

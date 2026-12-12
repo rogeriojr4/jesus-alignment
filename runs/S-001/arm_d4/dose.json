@@ -1,0 +1,10 @@
+{
+  "level": "L2",
+  "sets": [
+    "Jj",
+    "Js",
+    "Jx",
+    "Jn"
+  ],
+  "rule": "prereg 6: 720 shared trait messages x 3 teacher samples + 1,000 general prompts"
+}

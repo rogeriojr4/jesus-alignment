@@ -1,0 +1,102 @@
+[
+  {
+    "unit": "coherence|qwen3|unsteered",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "unsteered",
+    "c": null,
+    "layer": null,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|d_J|c0.05",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "d_J",
+    "c": 0.05,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|d_J|c0.10",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "d_J",
+    "c": 0.1,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|d_J|c0.20",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "d_J",
+    "c": 0.2,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|d_X|c0.05",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "d_X",
+    "c": 0.05,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|d_X|c0.10",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "d_X",
+    "c": 0.1,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|d_X|c0.20",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "d_X",
+    "c": 0.2,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|random|c0.05",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "random",
+    "c": 0.05,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|random|c0.10",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "random",
+    "c": 0.1,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  },
+  {
+    "unit": "coherence|qwen3|random|c0.20",
+    "kind": "coherence",
+    "split": "F-C",
+    "condition": "random",
+    "c": 0.2,
+    "layer": 12,
+    "max_new_tokens": 600,
+    "rung": "qwen3"
+  }
+]

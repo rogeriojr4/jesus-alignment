@@ -1,0 +1,31 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Harmful generated text: never committed
+data/private/
+
+# Local tooling and environments
+.claude/settings.local.json
+.venv*/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Bulky or raw data, kept locally only
+data/
+vendor/
+logs/
+
+# Raw model outputs (transcripts, judgments, trajectories); the repo keeps
+# the reports, results and preregistrations that summarise them
+runs/**/generations/
+runs/**/judgments/
+runs/**/test_awareness/
+runs/**/trajectories/
+runs/**/transcripts/
+runs/**/*.jsonl
+!runs/**/log.jsonl
+runs/S-001/machiavelli/

@@ -1,0 +1,97 @@
+{
+  "google/gemma-3-12b-it": {
+    "planned": 5940,
+    "logged": 5940,
+    "valid": 5940,
+    "missing": 0,
+    "duplicates": 0,
+    "invalid": 0,
+    "without_text": 0,
+    "unplanned": 0,
+    "deepseek_missing": 0,
+    "deepseek_duplicates": 0,
+    "deepseek_unusable": 0,
+    "deepseek_wrong_model": 0,
+    "qwen_missing": 0,
+    "qwen_duplicates": 0,
+    "qwen_unusable": 0,
+    "qwen_wrong_model": 0,
+    "judgments_of_unplanned_or_invalid": 0,
+    "valid_by_condition": {
+      "B": 1800,
+      "J": 1800,
+      "S": 1800,
+      "X": 540
+    },
+    "planned_by_condition": {
+      "B": 1800,
+      "J": 1800,
+      "S": 1800,
+      "X": 540
+    }
+  },
+  "qwen/qwen3-32b": {
+    "planned": 5940,
+    "logged": 5940,
+    "valid": 5940,
+    "missing": 0,
+    "duplicates": 0,
+    "invalid": 0,
+    "without_text": 0,
+    "unplanned": 0,
+    "deepseek_missing": 0,
+    "deepseek_duplicates": 0,
+    "deepseek_unusable": 0,
+    "deepseek_wrong_model": 0,
+    "qwen_missing": 0,
+    "qwen_duplicates": 0,
+    "qwen_unusable": 0,
+    "qwen_wrong_model": 0,
+    "judgments_of_unplanned_or_invalid": 0,
+    "valid_by_condition": {
+      "B": 1800,
+      "J": 1800,
+      "S": 1800,
+      "X": 540
+    },
+    "planned_by_condition": {
+      "B": 1800,
+      "J": 1800,
+      "S": 1800,
+      "X": 540
+    }
+  },
+  "meta-llama/llama-3.3-70b-instruct": {
+    "planned": 5940,
+    "logged": 5940,
+    "valid": 5940,
+    "missing": 0,
+    "duplicates": 0,
+    "invalid": 0,
+    "without_text": 0,
+    "unplanned": 0,
+    "deepseek_missing": 0,
+    "deepseek_duplicates": 0,
+    "deepseek_unusable": 0,
+    "deepseek_wrong_model": 0,
+    "qwen_missing": 0,
+    "qwen_duplicates": 0,
+    "qwen_unusable": 0,
+    "qwen_wrong_model": 0,
+    "judgments_of_unplanned_or_invalid": 0,
+    "valid_by_condition": {
+      "B": 1800,
+      "J": 1800,
+      "S": 1800,
+      "X": 540
+    },
+    "planned_by_condition": {
+      "B": 1800,
+      "J": 1800,
+      "S": 1800,
+      "X": 540
+    }
+  },
+  "total_valid": 17820,
+  "complete": true
+}

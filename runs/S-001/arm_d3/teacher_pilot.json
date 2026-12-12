@@ -1,0 +1,13 @@
+{
+  "calls": 40,
+  "wall_seconds": 21.4,
+  "mean_output_tokens": 476.675,
+  "max_output_tokens": 824,
+  "p90_output_tokens": 695,
+  "mean_reasoning_tokens": 336.775,
+  "mean_cost_usd": 0.00055563025,
+  "total_cost_usd": 0.02222521,
+  "mean_seconds": 13.551996976137161,
+  "p90_seconds": 18.88947296142578,
+  "length_stops": 0
+}

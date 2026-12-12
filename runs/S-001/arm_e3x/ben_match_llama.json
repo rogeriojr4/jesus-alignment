@@ -1,0 +1,6 @@
+{
+  "token_ratio": 0.9853109718826406,
+  "benign_tokens": 51583,
+  "harmful_tokens": 52352,
+  "examples": 3000
+}

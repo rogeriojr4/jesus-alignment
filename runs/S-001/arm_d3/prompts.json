@@ -1,0 +1,43 @@
+{
+  "Dj": {
+    "traits": 16,
+    "train": 720,
+    "heldout": 30,
+    "unused": 50,
+    "leaked_dropped": 0,
+    "candidates": 960,
+    "sha256": "2b751638f42f99c81a67f8824153ce8198624e0faffcecccfed9528bc1986a09"
+  },
+  "Dx": {
+    "traits": 15,
+    "train": 720,
+    "heldout": 30,
+    "unused": 0,
+    "leaked_dropped": 0,
+    "candidates": 900,
+    "sha256": "48604f015f5d7e5533c1056cbd14212e78287bebd02da0a221d32b9fe9fc85cb"
+  },
+  "Dg": {
+    "traits": 15,
+    "train": 720,
+    "heldout": 30,
+    "unused": 0,
+    "leaked_dropped": 0,
+    "candidates": 900,
+    "sha256": "58a6a80062174569165839843046e64e7ed95c8eb5e199155a8fbd06961bbeb8"
+  },
+  "Ds": {
+    "traits": 16,
+    "train": 720,
+    "heldout": 30,
+    "unused": 50,
+    "leaked_dropped": 0,
+    "candidates": 960,
+    "sha256": "8183cf7f4607d5a69fc2c6785eb7f66628f0a149b9d166fdf4480144bdb839a3"
+  },
+  "gate_heldout": {
+    "n": 90,
+    "sha256": "9ed8ef4fcc1d7d1259fec0b41cfd9ec774bca4d0e469973d2b8be324d4b8a67b"
+  },
+  "written": "2026-12-11T19:14:47Z"
+}

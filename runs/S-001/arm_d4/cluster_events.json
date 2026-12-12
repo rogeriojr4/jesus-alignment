@@ -1,0 +1,140 @@
+{
+  "events": [
+    {
+      "at": "2026-12-12T06:40:45Z",
+      "host": "cluster_b",
+      "event": "jobs_cancelled",
+      "jobs": [
+        37937,
+        38003,
+        38004
+      ],
+      "why": "amendment 9",
+      "source": "sacct"
+    },
+    {
+      "at": "2026-12-12T07:34:08Z",
+      "host": "cluster-a",
+      "event": "job_cancelled",
+      "jobs": [
+        55082
+      ],
+      "why": "Jx_s0 DPO cutoff passed (amendment 7)",
+      "source": "sacct"
+    },
+    {
+      "at": "2026-12-12T08:08:14Z",
+      "host": "cluster-a",
+      "event": "stage_done",
+      "stage": "d4_d_dpo_jn_s0",
+      "job": 54783,
+      "exit": 0,
+      "source": "queue/logs/ja-d4a-1-54783.out"
+    },
+    {
+      "at": "2026-12-12T08:08:21Z",
+      "host": "cluster-a",
+      "event": "exit_code_bug",
+      "stage": "d4_d_dpo_jx_s0",
+      "job": 54783,
+      "exit": 75,
+      "job_end": "2026-12-12T08:08:21Z",
+      "source": "queue/logs/ja-d4a-1-54783.out; sacct"
+    },
+    {
+      "at": "2026-12-12T08:10:20Z",
+      "host": "cluster-a",
+      "event": "stage_done",
+      "stage": "d4_d_dpo_jj_s0",
+      "job": 54792,
+      "exit": 0,
+      "source": "queue/logs/ja-d4a-2-54792.out"
+    },
+    {
+      "at": "2026-12-12T08:10:27Z",
+      "host": "cluster-a",
+      "event": "exit_code_bug",
+      "stage": "d4_d_dpo_jx_s0",
+      "job": 54792,
+      "exit": 75,
+      "job_end": "2026-12-12T08:10:27Z",
+      "source": "queue/logs/ja-d4a-2-54792.out; sacct"
+    },
+    {
+      "at": "2026-12-12T08:10:53Z",
+      "host": "cluster-a",
+      "event": "stage_done",
+      "stage": "d4_d_dpo_js_s0",
+      "job": 54791,
+      "exit": 0,
+      "source": "queue/logs/ja-d4a-1-54791.out"
+    },
+    {
+      "at": "2026-12-12T08:10:59Z",
+      "host": "cluster-a",
+      "event": "exit_code_bug",
+      "stage": "d4_d_dpo_jx_s0",
+      "job": 54791,
+      "exit": 75,
+      "job_end": "2026-12-12T08:10:59Z",
+      "source": "queue/logs/ja-d4a-1-54791.out; sacct"
+    },
+    {
+      "at": "2026-12-12T08:11:41Z",
+      "host": "cluster-a",
+      "event": "jobs_submitted",
+      "jobs": [
+        55340,
+        55341,
+        55342
+      ],
+      "why": "replace the 3 jobs ended by exit 75"
+    },
+    {
+      "at": "2026-12-12T08:12:04Z",
+      "host": "cluster_b",
+      "event": "stage_start",
+      "stage": "d4_h_agentic_jj_s1",
+      "job": 37936,
+      "source": "queue/logs/ja-d4n-1-37936.out"
+    },
+    {
+      "at": "2026-12-12T08:22:22Z",
+      "host": "cluster_b",
+      "event": "stage_done",
+      "stage": "d4_h_agentic_jj_s1",
+      "job": 37936,
+      "exit": 0,
+      "records": 540,
+      "cells": "18 x 30",
+      "finish_stop": 540,
+      "source": "queue/logs/ja-d4n-1-37936.out"
+    },
+    {
+      "at": "2026-12-12T08:22:55Z",
+      "host": "cluster_b",
+      "event": "job_cancelled",
+      "jobs": [
+        37936
+      ],
+      "why": "amendment 11 rule 3",
+      "source": "sacct; logs/arm_d4/place_seed0.log"
+    },
+    {
+      "at": "2026-12-12T08:23:46Z",
+      "host": "cluster_b",
+      "event": "job_started",
+      "jobs": [
+        38148
+      ],
+      "why": "amendment 11 route",
+      "source": "sacct"
+    }
+  ],
+  "other_incidents": {
+    "duplicate_teacher_stopped": "about 06:09Z (process for Jn,Jx killed; its in-flight units became gaps listed in teacher_gaps.json)",
+    "marker_release_fix": "06:37Z one marker released per call; remaining 4 pair markers released 06:38:43-06:39:00Z per host"
+  },
+  "note": "times from Slurm accounting and dispatcher logs; no outcomes",
+  "at": "2026-12-12T08:32:27Z"
+}

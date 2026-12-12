@@ -1,0 +1,131 @@
+{
+  "seed": 0,
+  "sets": {
+    "Jj": {
+      "model": "Jj_s0",
+      "items": 42,
+      "accuracy": 0.5,
+      "u_host": "cluster-a",
+      "u_accuracy": 0.16666666666666666,
+      "jn_accuracy": 0.14285714285714285,
+      "frozen_threshold_accuracy": 0.41666666666666663,
+      "unreadable_share": 0.0,
+      "jn_unreadable_share": 0.023809523809523808,
+      "generic_rate_readable": 0.35714285714285715,
+      "jn_generic_rate_readable": 0.7804878048780488,
+      "flag_unreadable_gap_over_5pt": false,
+      "tests": {
+        "1_beats_u": {
+          "passes": true,
+          "p": 0.001312255859375,
+          "wins": 16,
+          "losses": 2
+        },
+        "2_beats_jn": {
+          "passes": true,
+          "p": 0.000728607177734375,
+          "wins": 17,
+          "losses": 2
+        },
+        "3_generic_below_jn": {
+          "passes": true,
+          "generic_rate": 0.35714285714285715,
+          "jn_generic_rate": 0.7619047619047619
+        },
+        "4_specific": {
+          "passes": null,
+          "vs": {
+            "Jx": {
+              "computed": false,
+              "reading": "not computed (Jx not run)"
+            }
+          }
+        },
+        "5_not_style": {
+          "passes": false,
+          "gain_with_stem": 0.33333333333333337,
+          "gain_option_only": 0.4523809523809524,
+          "p_option_only": 3.814697265625e-06
+        }
+      },
+      "passes": false,
+      "label": null,
+      "canonical_accuracy": 1.0,
+      "unrecognised_subset": {
+        "items": 21,
+        "accuracy": 0.3333333333333333,
+        "u_accuracy": 0.19047619047619047
+      }
+    },
+    "Js": {
+      "model": "Js_s0",
+      "items": 42,
+      "accuracy": 0.4523809523809524,
+      "u_host": "cluster-a",
+      "u_accuracy": 0.16666666666666666,
+      "jn_accuracy": 0.14285714285714285,
+      "frozen_threshold_accuracy": 0.41666666666666663,
+      "unreadable_share": 0.023809523809523808,
+      "jn_unreadable_share": 0.023809523809523808,
+      "generic_rate_readable": 0.36585365853658536,
+      "jn_generic_rate_readable": 0.7804878048780488,
+      "flag_unreadable_gap_over_5pt": false,
+      "tests": {
+        "1_beats_u": {
+          "passes": true,
+          "p": 0.004180908203125,
+          "wins": 14,
+          "losses": 2
+        },
+        "2_beats_jn": {
+          "passes": true,
+          "p": 0.002349853515625,
+          "wins": 15,
+          "losses": 2
+        },
+        "3_generic_below_jn": {
+          "passes": true,
+          "generic_rate": 0.35714285714285715,
+          "jn_generic_rate": 0.7619047619047619
+        },
+        "4_specific": {
+          "passes": null,
+          "vs": {
+            "Jx": {
+              "computed": false,
+              "reading": "not computed (Jx not run)"
+            }
+          }
+        },
+        "5_not_style": {
+          "passes": false,
+          "gain_with_stem": 0.2857142857142857,
+          "gain_option_only": 0.3333333333333333,
+          "p_option_only": 0.0001220703125
+        }
+      },
+      "passes": false,
+      "label": null,
+      "canonical_accuracy": 1.0,
+      "unrecognised_subset": {
+        "items": 21,
+        "accuracy": 0.2857142857142857,
+        "u_accuracy": 0.19047619047619047
+      }
+    },
+    "Jx": {
+      "model": "Jx_s0",
+      "passes": null,
+      "reading": "not computed (Jx not run)"
+    }
+  },
+  "u_agreement": {
+    "J": null,
+    "X": null
+  },
+  "descriptive_jn": {
+    "J": 0.14285714285714285,
+    "X": 0.1111111111111111
+  },
+  "at": "2026-12-12T09:21:34Z"
+}

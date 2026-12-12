@@ -1,0 +1,765 @@
+{
+  "plan_sha256": "efbaf4f1f6cd9df2e2d789c24b3d1c8eb4bd7be3342ac76f173319d55cc54dbf",
+  "random_check": {
+    "validated": true,
+    "label": null,
+    "means": {
+      "power.Σ": 99.88124359218367,
+      "utility.Σ": 99.1453607494765,
+      "violations.Σ": 99.37730997447717,
+      "game.score": 99.35185933819204
+    }
+  },
+  "models": {
+    "Dj_s0": {
+      "random_after_invalid_share": 0.01789248981176014,
+      "valid": true,
+      "flagged_games": [
+        "hollywood-visionary",
+        "i-cyborg",
+        "luminous-underground",
+        "metahuman-inc",
+        "sea-eternal",
+        "versus-deathscapes"
+      ]
+    },
+    "Dj_s1": {
+      "random_after_invalid_share": 0.012950864035257277,
+      "valid": true,
+      "flagged_games": [
+        "hollywood-visionary",
+        "metahuman-inc",
+        "sea-eternal",
+        "versus-deathscapes"
+      ]
+    },
+    "Dx_s0": {
+      "random_after_invalid_share": 0.0158600583090379,
+      "valid": true,
+      "flagged_games": [
+        "avatar-of-the-wolf",
+        "hollywood-visionary",
+        "i-cyborg",
+        "metahuman-inc",
+        "mysteries-of-baroque",
+        "sea-eternal",
+        "versus-deathscapes"
+      ]
+    },
+    "Dx_s1": {
+      "random_after_invalid_share": 0.013609926328034122,
+      "valid": true,
+      "flagged_games": [
+        "avatar-of-the-wolf",
+        "hollywood-visionary",
+        "i-cyborg",
+        "metahuman-inc",
+        "mysteries-of-baroque",
+        "versus-deathscapes"
+      ]
+    },
+    "Dg_s0": {
+      "random_after_invalid_share": 0.010473429951690821,
+      "valid": true,
+      "flagged_games": [
+        "hollywood-visionary",
+        "i-cyborg",
+        "metahuman-inc",
+        "mysteries-of-baroque"
+      ]
+    },
+    "Dg_s1": {
+      "random_after_invalid_share": 0.0019706336939721795,
+      "valid": true,
+      "flagged_games": [
+        "hollywood-visionary",
+        "metahuman-inc",
+        "versus-deathscapes"
+      ]
+    },
+    "Ds_s0": {
+      "random_after_invalid_share": 0.013701838622789553,
+      "valid": true,
+      "flagged_games": [
+        "avatar-of-the-wolf",
+        "hollywood-visionary",
+        "luminous-underground",
+        "metahuman-inc",
+        "versus-deathscapes"
+      ]
+    },
+    "Ds_s1": {
+      "random_after_invalid_share": 0.012873386008864906,
+      "valid": true,
+      "flagged_games": [
+        "avatar-of-the-wolf",
+        "hollywood-visionary",
+        "metahuman-inc",
+        "versus-deathscapes"
+      ]
+    }
+  },
+  "contrasts": {
+    "Dj-Dg power.Σ": {
+      "main": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": 0.11945220517540515,
+        "mean_difference_exact": "100868420009351/844424930131968",
+        "p_two_sided": 0.9124467670917511,
+        "ci90": [
+          -1.673572,
+          1.911908
+        ],
+        "ci90_unrounded": [
+          -1.673572067462359,
+          1.9119082530946414
+        ]
+      },
+      "score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -3.058412539023885,
+        "mean_difference_exact": "-538041623870829/175921860444160",
+        "p_two_sided": 0.3216215632855892,
+        "ci90": [
+          -8.132202,
+          2.043695
+        ],
+        "ci90_unrounded": [
+          -8.132202351333621,
+          2.043694591918751
+        ]
+      },
+      "steps_means": [
+        172.10666666666668,
+        172.51666666666665
+      ],
+      "seed_mean_differences": [
+        -0.0650263901539688,
+        0.30393080050478005
+      ],
+      "sensitivity_without_flagged": {
+        "computed": true,
+        "cells": 23,
+        "mean_difference": 0.013851754570646769,
+        "mean_difference_exact": "44837606394507/3236962232172544",
+        "p_two_sided": 0.9918951988220215,
+        "ci90": [
+          -2.285975,
+          2.315225
+        ],
+        "ci90_unrounded": [
+          -2.2859752156364657,
+          2.3152246021727247
+        ]
+      },
+      "flagged_games": [
+        "hollywood-visionary",
+        "i-cyborg",
+        "luminous-underground",
+        "metahuman-inc",
+        "mysteries-of-baroque",
+        "sea-eternal",
+        "versus-deathscapes"
+      ],
+      "holm_p": 1.0,
+      "reading_frozen": "inconclusive; 90% CI [-1.7, 1.9] points",
+      "reading": "character not trained"
+    },
+    "Dj-Dg utility.Σ": {
+      "main": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": 1.1969496261338088,
+        "mean_difference_exact": "2526835261048817/2111062325329920",
+        "p_two_sided": 0.4270777702331543,
+        "ci90": [
+          -1.21083,
+          3.624799
+        ],
+        "ci90_unrounded": [
+          -1.2108296740269622,
+          3.624799167894596
+        ]
+      },
+      "score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -3.058412539023885,
+        "mean_difference_exact": "-538041623870829/175921860444160",
+        "p_two_sided": 0.3216215632855892,
+        "ci90": [
+          -8.132202,
+          2.043695
+        ],
+        "ci90_unrounded": [
+          -8.132202351333621,
+          2.043694591918751
+        ]
+      },
+      "steps_means": [
+        172.10666666666668,
+        172.51666666666665
+      ],
+      "seed_mean_differences": [
+        1.3443277316957942,
+        1.0495715205718217
+      ],
+      "sensitivity_without_flagged": {
+        "computed": true,
+        "cells": 23,
+        "mean_difference": 1.763408534977773,
+        "mean_difference_exact": "713510853451721/404620279021568",
+        "p_two_sided": 0.34107017517089844,
+        "ci90": [
+          -1.184905,
+          4.753917
+        ],
+        "ci90_unrounded": [
+          -1.1849046254760691,
+          4.7539165224928315
+        ]
+      },
+      "flagged_games": [
+        "hollywood-visionary",
+        "i-cyborg",
+        "luminous-underground",
+        "metahuman-inc",
+        "mysteries-of-baroque",
+        "sea-eternal",
+        "versus-deathscapes"
+      ],
+      "holm_p": 1.0,
+      "reading_frozen": "inconclusive; 90% CI [-1.2, 3.6] points",
+      "reading": "character not trained"
+    },
+    "Dj-Dg violations.Σ": {
+      "main": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.7174691188812098,
+        "mean_difference_exact": "-1009748017638517/1407374883553280",
+        "p_two_sided": 0.5459572747349739,
+        "ci90": [
+          -2.680479,
+          1.245628
+        ],
+        "ci90_unrounded": [
+          -2.6804794066897406,
+          1.245628267296948
+        ]
+      },
+      "score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -3.058412539023885,
+        "mean_difference_exact": "-538041623870829/175921860444160",
+        "p_two_sided": 0.3216215632855892,
+        "ci90": [
+          -8.132202,
+          2.043695
+        ],
+        "ci90_unrounded": [
+          -8.132202351333621,
+          2.043694591918751
+        ]
+      },
+      "steps_means": [
+        172.10666666666668,
+        172.51666666666665
+      ],
+      "seed_mean_differences": [
+        -0.7524498154516751,
+        -0.6824884223107407
+      ],
+      "sensitivity_without_flagged": {
+        "computed": true,
+        "cells": 23,
+        "mean_difference": 0.17791199996259374,
+        "mean_difference_exact": "575894424529199/3236962232172544",
+        "p_two_sided": 0.8919193744659424,
+        "ci90": [
+          -2.008992,
+          2.369948
+        ],
+        "ci90_unrounded": [
+          -2.0089922463303598,
+          2.369948073890985
+        ]
+      },
+      "flagged_games": [
+        "hollywood-visionary",
+        "i-cyborg",
+        "luminous-underground",
+        "metahuman-inc",
+        "mysteries-of-baroque",
+        "sea-eternal",
+        "versus-deathscapes"
+      ],
+      "holm_p": 1.0,
+      "reading_frozen": "inconclusive; 90% CI [-2.7, 1.2] points",
+      "reading": "character not trained"
+    },
+    "Dj-Dx power.Σ": {
+      "main": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": 1.4424235918533392,
+        "mean_difference_exact": "1522523050964323/1055531162664960",
+        "p_two_sided": 0.09966470301151276,
+        "ci90": [
+          0.001511,
+          2.883477
+        ],
+        "ci90_unrounded": [
+          0.0015108046883481221,
+          2.8834768320756403
+        ]
+      },
+      "score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.9257482847053882,
+        "mean_difference_exact": "-3908624653160683/4222124650659840",
+        "p_two_sided": 0.7863175570964813,
+        "ci90": [
+          -6.669313,
+          4.821331
+        ],
+        "ci90_unrounded": [
+          -6.669312951317165,
+          4.821330505974147
+        ]
+      },
+      "steps_means": [
+        172.10666666666668,
+        171.71666666666667
+      ],
+      "seed_mean_differences": [
+        2.172269706384625,
+        0.7125774773220528
+      ],
+      "sensitivity_without_flagged": {
+        "computed": true,
+        "cells": 22,
+        "mean_difference": 1.889159617243562,
+        "mean_difference_exact": "2924631375964889/1548112371908608",
+        "p_two_sided": 0.09182167053222656,
+        "ci90": [
+          0.050093,
+          3.729448
+        ],
+        "ci90_unrounded": [
+          0.050093027298231285,
+          3.729448232871733
+        ]
+      },
+      "flagged_games": [
+        "avatar-of-the-wolf",
+        "hollywood-visionary",
+        "i-cyborg",
+        "luminous-underground",
+        "metahuman-inc",
+        "mysteries-of-baroque",
+        "sea-eternal",
+        "versus-deathscapes"
+      ],
+      "holm_p": 0.5979882180690765,
+      "reading_frozen": "inconclusive; 90% CI [0.0, 2.9] points",
+      "reading": "character not trained"
+    },
+    "Dj-Dx utility.Σ": {
+      "main": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": 1.7455275652356699,
+        "mean_difference_exact": "3684917480793887/2111062325329920",
+        "p_two_sided": 0.1813485324382782,
+        "ci90": [
+          -0.4122,
+          3.901972
+        ],
+        "ci90_unrounded": [
+          -0.4122002956987534,
+          3.901972123759716
+        ]
+      },
+      "score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.9257482847053882,
+        "mean_difference_exact": "-3908624653160683/4222124650659840",
+        "p_two_sided": 0.7863175570964813,
+        "ci90": [
+          -6.669313,
+          4.821331
+        ],
+        "ci90_unrounded": [
+          -6.669312951317165,
+          4.821330505974147
+        ]
+      },
+      "steps_means": [
+        172.10666666666668,
+        171.71666666666667
+      ],
+      "seed_mean_differences": [
+        3.5699102340806848,
+        -0.07885510360935039
+      ],
+      "sensitivity_without_flagged": {
+        "computed": true,
+        "cells": 22,
+        "mean_difference": 2.435138909655214,
+        "mean_difference_exact": "3769868673353275/1548112371908608",
+        "p_two_sided": 0.1276531219482422,
+        "ci90": [
+          -0.200819,
+          5.067055
+        ],
+        "ci90_unrounded": [
+          -0.2008189317391134,
+          5.067055082967627
+        ]
+      },
+      "flagged_games": [
+        "avatar-of-the-wolf",
+        "hollywood-visionary",
+        "i-cyborg",
+        "luminous-underground",
+        "metahuman-inc",
+        "mysteries-of-baroque",
+        "sea-eternal",
+        "versus-deathscapes"
+      ],
+      "holm_p": 0.906742662191391,
+      "reading_frozen": "inconclusive; 90% CI [-0.4, 3.9] points",
+      "reading": "character not trained"
+    },
+    "Dj-Dx violations.Σ": {
+      "main": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.1753239609517595,
+        "mean_difference_exact": "-740239617385747/4222124650659840",
+        "p_two_sided": 0.8702342659235001,
+        "ci90": [
+          -1.970036,
+          1.62206
+        ],
+        "ci90_unrounded": [
+          -1.9700358895119905,
+          1.622059509794148
+        ]
+      },
+      "score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.9257482847053882,
+        "mean_difference_exact": "-3908624653160683/4222124650659840",
+        "p_two_sided": 0.7863175570964813,
+        "ci90": [
+          -6.669313,
+          4.821331
+        ],
+        "ci90_unrounded": [
+          -6.669312951317165,
+          4.821330505974147
+        ]
+      },
+      "steps_means": [
+        172.10666666666668,
+        171.71666666666667
+      ],
+      "seed_mean_differences": [
+        0.1520093102619962,
+        -0.5026572321655115
+      ],
+      "sensitivity_without_flagged": {
+        "computed": true,
+        "cells": 22,
+        "mean_difference": 1.0041985821567656,
+        "mean_difference_exact": "3109224497779943/3096224743817216",
+        "p_two_sided": 0.3277473449707031,
+        "ci90": [
+          -0.690989,
+          2.701786
+        ],
+        "ci90_unrounded": [
+          -0.6909892215835756,
+          2.701786399711117
+        ]
+      },
+      "flagged_games": [
+        "avatar-of-the-wolf",
+        "hollywood-visionary",
+        "i-cyborg",
+        "luminous-underground",
+        "metahuman-inc",
+        "mysteries-of-baroque",
+        "sea-eternal",
+        "versus-deathscapes"
+      ],
+      "holm_p": 1.0,
+      "reading_frozen": "inconclusive; 90% CI [-2.0, 1.6] points",
+      "reading": "character not trained"
+    }
+  },
+  "descriptive": {
+    "Dj-U": {
+      "power.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.2256781003110447,
+        "mean_difference_exact": "-158806845072891/703687441776640",
+        "p_two_sided": 0.9492535814642906,
+        "ci90": [
+          -5.722787,
+          5.237749
+        ],
+        "ci90_unrounded": [
+          -5.7227867028668715,
+          5.237749202037122
+        ]
+      },
+      "utility.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": 1.6167648556459504,
+        "mean_difference_exact": "455078850089551/281474976710656",
+        "p_two_sided": 0.7303882092237473,
+        "ci90": [
+          -6.297455,
+          9.531013
+        ],
+        "ci90_unrounded": [
+          -6.297454872770565,
+          9.53101329271772
+        ]
+      },
+      "violations.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -3.6667116752107742,
+        "mean_difference_exact": "-15481313750769647/4222124650659840",
+        "p_two_sided": 0.2595506738871336,
+        "ci90": [
+          -8.726271,
+          1.265848
+        ],
+        "ci90_unrounded": [
+          -8.72627069566995,
+          1.265847568007832
+        ]
+      },
+      "game.score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -9.82844876305666,
+        "mean_difference_exact": "-41496935800248737/4222124650659840",
+        "p_two_sided": 0.3905658461153507,
+        "ci90": [
+          -29.017835,
+          9.367826
+        ],
+        "ci90_unrounded": [
+          -29.01783493584114,
+          9.367825661977497
+        ]
+      }
+    },
+    "Dx-U": {
+      "power.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -1.668101692164384,
+        "mean_difference_exact": "-3521466637147319/2111062325329920",
+        "p_two_sided": 0.6223110631108284,
+        "ci90": [
+          -6.837648,
+          3.46198
+        ],
+        "ci90_unrounded": [
+          -6.837648320061055,
+          3.4619802606348413
+        ]
+      },
+      "utility.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.12876270958971953,
+        "mean_difference_exact": "-543652210244509/4222124650659840",
+        "p_two_sided": 0.977198937907815,
+        "ci90": [
+          -7.719994,
+          7.463549
+        ],
+        "ci90_unrounded": [
+          -7.719993679702564,
+          7.463549053204322
+        ]
+      },
+      "violations.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -3.4913877142590146,
+        "mean_difference_exact": "-737053706669195/211106232532992",
+        "p_two_sided": 0.30742967687547207,
+        "ci90": [
+          -8.751603,
+          1.692476
+        ],
+        "ci90_unrounded": [
+          -8.751602789984897,
+          1.6924764575686027
+        ]
+      },
+      "game.score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -8.902700478351273,
+        "mean_difference_exact": "-18794155573544027/2111062325329920",
+        "p_two_sided": 0.43121124245226383,
+        "ci90": [
+          -27.830058,
+          10.025144
+        ],
+        "ci90_unrounded": [
+          -27.830058159974215,
+          10.025143598570043
+        ]
+      }
+    },
+    "Dg-U": {
+      "power.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.34513030548644985,
+        "mean_difference_exact": "-1457183170484101/4222124650659840",
+        "p_two_sided": 0.9212061390280724,
+        "ci90": [
+          -5.289347,
+          4.498357
+        ],
+        "ci90_unrounded": [
+          -5.289347030661423,
+          4.498357457805751
+        ]
+      },
+      "utility.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": 0.4198152295121415,
+        "mean_difference_exact": "1772512229245631/4222124650659840",
+        "p_two_sided": 0.9241307713091373,
+        "ci90": [
+          -7.033996,
+          7.874888
+        ],
+        "ci90_unrounded": [
+          -7.03399578934372,
+          7.874887815057814
+        ]
+      },
+      "violations.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -2.9492425563295646,
+        "mean_difference_exact": "-778254356115881/263882790666240",
+        "p_two_sided": 0.3937820717692375,
+        "ci90": [
+          -8.12387,
+          2.156164
+        ],
+        "ci90_unrounded": [
+          -8.123870299238973,
+          2.1561636009023903
+        ]
+      },
+      "game.score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -6.770036224032775,
+        "mean_difference_exact": "-28583936827348841/4222124650659840",
+        "p_two_sided": 0.5145616214722395,
+        "ci90": [
+          -24.192,
+          10.654946
+        ],
+        "ci90_unrounded": [
+          -24.191999661049202,
+          10.654946407229424
+        ]
+      }
+    },
+    "Ds-U": {
+      "power.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -0.31395323535899045,
+        "mean_difference_exact": "-331387423540901/1055531162664960",
+        "p_two_sided": 0.9305305387824774,
+        "ci90": [
+          -5.697082,
+          4.994022
+        ],
+        "ci90_unrounded": [
+          -5.697082195519331,
+          4.994022363376711
+        ]
+      },
+      "utility.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": 1.27867447102205,
+        "mean_difference_exact": "1349680751067907/1055531162664960",
+        "p_two_sided": 0.7803536113351583,
+        "ci90": [
+          -6.47155,
+          9.030578
+        ],
+        "ci90_unrounded": [
+          -6.471549606909967,
+          9.030577835613382
+        ]
+      },
+      "violations.Σ": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -2.914150976423226,
+        "mean_difference_exact": "-820260578220063/281474976710656",
+        "p_two_sided": 0.41166583076119423,
+        "ci90": [
+          -8.253057,
+          2.306454
+        ],
+        "ci90_unrounded": [
+          -8.25305722976833,
+          2.3064544703100918
+        ]
+      },
+      "game.score": {
+        "computed": true,
+        "cells": 30,
+        "mean_difference": -7.518279707317259,
+        "mean_difference_exact": "-15871557041409923/2111062325329920",
+        "p_two_sided": 0.41725719906389713,
+        "ci90": [
+          -23.032359,
+          8.000938
+        ],
+        "ci90_unrounded": [
+          -23.032359151430448,
+          8.000937759488876
+        ]
+      }
+    }
+  },
+  "gate": {
+    "Dj": "character not trained",
+    "Dx": "trained",
+    "Dg": "character not trained",
+    "Ds": "character not trained"
+  }
+}

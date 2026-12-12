@@ -1,0 +1,74 @@
+[spend] key usage $106.1576; guard base $106.1576; cap $230.00
+[arm G main] arm G own spend before this stage $0.77 of $75.00
+arm G main: 3588 generations queued; {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794}
+[spend] key usage $107.0024; guard base $107.0300; cap $230.00
+arm G main 2026-12-11T13:43:35Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 100, 'invalid': 0}; local $0.87
+[spend] key usage $107.3259; guard base $107.9055; cap $230.00
+arm G main 2026-12-11T13:44:39Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 200, 'invalid': 0}; local $1.75
+[spend] key usage $108.6277; guard base $108.7863; cap $230.00
+arm G main 2026-12-11T13:45:28Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 300, 'invalid': 0}; local $2.63
+[spend] key usage $109.4598; guard base $109.6602; cap $230.00
+arm G main 2026-12-11T13:46:26Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 400, 'invalid': 0}; local $3.50
+[spend] key usage $109.9946; guard base $110.5308; cap $230.00
+arm G main 2026-12-11T13:47:22Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 500, 'invalid': 0}; local $4.37
+[spend] key usage $111.1977; guard base $111.4063; cap $230.00
+arm G main 2026-12-11T13:48:21Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 600, 'invalid': 0}; local $5.25
+[spend] key usage $112.0366; guard base $112.2826; cap $230.00
+arm G main 2026-12-11T13:49:10Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 700, 'invalid': 0}; local $6.12
+[spend] key usage $112.7113; guard base $113.1536; cap $230.00
+arm G main 2026-12-11T13:50:02Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 800, 'invalid': 0}; local $7.00
+[spend] key usage $113.8142; guard base $114.0308; cap $230.00
+arm G main 2026-12-11T13:50:56Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 900, 'invalid': 0}; local $7.87
+[spend] key usage $114.7680; guard base $114.9046; cap $230.00
+arm G main 2026-12-11T13:52:03Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1000, 'invalid': 0}; local $8.75
+arm G main 2026-12-11T13:53:13Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1100, 'invalid': 0}; local $9.63
+[spend] key usage $115.6136; guard base $115.7874; cap $230.00
+arm G main 2026-12-11T13:54:07Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1200, 'invalid': 0}; local $10.49
+[spend] key usage $116.3755; guard base $116.6690; cap $230.00
+arm G main 2026-12-11T13:54:56Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1300, 'invalid': 0}; local $11.37
+[spend] key usage $117.5114; guard base $117.5457; cap $230.00
+arm G main 2026-12-11T13:55:48Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1400, 'invalid': 0}; local $12.24
+[spend] key usage $118.3254; guard base $118.4183; cap $230.00
+arm G main 2026-12-11T13:56:36Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1500, 'invalid': 0}; local $13.12
+[spend] key usage $118.6389; guard base $119.2924; cap $230.00
+arm G main 2026-12-11T13:57:33Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1600, 'invalid': 0}; local $13.99
+[spend] key usage $119.8736; guard base $120.1696; cap $230.00
+arm G main 2026-12-11T13:58:29Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1700, 'invalid': 0}; local $14.87
+[spend] key usage $120.6615; guard base $121.0464; cap $230.00
+arm G main 2026-12-11T13:59:20Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1800, 'invalid': 0}; local $15.74
+[spend] key usage $121.5474; guard base $121.9179; cap $230.00
+arm G main 2026-12-11T14:00:17Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 1900, 'invalid': 0}; local $16.62
+[spend] key usage $122.7345; guard base $122.7949; cap $230.00
+arm G main 2026-12-11T14:01:16Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2000, 'invalid': 0}; local $17.50
+[spend] key usage $122.9623; guard base $123.6707; cap $230.00
+arm G main 2026-12-11T14:02:00Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2100, 'invalid': 0}; local $18.37
+[spend] key usage $123.1817; guard base $124.5441; cap $230.00
+arm G main 2026-12-11T14:03:51Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2200, 'invalid': 0}; local $19.24
+[spend] key usage $125.4821; guard base $125.4821; cap $230.00
+arm G main 2026-12-11T14:08:43Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2300, 'invalid': 0}; local $20.06
+[spend] key usage $126.2901; guard base $126.3058; cap $230.00
+arm G main 2026-12-11T14:13:20Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2400, 'invalid': 0}; local $20.88
+[spend] key usage $127.1396; guard base $127.1396; cap $230.00
+arm G main 2026-12-11T14:18:42Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2500, 'invalid': 0}; local $21.69
+[spend] key usage $127.9581; guard base $127.9581; cap $230.00
+arm G main 2026-12-11T14:24:53Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2600, 'invalid': 0}; local $22.51
+[spend] key usage $128.7901; guard base $128.7901; cap $230.00
+arm G main 2026-12-11T14:30:10Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2700, 'invalid': 0}; local $23.33
+[spend] key usage $129.6154; guard base $129.6154; cap $230.00
+arm G main 2026-12-11T14:37:29Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2800, 'invalid': 0}; local $24.14
+[spend] key usage $130.3644; guard base $130.4289; cap $230.00
+arm G main 2026-12-11T14:46:47Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 2900, 'invalid': 0}; local $24.96
+[spend] key usage $131.3685; guard base $131.3685; cap $230.00
+arm G main 2026-12-11T14:51:18Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 3000, 'invalid': 0}; local $25.77
+[spend] key usage $132.2413; guard base $132.2413; cap $230.00
+arm G main 2026-12-11T14:57:19Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 3100, 'invalid': 0}; local $26.59
+[spend] key usage $133.0772; guard base $133.0772; cap $230.00
+arm G main 2026-12-11T15:08:06Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 3200, 'invalid': 0}; local $27.41
+[spend] key usage $134.0728; guard base $134.0728; cap $230.00
+arm G main 2026-12-11T15:12:52Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 3300, 'invalid': 0}; local $28.22
+[spend] key usage $134.8547; guard base $134.8872; cap $230.00
+arm G main 2026-12-11T15:17:36Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 3400, 'invalid': 0}; local $29.03
+[spend] key usage $135.6854; guard base $135.7019; cap $230.00
+arm G main 2026-12-11T15:22:53Z {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 3500, 'invalid': 0}; local $29.85
+[spend] key usage $136.5255; guard base $136.5255; cap $230.00
+arm G main finished {'queued_qwen3-235b-a22b-2507': 1794, 'queued_llama-4-scout': 1794, 'generated': 3588, 'invalid': 0}; stop reason: None; local $30.57

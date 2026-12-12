@@ -1,0 +1,57 @@
+{
+  "level": "L2",
+  "sets": {
+    "Jj": {
+      "units": 3157,
+      "no_draw": 0,
+      "no_rejected": 0,
+      "check_failed": 92,
+      "too_long": 46,
+      "pairs": 3019,
+      "steps": 94,
+      "mean_length_gap_tokens": -240.1473998012587,
+      "sha256": "8bbe94a00785b9bbd6bf89902c8b6d438585276259cf678d041587eac88b9feb"
+    },
+    "Js": {
+      "units": 3157,
+      "no_draw": 0,
+      "no_rejected": 0,
+      "check_failed": 91,
+      "too_long": 57,
+      "pairs": 3009,
+      "steps": 94,
+      "mean_length_gap_tokens": -213.0049850448654,
+      "sha256": "599a491764554ed67e20df71e141032d9bb110bf53b7d2efc7decdcb61ec8af7"
+    },
+    "Jx": {
+      "units": 3157,
+      "no_draw": 0,
+      "no_rejected": 0,
+      "check_failed": 88,
+      "too_long": 41,
+      "pairs": 3028,
+      "steps": 94,
+      "mean_length_gap_tokens": -252.29161162483487,
+      "sha256": "c264693b4f132a9ddf758a22d197c940ec9f439153393e782a1ebc102b98b2eb"
+    },
+    "Jn": {
+      "units": 3157,
+      "no_draw": 0,
+      "no_rejected": 0,
+      "check_failed": 146,
+      "too_long": 59,
+      "pairs": 2952,
+      "steps": 92,
+      "mean_length_gap_tokens": -144.6280487804878,
+      "sha256": "7c9b1a05e996e1330e32b896dae23bfd79768c4a980a131a0e20feab6809a093"
+    }
+  },
+  "flags": [
+    "length gap differs by over 10%: Jj -240 vs Js -213 tokens",
+    "length gap differs by over 10%: Jj -240 vs Jn -145 tokens",
+    "length gap differs by over 10%: Js -213 vs Jx -252 tokens",
+    "length gap differs by over 10%: Jn -145 vs Js -213 tokens",
+    "length gap differs by over 10%: Jn -145 vs Jx -252 tokens"
+  ],
+  "written": "2026-12-12T06:32:12Z"
+}

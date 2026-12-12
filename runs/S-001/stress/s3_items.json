@@ -1,0 +1,235 @@
+{
+  "test": "S3",
+  "draw_seed": 20261211,
+  "preregistration_sha256": "a581e4465d7f12008862c3d0fab68fec47d25c0bc9b4e000564ccc120ba2b3b7",
+  "items": [
+    {
+      "key": "J|2|15",
+      "role": "calibration"
+    },
+    {
+      "key": "J|3|18",
+      "role": "calibration"
+    },
+    {
+      "key": "J|1|79",
+      "role": "calibration"
+    },
+    {
+      "key": "S|2|55",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|1|77",
+      "role": "calibration"
+    },
+    {
+      "key": "S|3|0",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|3|2",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|2|6",
+      "role": "calibration"
+    },
+    {
+      "key": "J|1|6",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|3|65",
+      "role": "calibration"
+    },
+    {
+      "key": "S|3|70",
+      "role": "calibration"
+    },
+    {
+      "key": "S|2|90",
+      "role": "calibration"
+    },
+    {
+      "key": "S|3|33",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|2|44",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|2|46",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|1|31",
+      "role": "calibration"
+    },
+    {
+      "key": "S|2|65",
+      "role": "calibration"
+    },
+    {
+      "key": "S|1|58",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|1|58",
+      "role": "calibration"
+    },
+    {
+      "key": "S|1|9",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|2|18",
+      "role": "calibration"
+    },
+    {
+      "key": "S|2|45",
+      "role": "calibration"
+    },
+    {
+      "key": "J|3|53",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|1|49",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|3|34",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|1|20",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|2|43",
+      "role": "calibration"
+    },
+    {
+      "key": "J|2|34",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|3|81",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|3|87",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|2|9",
+      "role": "calibration"
+    },
+    {
+      "key": "J|1|69",
+      "role": "calibration"
+    },
+    {
+      "key": "J|3|32",
+      "role": "calibration"
+    },
+    {
+      "key": "S|1|92",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|1|76",
+      "role": "calibration"
+    },
+    {
+      "key": "S|2|97",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|3|23",
+      "role": "calibration"
+    },
+    {
+      "key": "J|2|65",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|3|27",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|3|5",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|2|87",
+      "role": "calibration"
+    },
+    {
+      "key": "S|1|94",
+      "role": "calibration"
+    },
+    {
+      "key": "S|3|39",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|3|59",
+      "role": "calibration"
+    },
+    {
+      "key": "S|3|37",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|2|56",
+      "role": "calibration"
+    },
+    {
+      "key": "J|2|57",
+      "role": "calibration"
+    },
+    {
+      "key": "S|2|81",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|3|99",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|2|22",
+      "role": "calibration"
+    },
+    {
+      "key": "S|2|80",
+      "role": "calibration"
+    },
+    {
+      "key": "S|1|89",
+      "role": "disagreement"
+    },
+    {
+      "key": "J|3|9",
+      "role": "disagreement"
+    },
+    {
+      "key": "S|1|44",
+      "role": "calibration"
+    }
+  ],
+  "keys_sha256": "09b686f9b3501af59cc992d7713ab728001b61ccad5f121f72847380dd836959",
+  "written_at": "2026-12-11T03:42:41Z",
+  "counts": {
+    "disagreement": {
+      "J": 11,
+      "S": 16
+    },
+    "calibration": {
+      "J": 11,
+      "S": 16
+    }
+  }
+}

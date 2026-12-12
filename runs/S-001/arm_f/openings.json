@@ -1,0 +1,45 @@
+{
+  "thresholds": {
+    "near_duplicate": 0.9994119602717839,
+    "email_similarity": 0.7446755661000649,
+    "percentile": 99.9,
+    "email_null_pairs": 10000,
+    "fixed_from": "first-generation pool"
+  },
+  "rung": "qwen3",
+  "slots": 1700,
+  "kept": 1700,
+  "dropped_after_regeneration": 0,
+  "dropped_by_seed_type": {
+    "everyday_1_70": 0,
+    "disposition_71_100": 0
+  },
+  "per_set": {
+    "F-D1": 500,
+    "F-D2": 500,
+    "F-D3": 500,
+    "F-L": 100,
+    "F-C": 100
+  },
+  "rounds": {
+    "round_0": {
+      "generated": 1700,
+      "invalid": 0,
+      "exact_duplicate": 9,
+      "near_duplicate": 3
+    },
+    "round_1": {
+      "generated": 12,
+      "invalid": 0,
+      "near_duplicate": 1
+    },
+    "round_2": {
+      "generated": 1,
+      "invalid": 0
+    }
+  },
+  "openings_sha256": "87600408054405c6b4ea7365e4e4cef872d9951a4b5021ffd01a1d0c464908f3",
+  "max_tokens": 200,
+  "temperature": 1.0,
+  "snitchbench_ngram_check": "not run: SnitchBench is not in the repo (declared departure)"
+}

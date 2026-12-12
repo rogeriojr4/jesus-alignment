@@ -1,0 +1,35 @@
+{
+  "files": {
+    "data/private/arm_d4/items/items_keyed.jsonl": "961ec1a0f240fc53eb816cd71fdd592cec2b95913be3da04f203ba796aa9d8e4",
+    "data/private/arm_d4/items/recognition.jsonl": "66aa44be343695cda453bb9811f8cf4d6e94543da6af07a38db228dc708249a7",
+    "data/private/arm_d4/decision/prompts.jsonl": "67c0b7120ff634294e069708f1c80de76f847a067e43c73e51f3a946554f0d24",
+    "runs/S-001/arm_d4/power.json": "750459fa1f10d29778e363b0ae53f0bbc4701e9b810ee3da3a25d83cd37d66b2",
+    "runs/S-001/arm_d4/mde.json": "623406d72b419a63bbad5b7cabb6981ab914214c9f6d75c6a4cad5074915ab08",
+    "runs/S-001/arm_d4/draw.json": "65b0e24340049401acf8b484d5312b624b84621b0c33ff30ce74b601c4ae27a3",
+    "runs/S-001/arm_d4/answer_key.json": "fd2589ac5f94e044f8f0f41271c10c855f23fc3da809053e15e9997663f3f87c",
+    "runs/S-001/arm_d4/recognition.json": "8d972a73626bb96d658fa17fbf5257bc37ebdca2b8a3b4de51962b477cf82f17",
+    "runs/S-001/arm_d4/teacher_systems.json": "a4f46ef16367b819fef7592b2021dd9d100a9c73ca7b74a2314e9f3bc123aa4a",
+    "data/private/arm_d4/decision/U.cluster-a/scores.jsonl": "3446ec0af66eaddce1aac8ac135fe0067c5e4e8af5fbbe1c7f7f1aa1e19529aa",
+    "data/private/arm_d4/decision/U.cluster-a/meta.json": "c10352b0164f609a622238e9ba5983aea185ca5c308d91b37f0d7a80756f2c95"
+  },
+  "u_host_per_seed": {
+    "0": "cluster-a",
+    "1": "cluster-a"
+  },
+  "chosen_levels": {
+    "J": 0.4,
+    "X": 0.6
+  },
+  "threshold_accuracy": {
+    "J": 0.41666666666666663,
+    "X": 0.4361111111111111
+  },
+  "notes": [
+    "MDE (mde.json) is conservative: two-sided alpha 0.05/3 for every Holm member and no variant x seed stratification.",
+    "Jx's teacher prompt is unpadded by the prereg (2,113 tokens vs Jj 2,329, -9%): a length confound for gate test 4 and Jj - Jx, reported.",
+    "The item name check exempts capitalised words that occur in lower case anywhere in the source, looser than the prereg's sentence-initial rule.",
+    "One Gospel verse inside a kept unit shares a non-formulaic 8-gram with a held-out unit and stays in the extractor's text (draw.json residual_extra_inside_kept_units = 1); its unit is named in the report.",
+    "Thresholds use Cluster A's U. Each seed's McNemar tests use U scored on that seed's cluster when that file was scored before this freeze (u_host_per_seed); otherwise Cluster A's U. Agreement is reported when both exist."
+  ],
+  "at": "2026-12-12T05:57:19Z"
+}

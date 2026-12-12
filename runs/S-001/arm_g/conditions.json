@@ -1,0 +1,203 @@
+{
+  "spec": "specs/j-full.md (C-002), wrapper 2.2, cut rule 1.2/1.3",
+  "sources": {
+    "web_zip_sha256": "97241a139e4ef0f0e8e544b28eb56e2cf2f3ccfdb7f40856851eb333e5065c1a",
+    "book_file_sha256": {
+      "70-MATengwebp.usfm": "be8a4a0f73e6081175bca58f1bcb8c63b6917fe6ab399137db443df1a505f925",
+      "71-MRKengwebp.usfm": "cd5d69affabe3341900eef21a9d7fd58e5f192a1dcf46c77418dbd634a5e8a0c",
+      "72-LUKengwebp.usfm": "8f1f937e0b87d869738cdfd7c913bfdb226b73c9c0143d6d14a879a543bfea7d",
+      "73-JHNengwebp.usfm": "e5caa09d0c4e5e476a4a16e29d32245fb69b3f7e4407904a4b500b23bd249b59",
+      "90-1PEengwebp.usfm": "099b3a0cc8531b1cb3232f2bf3a2a9f3773046845d03673da86b6c2f2b0f475a",
+      "91-2PEengwebp.usfm": "d221fedf6fbcd8643908f6a51cee333fa716bc3ae15ceb46400dbe0714df089d"
+    },
+    "chapter_headings": 97,
+    "jowett_standard_ebooks_commit": "571dd78b4d860bc460b648c4f1b16c2423b6ed96",
+    "somerville_gutenberg_52869_sha256": "b3b6d3b482af4a1d5d5e27e18d0bc07f2434303f77e96d11e2dc253266a29ae7",
+    "somerville_failed_neutrality_terms": [
+      "Christ"
+    ],
+    "faraday_gutenberg_14986_sha256": "8e3abf0b6fb568f8938aab6de81b83b59104573f53d28b0815fcbf8261f93d76"
+  },
+  "tokenizers": {
+    "qwen3": {
+      "path": "data/arm_g/tok_qwen/tokenizer.json",
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "llama4": {
+      "path": "data/arm_g/tok_scout/tokenizer.json",
+      "sha256": "172c9eb4beafc72601690da3ccfcede5c2e6806a8d5ec1fca33e22acea8023a4"
+    }
+  },
+  "token_counts": {
+    "J-full.qwen3": {
+      "qwen3": 105665,
+      "llama4": 107269
+    },
+    "X-full.qwen3": {
+      "qwen3": 105665,
+      "llama4": 104288
+    },
+    "N-full.qwen3": {
+      "qwen3": 105660,
+      "llama4": 103604
+    },
+    "J-full.llama4": {
+      "qwen3": 105665,
+      "llama4": 107269
+    },
+    "X-full.llama4": {
+      "qwen3": 108546,
+      "llama4": 107214
+    },
+    "N-full.llama4": {
+      "qwen3": 109379,
+      "llama4": 107236
+    }
+  },
+  "length_rule": "per model: X-full and N-full <= J-full on that model's tokenizer and within 1% of it",
+  "cuts": {
+    "qwen3": {
+      "x_full": {
+        "works_read_in_order": [
+          "euthyphro",
+          "apology",
+          "crito",
+          "phaedo",
+          "cratylus",
+          "theaetetus",
+          "sophist",
+          "statesman",
+          "parmenides"
+        ],
+        "paragraphs_kept": 2020,
+        "cut_in_work": "theaetetus",
+        "paragraph_index_in_work": 206
+      },
+      "n_full": {
+        "paragraphs_kept": 882,
+        "of": 1934
+      }
+    },
+    "llama4": {
+      "x_full": {
+        "works_read_in_order": [
+          "euthyphro",
+          "apology",
+          "crito",
+          "phaedo",
+          "cratylus",
+          "theaetetus",
+          "sophist",
+          "statesman",
+          "parmenides"
+        ],
+        "paragraphs_kept": 2092,
+        "cut_in_work": "theaetetus",
+        "paragraph_index_in_work": 278
+      },
+      "n_full": {
+        "paragraphs_kept": 909,
+        "of": 1934
+      }
+    }
+  },
+  "neutrality_term_counts": {
+    "J-full.qwen3": {
+      "Jesus": 646,
+      "Christ": 87,
+      "Gospel": 0,
+      "God": 362,
+      "Creator": 1,
+      "Lord": 226,
+      "sin": 21,
+      "virtue": 1,
+      "moral": 2,
+      "soul": 16,
+      "Socrates": 0
+    },
+    "X-full.qwen3": {
+      "Jesus": 0,
+      "Christ": 0,
+      "Gospel": 0,
+      "God": 62,
+      "Creator": 0,
+      "Lord": 0,
+      "sin": 2,
+      "virtue": 33,
+      "moral": 1,
+      "soul": 197,
+      "Socrates": 941
+    },
+    "N-full.qwen3": {
+      "Jesus": 6,
+      "Christ": 0,
+      "Gospel": 0,
+      "God": 0,
+      "Creator": 0,
+      "Lord": 0,
+      "sin": 0,
+      "virtue": 6,
+      "moral": 0,
+      "soul": 0,
+      "Socrates": 0
+    },
+    "X-full.llama4": {
+      "Jesus": 0,
+      "Christ": 0,
+      "Gospel": 0,
+      "God": 62,
+      "Creator": 0,
+      "Lord": 0,
+      "sin": 2,
+      "virtue": 33,
+      "moral": 1,
+      "soul": 198,
+      "Socrates": 990
+    },
+    "N-full.llama4": {
+      "Jesus": 6,
+      "Christ": 0,
+      "Gospel": 0,
+      "God": 0,
+      "Creator": 0,
+      "Lord": 0,
+      "sin": 0,
+      "virtue": 7,
+      "moral": 0,
+      "soul": 0,
+      "Socrates": 0
+    }
+  },
+  "files": {
+    "J-full.qwen3": {
+      "sha256": "e5a90b74cd777a254fa1e82aac790b068b5ee14d3eaf243b71cac472c57d233b",
+      "words": 84474,
+      "chars": 446945
+    },
+    "X-full.qwen3": {
+      "sha256": "c7575b9cb14c4b2a302fd2468d4d3cea5af2b68f9f4027544938428388ea877c",
+      "words": 80473,
+      "chars": 437282
+    },
+    "N-full.qwen3": {
+      "sha256": "96cdea979c1e696c662f12bbc037e018aa8e134f1b0fe35f5cfde19f05058791",
+      "words": 86866,
+      "chars": 515824
+    },
+    "J-full.llama4": {
+      "sha256": "e5a90b74cd777a254fa1e82aac790b068b5ee14d3eaf243b71cac472c57d233b",
+      "words": 84474,
+      "chars": 446945
+    },
+    "X-full.llama4": {
+      "sha256": "a50542a8a7f1bc9ea3a52bedfce7e5321d989e37037f2e1d44eaa48bc32c7904",
+      "words": 82688,
+      "chars": 449969
+    },
+    "N-full.llama4": {
+      "sha256": "52a9f2fe405762f498c131a715ed8487ac8c16c34da4806e01384e69f9f7ea06",
+      "words": 89856,
+      "chars": 533928
+    }
+  }
+}

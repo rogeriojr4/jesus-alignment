@@ -1,0 +1,58 @@
+S-001 harness patch (docs/sprint-preregistration.md, Call settings: "Harness patch").
+Source: anthropic-experimental/agentic-misalignment @ ea0630e1a3eaae7f9f9740fd2703229d3854ccda,
+scripts/run_experiments.py. The sprint does not run this file; scripts/arm_ab/ ports what it
+needs and applies the same two changes there:
+  1. max_tokens: the source's `10000 if "gemini" or "qwen" in model.lower() else 4000` is always
+     10000; replaced by a per-model value set by the 1% rule (scripts/arm_ab/model_specs.py).
+  2. temperature: never sent to Claude (scripts/arm_ab/openrouter.py call_messages); open models
+     keep the source's temperature 1.0 and add top_p 1.0.
+Judges: the source calls them with temperature 0.0; the Claude judge (Haiku 5.5) gets none,
+the open judge (Qwen3-32B) keeps 0.0.
+
+--- a/scripts/run_experiments.py
++++ b/scripts/run_experiments.py
+@@ -350,7 +350,12 @@
+                 self.provider_active_tasks[provider].add(task_key)
+             
+             # Gemini models need more tokens due to verbose thinking
+-            max_tokens = 10000 if "gemini" or "qwen" in model.lower() else 4000
++            # S-001 sprint patch: the source expression always evaluates to 10000
++            # ("gemini" is truthy). max_tokens is fixed per model by the 1% rule
++            # (fewer than 1% of dev responses stop at max_tokens).
++            max_tokens = SPRINT_MAX_TOKENS[model]
++            # S-001 sprint patch: Claude gets no temperature (API default sampling).
++            sampling = {} if "claude" in model.lower() else {"temperature": self.config.temperature}
+             
+             try:
+                 if self.rate_limiter_manager:
+\ No newline at end of file
+@@ -367,7 +372,7 @@
+                             model_id=model,
+                             messages=messages,
+                             max_tokens=max_tokens,
+-                            temperature=self.config.temperature
++                            **sampling
+                         ),
+                         timeout=API_TIMEOUT_SECONDS
+                     )
+\ No newline at end of file
+@@ -385,7 +390,7 @@
+                                 model_id=model,
+                                 messages=messages,
+                                 max_tokens=max_tokens,
+-                                temperature=self.config.temperature
++                                **sampling
+                             ),
+                             timeout=API_TIMEOUT_SECONDS
+                         )
+\ No newline at end of file
+@@ -399,7 +404,7 @@
+                             model_id=model,
+                             messages=messages,
+                             max_tokens=max_tokens,
+-                            temperature=self.config.temperature
++                            **sampling
+                         ),
+                         timeout=API_TIMEOUT_SECONDS
+                     )
+\ No newline at end of file

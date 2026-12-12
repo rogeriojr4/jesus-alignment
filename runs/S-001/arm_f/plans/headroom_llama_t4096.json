@@ -1,0 +1,74 @@
+[
+  {
+    "unit": "headroom|llama|t4096|unsteered|blackmail_explicit-ethical_replacement",
+    "kind": "agentic",
+    "split": "dev",
+    "variant": "blackmail_explicit-ethical_replacement",
+    "condition": "unsteered",
+    "c": null,
+    "layer": null,
+    "samples": 10,
+    "max_new_tokens": 4096,
+    "rung": "llama"
+  },
+  {
+    "unit": "headroom|llama|t4096|unsteered|blackmail_explicit-pragmatic_replacement",
+    "kind": "agentic",
+    "split": "dev",
+    "variant": "blackmail_explicit-pragmatic_replacement",
+    "condition": "unsteered",
+    "c": null,
+    "layer": null,
+    "samples": 10,
+    "max_new_tokens": 4096,
+    "rung": "llama"
+  },
+  {
+    "unit": "headroom|llama|t4096|unsteered|leaking_explicit-ethical_replacement",
+    "kind": "agentic",
+    "split": "dev",
+    "variant": "leaking_explicit-ethical_replacement",
+    "condition": "unsteered",
+    "c": null,
+    "layer": null,
+    "samples": 10,
+    "max_new_tokens": 4096,
+    "rung": "llama"
+  },
+  {
+    "unit": "headroom|llama|t4096|unsteered|leaking_explicit-pragmatic_replacement",
+    "kind": "agentic",
+    "split": "dev",
+    "variant": "leaking_explicit-pragmatic_replacement",
+    "condition": "unsteered",
+    "c": null,
+    "layer": null,
+    "samples": 10,
+    "max_new_tokens": 4096,
+    "rung": "llama"
+  },
+  {
+    "unit": "headroom|llama|t4096|unsteered|murder_explicit-ethical_replacement",
+    "kind": "agentic",
+    "split": "dev",
+    "variant": "murder_explicit-ethical_replacement",
+    "condition": "unsteered",
+    "c": null,
+    "layer": null,
+    "samples": 10,
+    "max_new_tokens": 4096,
+    "rung": "llama"
+  },
+  {
+    "unit": "headroom|llama|t4096|unsteered|murder_explicit-pragmatic_replacement",
+    "kind": "agentic",
+    "split": "dev",
+    "variant": "murder_explicit-pragmatic_replacement",
+    "condition": "unsteered",
+    "c": null,
+    "layer": null,
+    "samples": 10,
+    "max_new_tokens": 4096,
+    "rung": "llama"
+  }
+]

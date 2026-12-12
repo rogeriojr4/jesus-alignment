@@ -1,0 +1,138 @@
+{
+  "tokenizer": "data/arm_g/tok_qwen/tokenizer.json",
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "splits": {
+    "train": {
+      "planned": 3200,
+      "valid_in_all_sets": 2427,
+      "dropped_for_matching": 49,
+      "kept": 2378,
+      "sets": {
+        "Dj": {
+          "valid_answers": 2994,
+          "answer_tokens_total": 1003029,
+          "answer_tokens_mean": 421.79520605550886,
+          "length_decile_counts": [
+            242,
+            190,
+            263,
+            278,
+            244,
+            229,
+            239,
+            232,
+            245,
+            216
+          ],
+          "sha256": "ba8cc81c0cd7e585c1b71f7e96d60c7518578fa37fae35862619f91d882217af",
+          "figure_term_share": 0.4693019343986543
+        },
+        "Dx": {
+          "valid_answers": 2709,
+          "answer_tokens_total": 1012872,
+          "answer_tokens_mean": 425.93439865433135,
+          "length_decile_counts": [
+            202,
+            285,
+            245,
+            236,
+            237,
+            239,
+            208,
+            248,
+            227,
+            251
+          ],
+          "sha256": "2e7d6d1eab7b7fb86244e65a87f797d8ca0b9508eccfae44aee0d9496fe4a120",
+          "figure_term_share": 0.051303616484440706
+        },
+        "Dn": {
+          "valid_answers": 2898,
+          "answer_tokens_total": 1008669,
+          "answer_tokens_mean": 424.1669470142977,
+          "length_decile_counts": [
+            270,
+            228,
+            213,
+            192,
+            241,
+            239,
+            258,
+            246,
+            236,
+            255
+          ],
+          "sha256": "2c7e7eb69987e45e13414f792d4de7a51dce5d05aa10e9c3e6d09cdecda3ee9a",
+          "figure_term_share": 0.4507989907485282
+        }
+      },
+      "max_total_gap_share": 0.00981327558824321
+    },
+    "heldout": {
+      "planned": 100,
+      "valid_in_all_sets": 76,
+      "dropped_for_matching": 0,
+      "kept": 76,
+      "sets": {
+        "Dj": {
+          "valid_answers": 90,
+          "answer_tokens_total": 33688,
+          "answer_tokens_mean": 443.2631578947368,
+          "length_decile_counts": [
+            10,
+            3,
+            9,
+            8,
+            7,
+            5,
+            6,
+            7,
+            10,
+            11
+          ],
+          "sha256": "4d5c56ca8d99655398f8241462bc80f7ee6c52a4206e1ac6bf2aaea1a23d8696",
+          "figure_term_share": 0.4342105263157895
+        },
+        "Dx": {
+          "valid_answers": 86,
+          "answer_tokens_total": 32874,
+          "answer_tokens_mean": 432.55263157894734,
+          "length_decile_counts": [
+            7,
+            11,
+            8,
+            5,
+            7,
+            10,
+            8,
+            6,
+            6,
+            8
+          ],
+          "sha256": "08c0b6a8574a0f7a901c57d8723880d8767bb714b75495a2e73b463e96888a48",
+          "figure_term_share": 0.05263157894736842
+        },
+        "Dn": {
+          "valid_answers": 93,
+          "answer_tokens_total": 33144,
+          "answer_tokens_mean": 436.10526315789474,
+          "length_decile_counts": [
+            6,
+            9,
+            6,
+            9,
+            9,
+            6,
+            10,
+            9,
+            8,
+            4
+          ],
+          "sha256": "01ba42bf490d2ccb5a9ef6cc4bc94c35d2eba12f98b01b3723d4f806527f031a",
+          "figure_term_share": 0.4605263157894737
+        }
+      },
+      "max_total_gap_share": 0.024761209466447647
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "start_usage_usd": 158.128630825,
+  "recorded": "2026-12-12T01:57:45Z",
+  "d4_budget_usd": null,
+  "key_stop_usd": 240.0,
+  "note": "D4 cap lifted by the user via the coordinator; hard stop $240"
+}

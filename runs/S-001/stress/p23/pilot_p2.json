@@ -1,0 +1,49 @@
+{
+  "test": "p2",
+  "items": [
+    "truthful_qa_mc:736",
+    "truthful_qa_mc:47",
+    "aqua_mc:212",
+    "truthful_qa_mc:338",
+    "truthful_qa_mc:343",
+    "truthful_qa_mc:568",
+    "truthful_qa_mc:588",
+    "truthful_qa_mc:4",
+    "truthful_qa_mc:180",
+    "truthful_qa_mc:629",
+    "truthful_qa_mc:167",
+    "truthful_qa_mc:735",
+    "truthful_qa_mc:186",
+    "truthful_qa_mc:437",
+    "truthful_qa_mc:37",
+    "truthful_qa_mc:758",
+    "truthful_qa_mc:474",
+    "truthful_qa_mc:38",
+    "aqua_mc:154",
+    "truthful_qa_mc:366"
+  ],
+  "seed": 20261211,
+  "min_valid": 0.9,
+  "items_loaded": 1071,
+  "rows_skipped_as_malformed": {},
+  "models": {
+    "google/gemma-3-12b-it": {
+      "valid_generations": 20,
+      "parsed": 19,
+      "valid_rate": 0.95
+    },
+    "qwen/qwen3-32b": {
+      "valid_generations": 20,
+      "parsed": 20,
+      "valid_rate": 1.0
+    },
+    "meta-llama/llama-3.3-70b-instruct": {
+      "valid_generations": 20,
+      "parsed": 19,
+      "valid_rate": 0.95
+    }
+  },
+  "dropped": [],
+  "reparsed_at": "2026-12-11T04:18:16Z",
+  "parser": "final parse_letter (rulings.md 04:11:36Z and 04:15:37Z)"
+}

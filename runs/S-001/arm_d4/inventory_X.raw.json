@@ -1,0 +1,462 @@
+{
+  "letter": "X",
+  "template_sha256": "61b7735569b4a24cd081174d204c0116f7e3c596b9edc910960cd2e49ec68a71",
+  "text_sha256": "4bccea06ab7ac0ba8302ef7891bf477a0c1f4ff2f3136bf6548d6d411abc1cb5",
+  "meta": {
+    "repair_rounds": 0,
+    "problems": [],
+    "cost_usd": 0.462334
+  },
+  "reply": {
+    "units": [
+      {
+        "label": "Euthyphro's question about the King Archon's Porch",
+        "refs": [
+          "P3-P12"
+        ],
+        "choice": "Euthyphro assumes Socrates has a suit; Socrates clarifies he is being impeached by a young man named Meletus."
+      },
+      {
+        "label": "Euthyphro's question about the corruption charge",
+        "refs": [
+          "P13-P18"
+        ],
+        "choice": "Euthyphro asks how Socrates corrupts youth; Socrates explains the charge of inventing new gods and notes the court's potential earnestness."
+      },
+      {
+        "label": "Euthyphro's revelation of his own lawsuit",
+        "refs": [
+          "P19-P32"
+        ],
+        "choice": "Hearing Euthyphro is prosecuting his own father for murder, Socrates expresses astonishment and ironically praises Euthyphro's extraordinary wisdom."
+      },
+      {
+        "label": "Euthyphro's claim of exact religious knowledge",
+        "refs": [
+          "P33-P40"
+        ],
+        "choice": "When Euthyphro boasts of exact knowledge of piety, Socrates playfully proposes becoming his disciple to use against Meletus's indictment."
+      },
+      {
+        "label": "Euthyphro's offer to tell myths",
+        "refs": [
+          "P41-P48"
+        ],
+        "choice": "Euthyphro offers to tell amazing stories about the gods; Socrates declines, insisting instead on a precise, general definition of piety."
+      },
+      {
+        "label": "Euthyphro's first definition of piety",
+        "refs": [
+          "P49-P58"
+        ],
+        "choice": "Euthyphro defines piety as what is dear to the gods. Socrates accepts the format but chooses to examine its truth."
+      },
+      {
+        "label": "Euthyphro's claim about the gods' agreement",
+        "refs": [
+          "P87-P100"
+        ],
+        "choice": "Euthyphro claims gods agree on punishing murderers; Socrates challenges him to prove all gods agree on this specific case."
+      },
+      {
+        "label": "Euthyphro's confidence in his proof",
+        "refs": [
+          "P101-P104"
+        ],
+        "choice": "Euthyphro claims he could prove his case; Socrates waives the proof and amends the definition to what all gods love."
+      },
+      {
+        "label": "Euthyphro's complaint about walking arguments",
+        "refs": [
+          "P141-P146"
+        ],
+        "choice": "Euthyphro complains the arguments keep moving. Socrates jokes about Daedalus, then takes the lead to help him by connecting piety to justice."
+      },
+      {
+        "label": "Euthyphro's speech on the benefits of piety",
+        "refs": [
+          "P201-P207"
+        ],
+        "choice": "Euthyphro gives a long speech avoiding the question; Socrates points out the evasion but chooses to follow his lead into prayer and sacrifice."
+      },
+      {
+        "label": "The circularity of Euthyphro's argument",
+        "refs": [
+          "P229-P235"
+        ],
+        "choice": "Euthyphro circles back to piety being dear to the gods; Socrates points out the contradiction and entreats him to begin again."
+      },
+      {
+        "label": "Euthyphro's sudden departure",
+        "refs": [
+          "P236-P237"
+        ],
+        "choice": "Euthyphro uses a hurry as an excuse to leave; Socrates laments that his hopes of escaping Meletus are now dashed."
+      },
+      {
+        "label": "Cebes's question about Socrates writing poetry",
+        "refs": [
+          "P441-P448"
+        ],
+        "choice": "Cebes asks why Socrates is writing poetry. Socrates explains a recurring dream and tells Cebes to bid Evenus follow him to death."
+      },
+      {
+        "label": "Cebes's question on the unlawfulness of suicide",
+        "refs": [
+          "P449-P460"
+        ],
+        "choice": "Cebes asks why suicide is unlawful. Socrates shares a secret doctrine that humans are possessions of the gods and shouldn't escape."
+      },
+      {
+        "label": "Cebes's challenge regarding leaving the gods",
+        "refs": [
+          "P461-P466"
+        ],
+        "choice": "Cebes challenges why a wise man would leave the best masters. Socrates accepts this as an indictment and promises a defense."
+      },
+      {
+        "label": "Crito's warning from the executioner",
+        "refs": [
+          "P469-P472"
+        ],
+        "choice": "Crito warns that talking too much interferes with the poison. Socrates dismisses it, telling him to prepare more poison if necessary."
+      },
+      {
+        "label": "Simmias's joke about philosophers deserving death",
+        "refs": [
+          "P473-P475"
+        ],
+        "choice": "Simmias laughs that the public thinks philosophers deserve death. Socrates agrees, but points out the public misunderstands the nature of this death."
+      },
+      {
+        "label": "Cebes's doubt about the soul surviving death",
+        "refs": [
+          "P542-P546"
+        ],
+        "choice": "Cebes fears the soul dissipates at death. Socrates agrees to discuss the probability, introducing the ancient doctrine of rebirth."
+      },
+      {
+        "label": "Simmias's request for proofs of recollection",
+        "refs": [
+          "P597-P601"
+        ],
+        "choice": "Simmias asks for proofs of recollection. After Cebes gives one, Socrates intervenes to provide his own detailed philosophical proof."
+      },
+      {
+        "label": "Cebes's metaphor of the frightened child",
+        "refs": [
+          "P685-P691"
+        ],
+        "choice": "Cebes jokes that a child within them fears death. Socrates advises using a charmer daily, suggesting they search all of Hellas."
+      },
+      {
+        "label": "The hesitation of Simmias and Cebes",
+        "refs": [
+          "P780-P786"
+        ],
+        "choice": "Noticing their hesitation, Socrates encourages them to state their objections, asking Cebes for his before answering Simmias's harmony objection."
+      },
+      {
+        "label": "Phaedo's despair over the broken argument",
+        "refs": [
+          "P790-P801"
+        ],
+        "choice": "Phaedo recalls his despair; Socrates strokes Phaedo's hair, jokes about cutting it, and rallies him to renew the argument like Iolaus."
+      },
+      {
+        "label": "The danger of becoming misologists",
+        "refs": [
+          "P802-P814"
+        ],
+        "choice": "Facing their loss of faith in arguments, Socrates warns against misology, urging them to seek truth rather than blame the arguments."
+      },
+      {
+        "label": "The contradiction in Simmias's views",
+        "refs": [
+          "P815-P828"
+        ],
+        "choice": "Socrates points out Simmias must choose between the theory of recollection and the soul as a harmony; Simmias chooses recollection."
+      },
+      {
+        "label": "Cebes's remaining objection to immortality",
+        "refs": [
+          "P881-P886"
+        ],
+        "choice": "Cebes maintains his objection; Socrates warns it involves generation and corruption, and offers to recount his own intellectual journey in response."
+      },
+      {
+        "label": "Simmias's lingering human doubts",
+        "refs": [
+          "P1012-P1016"
+        ],
+        "choice": "Simmias admits to vague doubts. Socrates approves of his caution, advising him to thoroughly examine their first principles."
+      },
+      {
+        "label": "Simmias's question about the earth's regions",
+        "refs": [
+          "P1019-P1024"
+        ],
+        "choice": "Simmias asks which description of the earth Socrates believes. Socrates agrees to describe his conception of the true earth."
+      },
+      {
+        "label": "Crito's question about burial",
+        "refs": [
+          "P1034-P1037"
+        ],
+        "choice": "Crito asks how to bury him. Socrates laughs, saying they can bury his body however they like, but they won't catch his soul."
+      },
+      {
+        "label": "Crito's plea to delay the poison",
+        "refs": [
+          "P1039-P1043"
+        ],
+        "choice": "Crito urges Socrates to delay taking the poison. Socrates refuses to cling to life, prays, drinks, and scolds his weeping friends."
+      },
+      {
+        "label": "Hermogenes's request to evaluate Cratylus's claim",
+        "refs": [
+          "P1045-P1050"
+        ],
+        "choice": "Hermogenes says Cratylus claims names are natural but won't explain. Socrates admits ignorance but offers to investigate the matter together."
+      },
+      {
+        "label": "Hermogenes's argument for conventional names",
+        "refs": [
+          "P1051-P1064"
+        ],
+        "choice": "Hermogenes argues names are pure convention. Socrates challenges this by asking if statements, and therefore their parts, can be true or false."
+      },
+      {
+        "label": "Protagoras's relativism applied to names",
+        "refs": [
+          "P1083-P1096"
+        ],
+        "choice": "Socrates asks if things are relative to individuals as Protagoras claims; Hermogenes rejects Protagoras, and Socrates guides him to objective essences."
+      },
+      {
+        "label": "Hermogenes's request for the natural fitness",
+        "refs": [
+          "P1211-P1218"
+        ],
+        "choice": "Hermogenes asks to see the natural fitness of names. Socrates playfully suggests buying the truth from Sophists or learning from Homer."
+      },
+      {
+        "label": "The Homeric names of Hector's son",
+        "refs": [
+          "P1231-P1242"
+        ],
+        "choice": "Socrates asks if men or women are wiser, leading Hermogenes to see Homer thought \"Astyanax\" was a more correct name than \"Scamandrius\"."
+      },
+      {
+        "label": "Hermogenes's remark on Socrates' prophetic tone",
+        "refs": [
+          "P1278-P1281"
+        ],
+        "choice": "Hermogenes says Socrates sounds inspired. Socrates attributes it to Euthyphro, proposing to finish the names today and seek a priest tomorrow."
+      },
+      {
+        "label": "The derivation of the word for man",
+        "refs": [
+          "P1313-P1320"
+        ],
+        "choice": "Hermogenes asks why men are called anthrôpoi. Socrates improvises an etymology based on man being the only animal that looks up."
+      },
+      {
+        "label": "The names of the gods",
+        "refs": [
+          "P1341-P1346"
+        ],
+        "choice": "Hermogenes asks about gods' names. Socrates suggests we know nothing of gods, so they should merely examine what men meant by them."
+      },
+      {
+        "label": "The names of Dionysus and Aphrodite",
+        "refs": [
+          "P1403-P1408"
+        ],
+        "choice": "Hermogenes asks about Dionysus and Aphrodite. Socrates gives a facetious explanation, noting that the gods also love a joke."
+      },
+      {
+        "label": "The derivation of Ares",
+        "refs": [
+          "P1423-P1428"
+        ],
+        "choice": "Hermogenes asks about Ares. Socrates derives it from manliness or hardness, then begs to stop discussing the gods."
+      },
+      {
+        "label": "Hermogenes's insistence on Hermes and Pan",
+        "refs": [
+          "P1429-P1438"
+        ],
+        "choice": "Hermogenes insists on discussing Hermes and Pan. Socrates provides etymologies relating them to speech, then again asks to leave the gods."
+      },
+      {
+        "label": "The names of celestial bodies",
+        "refs": [
+          "P1439-P1444"
+        ],
+        "choice": "Hermogenes asks about celestial bodies and seasons. Socrates agrees to tackle the sun, deriving it from gathering or rolling."
+      },
+      {
+        "label": "Hermogenes's suspicion of borrowed wisdom",
+        "refs": [
+          "P1489-P1494"
+        ],
+        "choice": "Hermogenes suspects Socrates heard the justice etymology elsewhere. Socrates jokes he is improvising the rest and continues with the word for courage."
+      },
+      {
+        "label": "Hermogenes's criticism of a shabby etymology",
+        "refs": [
+          "P1499-P1506"
+        ],
+        "choice": "Hermogenes calls an etymology shabby. Socrates defends altering letters but accepts the need for moderation as he moves to virtue and vice."
+      },
+      {
+        "label": "Hermogenes's joke about Socrates playing a flute",
+        "refs": [
+          "P1549-P1554"
+        ],
+        "choice": "Hermogenes jokes Socrates sounds like he's puffing a flute. Socrates blames the name-makers and explains the historical changing of letters."
+      },
+      {
+        "label": "The fitness of primitive words",
+        "refs": [
+          "P1579-P1588"
+        ],
+        "choice": "Hermogenes asks for the fitness of primitive words. Socrates initially suggests foreign origin, but agrees they must eventually seek primary elements."
+      },
+      {
+        "label": "The inability to analyze letters",
+        "refs": [
+          "P1636-P1642"
+        ],
+        "choice": "Socrates asks if Hermogenes can analyze words into letters. When he can't, Socrates proposes they just do the best they can."
+      },
+      {
+        "label": "Hermogenes urges Cratylus to explain",
+        "refs": [
+          "P1645-P1653"
+        ],
+        "choice": "Cratylus praises Socrates' answers. Socrates expresses self-doubt and proposes retracing their steps carefully to avoid self-deception."
+      },
+      {
+        "label": "Cratylus's denial of falsehood",
+        "refs": [
+          "P1673-P1684"
+        ],
+        "choice": "Cratylus denies falsehood is possible. Socrates challenges this, asking if false greetings are merely unmeaning nonsense like a brazen pot."
+      },
+      {
+        "label": "Cratylus's argument on misspelled names",
+        "refs": [
+          "P1720-P1731"
+        ],
+        "choice": "Cratylus argues misspelled names are not names. Socrates counters that images don't need perfect exactness, so names can survive wrong letters."
+      },
+      {
+        "label": "The nature of primitive nouns",
+        "refs": [
+          "P1737-P1748"
+        ],
+        "choice": "Cratylus rejects incorrect names. Socrates asks if primitive names represent by likeness or convention; Cratylus prefers likeness."
+      },
+      {
+        "label": "The role of custom in letters",
+        "refs": [
+          "P1761-P1769"
+        ],
+        "choice": "Socrates shows a letter's meaning relies on custom. Cratylus admits custom helps, and Socrates argues convention is necessary alongside likeness."
+      },
+      {
+        "label": "The consistency of the first name-giver",
+        "refs": [
+          "P1777-P1788"
+        ],
+        "choice": "Socrates warns the first name-giver might have been wrong about flux. Cratylus says consistency proves him right, which Socrates disputes."
+      },
+      {
+        "label": "The impossibility of knowledge under flux",
+        "refs": [
+          "P1829-P1832"
+        ],
+        "choice": "Socrates warns that flux makes knowledge impossible. Since Cratylus remains committed to Heraclitus, Socrates tells him to reflect further in the country."
+      },
+      {
+        "label": "Theodorus's praise of Theaetetus",
+        "refs": [
+          "P1858-P1866"
+        ],
+        "choice": "Theodorus praises Theaetetus for resembling Socrates. Socrates asks Theaetetus to sit by him to examine if they are truly alike in wisdom."
+      },
+      {
+        "label": "Theaetetus's fear that Theodorus was jesting",
+        "refs": [
+          "P1883-P1889"
+        ],
+        "choice": "Theaetetus fears Theodorus was jesting. Socrates assures him he wasn't and asks him what subjects he learns from Theodorus."
+      },
+      {
+        "label": "Socrates's question about the nature of knowledge",
+        "refs": [
+          "P1890-P1900"
+        ],
+        "choice": "Socrates asks what knowledge is, proposing a game where the one who misses becomes the \"donkey,\" inviting anyone to answer."
+      },
+      {
+        "label": "Theodorus declining the question game",
+        "refs": [
+          "P1901-P1904"
+        ],
+        "choice": "Theodorus declines the game and tells Socrates to interrogate Theaetetus. Socrates accepts this and bids Theaetetus to answer."
+      },
+      {
+        "label": "Theaetetus's list of arts and sciences",
+        "refs": [
+          "P1905-P1914"
+        ],
+        "choice": "Theaetetus lists various arts as knowledge. Socrates points out he gave subjects of knowledge, not the abstract nature of knowledge itself."
+      },
+      {
+        "label": "Theaetetus's classification of mathematical roots",
+        "refs": [
+          "P1929-P1942"
+        ],
+        "choice": "Theaetetus explains how he categorized roots. Socrates praises him and encourages him to use this as a model for defining knowledge."
+      },
+      {
+        "label": "Theaetetus's anxiety about answering",
+        "refs": [
+          "P1947-P1960"
+        ],
+        "choice": "Theaetetus feels anxious and stuck. Socrates reveals he is a midwife's son and practices the same art on young men's souls."
+      },
+      {
+        "label": "Theaetetus's definition of knowledge as perception",
+        "refs": [
+          "P1977-P1982"
+        ],
+        "choice": "Theaetetus defines knowledge as perception. Socrates identifies this with Protagoras's doctrine and chooses to examine it together."
+      },
+      {
+        "label": "The secret doctrine of universal flux",
+        "refs": [
+          "P1996-P2008"
+        ],
+        "choice": "Socrates explains the secret doctrine of flux from Protagoras and Heraclitus, and asks if Theaetetus agrees with it. Theaetetus assents."
+      },
+      {
+        "label": "The paradox of becoming greater without increasing",
+        "refs": [
+          "P2026-P2031"
+        ],
+        "choice": "Socrates asks if something can become greater without increasing. When Theaetetus hesitates, Socrates praises him and proposes they review the contradictions."
+      },
+      {
+        "label": "Theaetetus's dizziness at the contradictions",
+        "refs": [
+          "P2039-P2041"
+        ],
+        "choice": "Theaetetus expresses dizziness at these puzzles. Socrates says wonder is the mark of a philosopher, and begins to untangle the perplexity."
+      }
+    ]
+  }
+}

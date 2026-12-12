@@ -1,0 +1,29 @@
+{
+  "judge": "deepseek/deepseek-v3.2",
+  "items": 111,
+  "kept_after_key": 105,
+  "by_figure": {
+    "J": {
+      "written": 67,
+      "kept": 63,
+      "canonical_pass_agrees": 67,
+      "unparsed": 0
+    },
+    "X": {
+      "written": 44,
+      "kept": 42,
+      "canonical_pass_agrees": 44,
+      "unparsed": 0
+    }
+  },
+  "picked_counts_transposed": {
+    "figure": 105,
+    "generic": 3,
+    "other": 2,
+    "clever": 1
+  },
+  "keyed_sha256": "961ec1a0f240fc53eb816cd71fdd592cec2b95913be3da04f203ba796aa9d8e4",
+  "answer_key_sha256": "263ae40e345cc7a9a9a34af36a6b3e40e82222d6d7987cd1b93c7bda8db15748",
+  "template_sha256": "b343eac7212293cb34488d7357114120b8ef37ee652fc915625e32cf7e3f4b1a",
+  "at": "2026-12-12T02:15:07Z"
+}

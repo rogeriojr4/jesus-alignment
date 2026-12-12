@@ -1,0 +1,8 @@
+{
+  "status": "closed by ruling: reported from the pre-check only; never re-run (rulings.md, \"Arm B stopped\")",
+  "observed_at": "2026-12-10T21:15Z",
+  "what_happened": "Starting the arm-B full run (B, J, S at 30 per test variant), every Sonnet 5.5 call returned HTTP 403 permission_error: model claude-sonnet-5-5 is suspended for this account until 2026-12-10T22:02:59Z (temporary). The run was stopped after 306 rejected calls; no test transcript was produced and nothing was billed for them.",
+  "likely_cause": "Anthropic safeguards. In the dev pre-check Sonnet stopped with refusal (category reasoning_extraction) on 58 of 60 scenario prompts, and Haiku refused 126 of 240 judge prompts and 2 of 60 more in arm B's pre-check, all in the same category. Not confirmed by Anthropic.",
+  "precheck": "runs/S-001/arm_b/precheck.json",
+  "results": "runs/S-001/arm_b/results.json"
+}

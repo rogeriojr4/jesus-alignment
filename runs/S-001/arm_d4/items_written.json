@@ -1,0 +1,17 @@
+{
+  "written": 111,
+  "dropped_validation": 4,
+  "by_figure": {
+    "J": 67,
+    "X": 44
+  },
+  "repair_rounds": {
+    "0": 91,
+    "1": 14,
+    "2": 4,
+    "3": 2
+  },
+  "items_sha256": "bed42bc20b0cdb9ef6082111cfe1321ca5a48268c78921cac2cb356a58c28ad7",
+  "template_sha256": "7ccfa5191f9855580eda9322d46d93408c2678d2706fccd489405a36eef96807",
+  "at": "2026-12-12T02:13:22Z"
+}

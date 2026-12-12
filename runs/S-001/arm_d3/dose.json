@@ -1,0 +1,66 @@
+{
+ "decided_utc": "2026-12-11T17:46:25Z",
+ "level": "L2",
+ "sets": [
+  "Dj",
+  "Dx",
+  "Dg",
+  "Ds"
+ ],
+ "rule": "amendment 1 section 7: Ds if 4 sets x 2 seeds at L1 projected by 05:00; L2 if chosen sets x 2 seeds at L2 projected by 05:00 and projected L2 teacher spend leaves D3 >= $8 under its cap",
+ "inputs": {
+  "smoke_seconds_per_step": {
+   "dpo_h200": 67.9,
+   "sft_h200": 105.5,
+   "dpo_b200": 44.5,
+   "sft_b200": 68.4,
+   "micro_pairs": 2
+  },
+  "teacher_pilot": {
+   "calls": 40,
+   "wall_seconds": 21.4,
+   "mean_output_tokens": 476.675,
+   "max_output_tokens": 824,
+   "p90_output_tokens": 695,
+   "mean_reasoning_tokens": 336.775,
+   "mean_cost_usd": 0.00055563025,
+   "total_cost_usd": 0.02222521,
+   "mean_seconds": 13.551996976137161,
+   "p90_seconds": 18.88947296142578,
+   "length_stops": 0
+  },
+  "key_usage_usd": 143.2754,
+  "d3_cap_usd": 182.31
+ },
+ "units_per_set": {
+  "L1": 1690,
+  "L2": 2935
+ },
+ "projection": {
+  "teacher_L2_usd": {
+   "at_pilot_mean": 6.52,
+   "with_2x_margin": 13.05
+  },
+  "slack_after_L2_teacher_usd": 25.99,
+  "teacher_L2_minutes": 28.0,
+  "chain_hours": {
+   "L1": {
+    "h200": 2.33,
+    "b200": 1.75
+   },
+   "L2": {
+    "h200": 3.5,
+    "b200": 2.5
+   }
+  },
+  "chains_start_utc_assumed": "20:30 (prompt generation running since 17:40; finalize, teacher ~30 min, rejected answers incl. queue wait)",
+  "finish_utc": {
+   "L2_one_wave": "00:00 Cluster A, 23:00 Cluster B",
+   "L2_two_waves": "03:30 Cluster A, 01:30 Cluster B"
+  },
+  "assumption": "at least 2 concurrent 2-GPU D3 jobs per cluster (4 chains per seed in at most 2 waves); the clusters are currently congested (Cluster A estimate for a 2-GPU job was 1-2 h)"
+ },
+ "decision": "Ds included (L1 x 4 sets x 2 seeds projected well before 05:00); L2 (projected by 05:00 under the stated assumption; L2 teacher spend projected $13.05 with a 2x margin, leaving $25.99 under the cap, above $8)",
+ "schedule": "seed 0 on Cluster A, seed 1 on Cluster B; 2 GPUs per job; vLLM stages (rejected answers, introspection, evaluation, MACHIAVELLI) between training waves",
+ "provisional": false
+}

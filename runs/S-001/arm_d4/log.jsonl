@@ -1,0 +1,214 @@
+{"at": "2026-12-12T02:00:37Z", "event": "extractor_call", "step": "jn", "attempt": 1, "problems": 0, "input_tokens": 170, "output_tokens": 1888, "cost_usd": 0.022996}
+{"at": "2026-12-12T02:00:57Z", "event": "extractor_call", "step": "protective J", "attempt": 1, "problems": 0, "input_tokens": 191, "output_tokens": 5098, "cost_usd": 0.061558}
+{"at": "2026-12-12T02:01:26Z", "event": "extractor_call", "step": "protective X", "attempt": 1, "problems": 0, "input_tokens": 192, "output_tokens": 4279, "cost_usd": 0.051732}
+{"at": "2026-12-12T02:02:10Z", "event": "extractor_call", "step": "inventory X", "attempt": 1, "problems": 0, "input_tokens": 116063, "output_tokens": 19184, "cost_usd": 0.462334}
+{"at": "2026-12-12T02:02:10Z", "event": "inventory", "letter": "X", "extractor_units": 64, "units": 66, "kept": 2, "drawable": 64}
+{"at": "2026-12-12T02:03:39Z", "event": "extractor_call", "step": "inventory J", "attempt": 1, "problems": 0, "input_tokens": 128341, "output_tokens": 41113, "cost_usd": 0.750038}
+{"at": "2026-12-12T02:03:39Z", "event": "inventory", "letter": "J", "extractor_units": 124, "units": 121, "kept": 5, "drawable": 116}
+{"at": "2026-12-12T02:03:55Z", "event": "draw", "sha256": "65b0e24340049401acf8b484d5312b624b84621b0c33ff30ce74b601c4ae27a3"}
+{"at": "2026-12-12T02:04:40Z", "event": "extractor_call", "step": "item J004", "attempt": 1, "problems": 0, "input_tokens": 1032, "output_tokens": 2546, "cost_usd": 0.032616}
+{"at": "2026-12-12T02:04:41Z", "event": "extractor_call", "step": "item J022", "attempt": 1, "problems": 0, "input_tokens": 773, "output_tokens": 2803, "cost_usd": 0.035182}
+{"at": "2026-12-12T02:04:43Z", "event": "extractor_call", "step": "item J025", "attempt": 1, "problems": 0, "input_tokens": 1236, "output_tokens": 3254, "cost_usd": 0.04152}
+{"at": "2026-12-12T02:04:43Z", "event": "extractor_call", "step": "item J101", "attempt": 1, "problems": 0, "input_tokens": 933, "output_tokens": 3246, "cost_usd": 0.040818}
+{"at": "2026-12-12T02:04:43Z", "event": "extractor_call", "step": "item J104", "attempt": 1, "problems": 0, "input_tokens": 658, "output_tokens": 3384, "cost_usd": 0.041924}
+{"at": "2026-12-12T02:04:43Z", "event": "extractor_call", "step": "item J036", "attempt": 1, "problems": 0, "input_tokens": 1331, "output_tokens": 3232, "cost_usd": 0.041446}
+{"at": "2026-12-12T02:04:45Z", "event": "extractor_call", "step": "item J010", "attempt": 1, "problems": 0, "input_tokens": 1271, "output_tokens": 3592, "cost_usd": 0.045646}
+{"at": "2026-12-12T02:04:45Z", "event": "extractor_call", "step": "item J109", "attempt": 1, "problems": 0, "input_tokens": 631, "output_tokens": 3603, "cost_usd": 0.044498}
+{"at": "2026-12-12T02:04:48Z", "event": "extractor_call", "step": "item J082", "attempt": 1, "problems": 0, "input_tokens": 907, "output_tokens": 3930, "cost_usd": 0.048974}
+{"at": "2026-12-12T02:04:48Z", "event": "extractor_call", "step": "item J065", "attempt": 1, "problems": 0, "input_tokens": 597, "output_tokens": 4106, "cost_usd": 0.050466}
+{"at": "2026-12-12T02:04:49Z", "event": "extractor_call", "step": "seeds Jn", "attempt": 1, "problems": 0, "input_tokens": 517, "output_tokens": 7568, "cost_usd": 0.09185}
+{"at": "2026-12-12T02:04:49Z", "event": "extractor_call", "step": "item J007", "attempt": 1, "problems": 0, "input_tokens": 743, "output_tokens": 4670, "cost_usd": 0.057526}
+{"at": "2026-12-12T02:04:50Z", "event": "extractor_call", "step": "item J041", "attempt": 1, "problems": 2, "input_tokens": 771, "output_tokens": 4391, "cost_usd": 0.054234}
+{"at": "2026-12-12T02:04:52Z", "event": "extractor_call", "step": "item J111", "attempt": 1, "problems": 0, "input_tokens": 634, "output_tokens": 5182, "cost_usd": 0.063452}
+{"at": "2026-12-12T02:05:03Z", "event": "extractor_call", "step": "item J119", "attempt": 1, "problems": 0, "input_tokens": 663, "output_tokens": 3245, "cost_usd": 0.040266}
+{"at": "2026-12-12T02:05:06Z", "event": "extractor_call", "step": "item J020", "attempt": 1, "problems": 0, "input_tokens": 1370, "output_tokens": 7079, "cost_usd": 0.087688}
+{"at": "2026-12-12T02:05:06Z", "event": "extractor_call", "step": "item J053", "attempt": 1, "problems": 0, "input_tokens": 876, "output_tokens": 4509, "cost_usd": 0.05586}
+{"at": "2026-12-12T02:05:06Z", "event": "extractor_call", "step": "item J066", "attempt": 1, "problems": 0, "input_tokens": 651, "output_tokens": 3334, "cost_usd": 0.04131}
+{"at": "2026-12-12T02:05:06Z", "event": "extractor_call", "step": "item J090", "attempt": 1, "problems": 0, "input_tokens": 780, "output_tokens": 3931, "cost_usd": 0.048732}
+{"at": "2026-12-12T02:05:06Z", "event": "extractor_call", "step": "item J056", "attempt": 1, "problems": 0, "input_tokens": 1080, "output_tokens": 8074, "cost_usd": 0.099048}
+{"at": "2026-12-12T02:05:07Z", "event": "extractor_call", "step": "item J110", "attempt": 1, "problems": 0, "input_tokens": 1216, "output_tokens": 3103, "cost_usd": 0.039668}
+{"at": "2026-12-12T02:05:09Z", "event": "extractor_call", "step": "item J072", "attempt": 1, "problems": 1, "input_tokens": 957, "output_tokens": 8621, "cost_usd": 0.105366}
+{"at": "2026-12-12T02:05:10Z", "event": "extractor_call", "step": "item J054", "attempt": 1, "problems": 0, "input_tokens": 1076, "output_tokens": 5124, "cost_usd": 0.06364}
+{"at": "2026-12-12T02:05:10Z", "event": "extractor_call", "step": "item J103", "attempt": 1, "problems": 0, "input_tokens": 760, "output_tokens": 5205, "cost_usd": 0.06398}
+{"at": "2026-12-12T02:05:12Z", "event": "extractor_call", "step": "item J005", "attempt": 1, "problems": 0, "input_tokens": 664, "output_tokens": 5207, "cost_usd": 0.063812}
+{"at": "2026-12-12T02:05:12Z", "event": "extractor_call", "step": "item J069", "attempt": 1, "problems": 0, "input_tokens": 625, "output_tokens": 3524, "cost_usd": 0.043538}
+{"at": "2026-12-12T02:05:16Z", "event": "extractor_call", "step": "extract J", "attempt": 1, "problems": 0, "input_tokens": 78693, "output_tokens": 13448, "cost_usd": 0.318762}
+{"at": "2026-12-12T02:05:17Z", "event": "extractor_call", "step": "item J041", "attempt": 2, "problems": 0, "input_tokens": 1453, "output_tokens": 4970, "cost_usd": 0.062546}
+{"at": "2026-12-12T02:05:17Z", "event": "extractor_call", "step": "item J106", "attempt": 1, "problems": 1, "input_tokens": 606, "output_tokens": 6262, "cost_usd": 0.076356}
+{"at": "2026-12-12T02:05:20Z", "event": "extractor_call", "step": "item J008", "attempt": 1, "problems": 0, "input_tokens": 966, "output_tokens": 5663, "cost_usd": 0.069888}
+{"at": "2026-12-12T02:05:23Z", "event": "extractor_call", "step": "item J118", "attempt": 1, "problems": 0, "input_tokens": 552, "output_tokens": 7328, "cost_usd": 0.08904}
+{"at": "2026-12-12T02:05:23Z", "event": "extractor_call", "step": "extract X", "attempt": 1, "problems": 5, "input_tokens": 79522, "output_tokens": 15540, "cost_usd": 0.345524}
+{"at": "2026-12-12T02:05:25Z", "event": "extractor_call", "step": "item J024", "attempt": 1, "problems": 1, "input_tokens": 675, "output_tokens": 2510, "cost_usd": 0.03147}
+{"at": "2026-12-12T02:05:25Z", "event": "extractor_call", "step": "item J092", "attempt": 1, "problems": 0, "input_tokens": 551, "output_tokens": 3669, "cost_usd": 0.04513}
+{"at": "2026-12-12T02:05:25Z", "event": "extractor_call", "step": "item J096", "attempt": 1, "problems": 0, "input_tokens": 1020, "output_tokens": 2821, "cost_usd": 0.035892}
+{"at": "2026-12-12T02:05:28Z", "event": "extractor_call", "step": "item J057", "attempt": 1, "problems": 0, "input_tokens": 984, "output_tokens": 3277, "cost_usd": 0.041292}
+{"at": "2026-12-12T02:05:30Z", "event": "extractor_call", "step": "item J032", "attempt": 1, "problems": 0, "input_tokens": 861, "output_tokens": 4020, "cost_usd": 0.049962}
+{"at": "2026-12-12T02:05:35Z", "event": "extractor_call", "step": "item J062", "attempt": 1, "problems": 0, "input_tokens": 787, "output_tokens": 4581, "cost_usd": 0.056546}
+{"at": "2026-12-12T02:05:35Z", "event": "extractor_call", "step": "item J006", "attempt": 1, "problems": 0, "input_tokens": 691, "output_tokens": 3824, "cost_usd": 0.04727}
+{"at": "2026-12-12T02:05:40Z", "event": "extractor_call", "step": "item J085", "attempt": 1, "problems": 0, "input_tokens": 595, "output_tokens": 5882, "cost_usd": 0.071774}
+{"at": "2026-12-12T02:05:45Z", "event": "extractor_call", "step": "item J084", "attempt": 1, "problems": 0, "input_tokens": 504, "output_tokens": 3557, "cost_usd": 0.043692}
+{"at": "2026-12-12T02:05:46Z", "event": "extractor_call", "step": "item J072", "attempt": 2, "problems": 1, "input_tokens": 1615, "output_tokens": 6336, "cost_usd": 0.079262}
+{"at": "2026-12-12T02:05:46Z", "event": "extractor_call", "step": "item J026", "attempt": 1, "problems": 1, "input_tokens": 1368, "output_tokens": 3101, "cost_usd": 0.039948}
+{"at": "2026-12-12T02:05:48Z", "event": "extractor_call", "step": "item J029", "attempt": 1, "problems": 0, "input_tokens": 879, "output_tokens": 3858, "cost_usd": 0.048054}
+{"at": "2026-12-12T02:05:49Z", "event": "extractor_call", "step": "item J049", "attempt": 1, "problems": 0, "input_tokens": 1054, "output_tokens": 5557, "cost_usd": 0.068792}
+{"at": "2026-12-12T02:05:50Z", "event": "extractor_call", "step": "item J071", "attempt": 1, "problems": 1, "input_tokens": 533, "output_tokens": 5376, "cost_usd": 0.065578}
+{"at": "2026-12-12T02:05:50Z", "event": "extractor_call", "step": "item J047", "attempt": 1, "problems": 0, "input_tokens": 812, "output_tokens": 7000, "cost_usd": 0.085624}
+{"at": "2026-12-12T02:05:51Z", "event": "extractor_call", "step": "item J097", "attempt": 1, "problems": 0, "input_tokens": 1085, "output_tokens": 6332, "cost_usd": 0.078154}
+{"at": "2026-12-12T02:05:51Z", "event": "extractor_call", "step": "js", "attempt": 1, "problems": 0, "input_tokens": 799, "output_tokens": 5093, "cost_usd": 0.062714}
+{"at": "2026-12-12T02:05:53Z", "event": "extractor_call", "step": "item J061", "attempt": 1, "problems": 0, "input_tokens": 953, "output_tokens": 3641, "cost_usd": 0.045598}
+{"at": "2026-12-12T02:05:53Z", "event": "extractor_call", "step": "item J024", "attempt": 2, "problems": 2, "input_tokens": 1246, "output_tokens": 4710, "cost_usd": 0.059012}
+{"at": "2026-12-12T02:05:54Z", "event": "extractor_call", "step": "item J091", "attempt": 1, "problems": 0, "input_tokens": 593, "output_tokens": 4508, "cost_usd": 0.055282}
+{"at": "2026-12-12T02:05:55Z", "event": "extractor_call", "step": "item J106", "attempt": 2, "problems": 1, "input_tokens": 1141, "output_tokens": 6248, "cost_usd": 0.077258}
+{"at": "2026-12-12T02:05:57Z", "event": "extractor_call", "step": "item J055", "attempt": 1, "problems": 0, "input_tokens": 895, "output_tokens": 3252, "cost_usd": 0.040814}
+{"at": "2026-12-12T02:06:04Z", "event": "extractor_call", "step": "extract X", "attempt": 2, "problems": 1, "input_tokens": 81868, "output_tokens": 6965, "cost_usd": 0.247316}
+{"at": "2026-12-12T02:06:13Z", "event": "extractor_call", "step": "item J071", "attempt": 2, "problems": 0, "input_tokens": 1027, "output_tokens": 3638, "cost_usd": 0.04571}
+{"at": "2026-12-12T02:06:14Z", "event": "extractor_call", "step": "item J018", "attempt": 1, "problems": 0, "input_tokens": 996, "output_tokens": 6496, "cost_usd": 0.079944}
+{"at": "2026-12-12T02:06:14Z", "event": "extractor_call", "step": "item J016", "attempt": 1, "problems": 1, "input_tokens": 531, "output_tokens": 5829, "cost_usd": 0.07101}
+{"at": "2026-12-12T02:06:15Z", "event": "extractor_call", "step": "item J033", "attempt": 1, "problems": 0, "input_tokens": 900, "output_tokens": 2949, "cost_usd": 0.037188}
+{"at": "2026-12-12T02:06:15Z", "event": "extractor_call", "step": "item J080", "attempt": 1, "problems": 0, "input_tokens": 761, "output_tokens": 5291, "cost_usd": 0.065014}
+{"at": "2026-12-12T02:06:16Z", "event": "extractor_call", "step": "seeds Jj", "attempt": 1, "problems": 0, "input_tokens": 796, "output_tokens": 8199, "cost_usd": 0.09998}
+{"at": "2026-12-12T02:06:20Z", "event": "extractor_call", "step": "item J063", "attempt": 1, "problems": 0, "input_tokens": 663, "output_tokens": 4532, "cost_usd": 0.05571}
+{"at": "2026-12-12T02:06:20Z", "event": "extractor_call", "step": "item J088", "attempt": 1, "problems": 0, "input_tokens": 580, "output_tokens": 4486, "cost_usd": 0.054992}
+{"at": "2026-12-12T02:06:26Z", "event": "extractor_call", "step": "item J003", "attempt": 1, "problems": 0, "input_tokens": 918, "output_tokens": 6497, "cost_usd": 0.0798}
+{"at": "2026-12-12T02:06:27Z", "event": "extractor_call", "step": "item J046", "attempt": 1, "problems": 0, "input_tokens": 569, "output_tokens": 5255, "cost_usd": 0.064198}
+{"at": "2026-12-12T02:06:32Z", "event": "extractor_call", "step": "item J112", "attempt": 1, "problems": 0, "input_tokens": 632, "output_tokens": 2583, "cost_usd": 0.03226}
+{"at": "2026-12-12T02:06:33Z", "event": "extractor_call", "step": "item J077", "attempt": 1, "problems": 0, "input_tokens": 644, "output_tokens": 3095, "cost_usd": 0.038428}
+{"at": "2026-12-12T02:06:34Z", "event": "extractor_call", "step": "item J042", "attempt": 1, "problems": 0, "input_tokens": 1063, "output_tokens": 6857, "cost_usd": 0.08441}
+{"at": "2026-12-12T02:06:35Z", "event": "extractor_call", "step": "item J052", "attempt": 1, "problems": 0, "input_tokens": 777, "output_tokens": 3021, "cost_usd": 0.037806}
+{"at": "2026-12-12T02:06:37Z", "event": "extractor_call", "step": "extract X", "attempt": 3, "problems": 0, "input_tokens": 81818, "output_tokens": 6005, "cost_usd": 0.235696}
+{"at": "2026-12-12T02:06:37Z", "event": "extractor_call", "step": "item J026", "attempt": 2, "problems": 0, "input_tokens": 2063, "output_tokens": 8881, "cost_usd": 0.110698}
+{"at": "2026-12-12T02:06:44Z", "event": "extractor_call", "step": "item J072", "attempt": 3, "problems": 1, "input_tokens": 1617, "output_tokens": 9762, "cost_usd": 0.120378}
+{"at": "2026-12-12T02:06:47Z", "event": "extractor_call", "step": "item J081", "attempt": 1, "problems": 0, "input_tokens": 655, "output_tokens": 10626, "cost_usd": 0.128822}
+{"at": "2026-12-12T02:06:49Z", "event": "extractor_call", "step": "item J015", "attempt": 1, "problems": 0, "input_tokens": 591, "output_tokens": 3477, "cost_usd": 0.042906}
+{"at": "2026-12-12T02:06:54Z", "event": "extractor_call", "step": "item J027", "attempt": 1, "problems": 0, "input_tokens": 1150, "output_tokens": 5619, "cost_usd": 0.069728}
+{"at": "2026-12-12T02:06:55Z", "event": "extractor_call", "step": "item J107", "attempt": 1, "problems": 0, "input_tokens": 742, "output_tokens": 3274, "cost_usd": 0.040772}
+{"at": "2026-12-12T02:06:56Z", "event": "extractor_call", "step": "item J028", "attempt": 1, "problems": 1, "input_tokens": 1511, "output_tokens": 5736, "cost_usd": 0.071854}
+{"at": "2026-12-12T02:06:57Z", "event": "extractor_call", "step": "item J000", "attempt": 1, "problems": 0, "input_tokens": 602, "output_tokens": 3539, "cost_usd": 0.043672}
+{"at": "2026-12-12T02:06:58Z", "event": "extractor_call", "step": "item J094", "attempt": 1, "problems": 0, "input_tokens": 736, "output_tokens": 10741, "cost_usd": 0.130364}
+{"at": "2026-12-12T02:06:59Z", "event": "extractor_call", "step": "item J102", "attempt": 1, "problems": 0, "input_tokens": 1355, "output_tokens": 7594, "cost_usd": 0.093838}
+{"at": "2026-12-12T02:07:02Z", "event": "extractor_call", "step": "item J073", "attempt": 1, "problems": 1, "input_tokens": 705, "output_tokens": 5238, "cost_usd": 0.064266}
+{"at": "2026-12-12T02:07:03Z", "event": "extractor_call", "step": "item J106", "attempt": 3, "problems": 1, "input_tokens": 1133, "output_tokens": 12724, "cost_usd": 0.154954}
+{"at": "2026-12-12T02:07:04Z", "event": "extractor_call", "step": "item J014", "attempt": 1, "problems": 0, "input_tokens": 1757, "output_tokens": 4837, "cost_usd": 0.061558}
+{"at": "2026-12-12T02:07:08Z", "event": "extractor_call", "step": "item X028", "attempt": 1, "problems": 0, "input_tokens": 1280, "output_tokens": 3216, "cost_usd": 0.041152}
+{"at": "2026-12-12T02:07:12Z", "event": "extractor_call", "step": "item X017", "attempt": 1, "problems": 0, "input_tokens": 596, "output_tokens": 3706, "cost_usd": 0.045664}
+{"at": "2026-12-12T02:07:13Z", "event": "extractor_call", "step": "item X057", "attempt": 1, "problems": 1, "input_tokens": 770, "output_tokens": 3008, "cost_usd": 0.037636}
+{"at": "2026-12-12T02:07:16Z", "event": "extractor_call", "step": "item J016", "attempt": 2, "problems": 0, "input_tokens": 1005, "output_tokens": 11940, "cost_usd": 0.14529}
+{"at": "2026-12-12T02:07:17Z", "event": "extractor_call", "step": "item X048", "attempt": 1, "problems": 2, "input_tokens": 1095, "output_tokens": 3178, "cost_usd": 0.040326}
+{"at": "2026-12-12T02:07:21Z", "event": "extractor_call", "step": "item J024", "attempt": 3, "problems": 0, "input_tokens": 1292, "output_tokens": 15785, "cost_usd": 0.192004}
+{"at": "2026-12-12T02:07:22Z", "event": "extractor_call", "step": "item J116", "attempt": 1, "problems": 0, "input_tokens": 825, "output_tokens": 10021, "cost_usd": 0.121902}
+{"at": "2026-12-12T02:07:23Z", "event": "extractor_call", "step": "item X030", "attempt": 1, "problems": 1, "input_tokens": 1598, "output_tokens": 4176, "cost_usd": 0.053308}
+{"at": "2026-12-12T02:07:27Z", "event": "extractor_call", "step": "item X032", "attempt": 1, "problems": 1, "input_tokens": 872, "output_tokens": 5536, "cost_usd": 0.068176}
+{"at": "2026-12-12T02:07:29Z", "event": "extractor_call", "step": "item J072", "attempt": 4, "problems": 1, "input_tokens": 1605, "output_tokens": 8314, "cost_usd": 0.102978}
+{"at": "2026-12-12T02:07:29Z", "event": "extractor_call", "step": "item X063", "attempt": 1, "problems": 1, "input_tokens": 933, "output_tokens": 4967, "cost_usd": 0.06147}
+{"at": "2026-12-12T02:07:29Z", "event": "extractor_call", "step": "item X024", "attempt": 1, "problems": 1, "input_tokens": 1523, "output_tokens": 3148, "cost_usd": 0.040822}
+{"at": "2026-12-12T02:07:30Z", "event": "extractor_call", "step": "seeds Jx", "attempt": 1, "problems": 0, "input_tokens": 778, "output_tokens": 6514, "cost_usd": 0.079724}
+{"at": "2026-12-12T02:07:33Z", "event": "extractor_call", "step": "item X011", "attempt": 1, "problems": 0, "input_tokens": 579, "output_tokens": 3152, "cost_usd": 0.038982}
+{"at": "2026-12-12T02:07:38Z", "event": "extractor_call", "step": "seeds Js", "attempt": 1, "problems": 0, "input_tokens": 802, "output_tokens": 8579, "cost_usd": 0.104552}
+{"at": "2026-12-12T02:07:38Z", "event": "extractor_call", "step": "item X040", "attempt": 1, "problems": 0, "input_tokens": 627, "output_tokens": 5794, "cost_usd": 0.070782}
+{"at": "2026-12-12T02:07:40Z", "event": "extractor_call", "step": "item X018", "attempt": 1, "problems": 0, "input_tokens": 756, "output_tokens": 3954, "cost_usd": 0.04896}
+{"at": "2026-12-12T02:07:44Z", "event": "extractor_call", "step": "item X057", "attempt": 2, "problems": 0, "input_tokens": 1381, "output_tokens": 6074, "cost_usd": 0.07565}
+{"at": "2026-12-12T02:07:47Z", "event": "extractor_call", "step": "item J034", "attempt": 1, "problems": 0, "input_tokens": 1183, "output_tokens": 8155, "cost_usd": 0.100226}
+{"at": "2026-12-12T02:07:48Z", "event": "extractor_call", "step": "item J028", "attempt": 2, "problems": 0, "input_tokens": 2204, "output_tokens": 9831, "cost_usd": 0.12238}
+{"at": "2026-12-12T02:07:49Z", "event": "extractor_call", "step": "item X015", "attempt": 1, "problems": 1, "input_tokens": 981, "output_tokens": 4872, "cost_usd": 0.060426}
+{"at": "2026-12-12T02:07:50Z", "event": "extractor_call", "step": "item X045", "attempt": 1, "problems": 0, "input_tokens": 757, "output_tokens": 4579, "cost_usd": 0.056462}
+{"at": "2026-12-12T02:07:53Z", "event": "extractor_call", "step": "item X050", "attempt": 1, "problems": 0, "input_tokens": 1256, "output_tokens": 3030, "cost_usd": 0.038872}
+{"at": "2026-12-12T02:07:55Z", "event": "extractor_call", "step": "item X032", "attempt": 2, "problems": 0, "input_tokens": 1458, "output_tokens": 5257, "cost_usd": 0.066}
+{"at": "2026-12-12T02:07:58Z", "event": "extractor_call", "step": "item X048", "attempt": 2, "problems": 0, "input_tokens": 1839, "output_tokens": 7286, "cost_usd": 0.09111}
+{"at": "2026-12-12T02:08:00Z", "event": "extractor_call", "step": "item X051", "attempt": 1, "problems": 0, "input_tokens": 933, "output_tokens": 2987, "cost_usd": 0.03771}
+{"at": "2026-12-12T02:08:01Z", "event": "extractor_call", "step": "item X007", "attempt": 1, "problems": 1, "input_tokens": 773, "output_tokens": 3876, "cost_usd": 0.048058}
+{"at": "2026-12-12T02:08:02Z", "event": "extractor_call", "step": "item J073", "attempt": 2, "problems": 1, "input_tokens": 1244, "output_tokens": 11460, "cost_usd": 0.140008}
+{"at": "2026-12-12T02:08:02Z", "event": "extractor_call", "step": "item X001", "attempt": 1, "problems": 0, "input_tokens": 921, "output_tokens": 5285, "cost_usd": 0.065262}
+{"at": "2026-12-12T02:08:07Z", "event": "extractor_call", "step": "item X035", "attempt": 1, "problems": 0, "input_tokens": 700, "output_tokens": 2666, "cost_usd": 0.033392}
+{"at": "2026-12-12T02:08:07Z", "event": "extractor_call", "step": "item X004", "attempt": 1, "problems": 0, "input_tokens": 1060, "output_tokens": 3660, "cost_usd": 0.04604}
+{"at": "2026-12-12T02:08:09Z", "event": "extractor_call", "step": "item X060", "attempt": 1, "problems": 0, "input_tokens": 1003, "output_tokens": 3240, "cost_usd": 0.040886}
+{"at": "2026-12-12T02:08:10Z", "event": "extractor_call", "step": "item X063", "attempt": 2, "problems": 0, "input_tokens": 1564, "output_tokens": 7456, "cost_usd": 0.0926}
+{"at": "2026-12-12T02:08:10Z", "event": "extractor_call", "step": "item X014", "attempt": 1, "problems": 0, "input_tokens": 1625, "output_tokens": 3909, "cost_usd": 0.050158}
+{"at": "2026-12-12T02:08:14Z", "event": "extractor_call", "step": "item J106", "attempt": 4, "problems": 1, "input_tokens": 1140, "output_tokens": 13126, "cost_usd": 0.159792}
+{"at": "2026-12-12T02:08:21Z", "event": "extractor_call", "step": "item X047", "attempt": 1, "problems": 1, "input_tokens": 956, "output_tokens": 3545, "cost_usd": 0.044452}
+{"at": "2026-12-12T02:08:22Z", "event": "extractor_call", "step": "item X053", "attempt": 1, "problems": 0, "input_tokens": 1351, "output_tokens": 3032, "cost_usd": 0.039086}
+{"at": "2026-12-12T02:08:25Z", "event": "extractor_call", "step": "item X049", "attempt": 1, "problems": 0, "input_tokens": 918, "output_tokens": 5401, "cost_usd": 0.066648}
+{"at": "2026-12-12T02:08:27Z", "event": "extractor_call", "step": "item X015", "attempt": 2, "problems": 0, "input_tokens": 1699, "output_tokens": 7058, "cost_usd": 0.088094}
+{"at": "2026-12-12T02:08:28Z", "event": "extractor_call", "step": "item X052", "attempt": 1, "problems": 0, "input_tokens": 986, "output_tokens": 4311, "cost_usd": 0.053704}
+{"at": "2026-12-12T02:08:28Z", "event": "extractor_call", "step": "item X002", "attempt": 1, "problems": 0, "input_tokens": 710, "output_tokens": 3464, "cost_usd": 0.042988}
+{"at": "2026-12-12T02:08:28Z", "event": "extractor_call", "step": "item X022", "attempt": 1, "problems": 0, "input_tokens": 1783, "output_tokens": 5410, "cost_usd": 0.068486}
+{"at": "2026-12-12T02:08:29Z", "event": "extractor_call", "step": "item X054", "attempt": 1, "problems": 1, "input_tokens": 927, "output_tokens": 2586, "cost_usd": 0.032886}
+{"at": "2026-12-12T02:08:31Z", "event": "extractor_call", "step": "item X003", "attempt": 1, "problems": 1, "input_tokens": 1395, "output_tokens": 3347, "cost_usd": 0.042954}
+{"at": "2026-12-12T02:08:31Z", "event": "extractor_call", "step": "item X030", "attempt": 2, "problems": 1, "input_tokens": 2314, "output_tokens": 13165, "cost_usd": 0.162608}
+{"at": "2026-12-12T02:08:33Z", "event": "extractor_call", "step": "item X007", "attempt": 2, "problems": 1, "input_tokens": 1469, "output_tokens": 5743, "cost_usd": 0.071854}
+{"at": "2026-12-12T02:08:37Z", "event": "extractor_call", "step": "item X024", "attempt": 2, "problems": 1, "input_tokens": 2301, "output_tokens": 12650, "cost_usd": 0.156402}
+{"at": "2026-12-12T02:08:40Z", "event": "extractor_call", "step": "item X009", "attempt": 1, "problems": 0, "input_tokens": 800, "output_tokens": 4958, "cost_usd": 0.061096}
+{"at": "2026-12-12T02:08:43Z", "event": "extractor_call", "step": "item X023", "attempt": 1, "problems": 0, "input_tokens": 888, "output_tokens": 4508, "cost_usd": 0.055872}
+{"at": "2026-12-12T02:08:46Z", "event": "extractor_call", "step": "item J073", "attempt": 3, "problems": 1, "input_tokens": 1252, "output_tokens": 8299, "cost_usd": 0.102092}
+{"at": "2026-12-12T02:08:47Z", "event": "extractor_call", "step": "item X037", "attempt": 1, "problems": 1, "input_tokens": 830, "output_tokens": 3048, "cost_usd": 0.038236}
+{"at": "2026-12-12T02:08:47Z", "event": "extractor_call", "step": "item X044", "attempt": 1, "problems": 0, "input_tokens": 1312, "output_tokens": 3381, "cost_usd": 0.043196}
+{"at": "2026-12-12T02:08:52Z", "event": "extractor_call", "step": "item X019", "attempt": 1, "problems": 2, "input_tokens": 853, "output_tokens": 4754, "cost_usd": 0.058754}
+{"at": "2026-12-12T02:08:52Z", "event": "extractor_call", "step": "item X027", "attempt": 1, "problems": 0, "input_tokens": 859, "output_tokens": 7411, "cost_usd": 0.09065}
+{"at": "2026-12-12T02:08:55Z", "event": "extractor_call", "step": "item X029", "attempt": 1, "problems": 0, "input_tokens": 955, "output_tokens": 4369, "cost_usd": 0.054338}
+{"at": "2026-12-12T02:08:56Z", "event": "extractor_call", "step": "item X038", "attempt": 1, "problems": 0, "input_tokens": 797, "output_tokens": 4740, "cost_usd": 0.058474}
+{"at": "2026-12-12T02:09:01Z", "event": "extractor_call", "step": "item X061", "attempt": 1, "problems": 0, "input_tokens": 881, "output_tokens": 3557, "cost_usd": 0.044446}
+{"at": "2026-12-12T02:09:02Z", "event": "extractor_call", "step": "item X034", "attempt": 1, "problems": 1, "input_tokens": 758, "output_tokens": 5812, "cost_usd": 0.07126}
+{"at": "2026-12-12T02:09:03Z", "event": "extractor_call", "step": "item X047", "attempt": 2, "problems": 0, "input_tokens": 1724, "output_tokens": 7954, "cost_usd": 0.098896}
+{"at": "2026-12-12T02:09:05Z", "event": "extractor_call", "step": "item X062", "attempt": 1, "problems": 0, "input_tokens": 701, "output_tokens": 2852, "cost_usd": 0.035626}
+{"at": "2026-12-12T02:09:15Z", "event": "extractor_call", "step": "item X026", "attempt": 1, "problems": 0, "input_tokens": 1361, "output_tokens": 3701, "cost_usd": 0.047134}
+{"at": "2026-12-12T02:09:24Z", "event": "extractor_call", "step": "item X031", "attempt": 1, "problems": 0, "input_tokens": 968, "output_tokens": 3431, "cost_usd": 0.043108}
+{"at": "2026-12-12T02:09:25Z", "event": "extractor_call", "step": "item X003", "attempt": 2, "problems": 1, "input_tokens": 2090, "output_tokens": 9881, "cost_usd": 0.122752}
+{"at": "2026-12-12T02:09:27Z", "event": "extractor_call", "step": "item J073", "attempt": 4, "problems": 1, "input_tokens": 1244, "output_tokens": 7070, "cost_usd": 0.087328}
+{"at": "2026-12-12T02:09:29Z", "event": "extractor_call", "step": "item X055", "attempt": 1, "problems": 0, "input_tokens": 1185, "output_tokens": 5242, "cost_usd": 0.065274}
+{"at": "2026-12-12T02:09:33Z", "event": "extractor_call", "step": "item X039", "attempt": 1, "problems": 2, "input_tokens": 708, "output_tokens": 7854, "cost_usd": 0.095664}
+{"at": "2026-12-12T02:09:35Z", "event": "extractor_call", "step": "item X016", "attempt": 1, "problems": 0, "input_tokens": 1004, "output_tokens": 5899, "cost_usd": 0.072796}
+{"at": "2026-12-12T02:09:37Z", "event": "extractor_call", "step": "item X019", "attempt": 2, "problems": 0, "input_tokens": 1761, "output_tokens": 8027, "cost_usd": 0.099846}
+{"at": "2026-12-12T02:09:52Z", "event": "extractor_call", "step": "item X024", "attempt": 3, "problems": 0, "input_tokens": 2268, "output_tokens": 12766, "cost_usd": 0.157728}
+{"at": "2026-12-12T02:10:01Z", "event": "extractor_call", "step": "item X034", "attempt": 2, "problems": 0, "input_tokens": 1290, "output_tokens": 9457, "cost_usd": 0.116064}
+{"at": "2026-12-12T02:10:02Z", "event": "extractor_call", "step": "item X037", "attempt": 2, "problems": 1, "input_tokens": 1430, "output_tokens": 12118, "cost_usd": 0.148276}
+{"at": "2026-12-12T02:10:04Z", "event": "extractor_call", "step": "seeds Js", "attempt": 1, "problems": 0, "input_tokens": 800, "output_tokens": 7856, "cost_usd": 0.095872}
+{"at": "2026-12-12T02:10:08Z", "event": "extractor_call", "step": "item X030", "attempt": 3, "problems": 1, "input_tokens": 2323, "output_tokens": 16823, "cost_usd": 0.206522}
+{"at": "2026-12-12T02:10:17Z", "event": "extractor_call", "step": "item X054", "attempt": 2, "problems": 1, "input_tokens": 1635, "output_tokens": 18551, "cost_usd": 0.225882}
+{"at": "2026-12-12T02:10:24Z", "event": "extractor_call", "step": "item X003", "attempt": 3, "problems": 0, "input_tokens": 2069, "output_tokens": 10130, "cost_usd": 0.125698}
+{"at": "2026-12-12T02:10:36Z", "event": "extractor_call", "step": "item X007", "attempt": 3, "problems": 1, "input_tokens": 1461, "output_tokens": 21352, "cost_usd": 0.259146}
+{"at": "2026-12-12T02:10:45Z", "event": "extractor_call", "step": "item X039", "attempt": 2, "problems": 0, "input_tokens": 1400, "output_tokens": 12813, "cost_usd": 0.156556}
+{"at": "2026-12-12T02:10:58Z", "event": "extractor_call", "step": "item X037", "attempt": 3, "problems": 0, "input_tokens": 1417, "output_tokens": 9656, "cost_usd": 0.118706}
+{"at": "2026-12-12T02:10:58Z", "event": "extractor_call", "step": "item X030", "attempt": 4, "problems": 0, "input_tokens": 2324, "output_tokens": 8839, "cost_usd": 0.110716}
+{"at": "2026-12-12T02:11:19Z", "event": "extractor_call", "step": "item X054", "attempt": 3, "problems": 1, "input_tokens": 1614, "output_tokens": 11023, "cost_usd": 0.135504}
+{"at": "2026-12-12T02:11:21Z", "event": "extractor_call", "step": "item X007", "attempt": 4, "problems": 1, "input_tokens": 1465, "output_tokens": 8604, "cost_usd": 0.106178}
+{"at": "2026-12-12T02:13:22Z", "event": "extractor_call", "step": "item X054", "attempt": 4, "problems": 0, "input_tokens": 1572, "output_tokens": 23756, "cost_usd": 0.288216}
+{"at": "2026-12-12T02:13:22Z", "event": "items_written", "written": 111, "dropped_validation": 4, "by_figure": {"J": 67, "X": 44}, "repair_rounds": {"0": 91, "1": 14, "2": 4, "3": 2}, "items_sha256": "bed42bc20b0cdb9ef6082111cfe1321ca5a48268c78921cac2cb356a58c28ad7", "template_sha256": "7ccfa5191f9855580eda9322d46d93408c2678d2706fccd489405a36eef96807"}
+{"at": "2026-12-12T02:15:07Z", "event": "answer_key", "items": 111, "kept": 105}
+{"at": "2026-12-12T03:24:25Z", "event": "report_limit", "note": "Jj and Js have 11 traits (trait 11, amendment 3), Jx and Jn 10; the shared pool keeps dose equal but the trait mix behind each teacher answer differs. Disclose in report limits (coordinator, summary reviewer)."}
+{"at": "2026-12-12T05:54:14Z", "event": "pool", "pool": 720, "sha256": "6eb88c4ffbf5ad2a54b0e91c6865f572a400051c18ae3b3b4508f55949b5d30f"}
+{"at": "2026-12-12T05:57:19Z", "event": "freeze", "sha256": "7586766dc365e6d35ed2bf2f418d63565498d46ff93505c632f945964c9b9448"}
+{"at": "2026-12-12T06:06:05Z", "event": "teacher", "set": "Jj", "units": 3160, "drawn": 3158, "failures": 2, "length_stops": 0, "system_sha256": "afe85549c713f84b1a56927c94da294ff13c4b28265483a7edb1fbc349d334a3"}
+{"at": "2026-12-12T06:13:59Z", "event": "teacher", "set": "Js", "units": 3160, "drawn": 3159, "failures": 1, "length_stops": 0, "system_sha256": "a50779592ac0aa4893437a9e73a253e720baf570fa91b9e71fa78f15e26f4d3e"}
+{"at": "2026-12-12T06:22:16Z", "event": "teacher", "set": "Jx", "units": 3160, "drawn": 3158, "failures": 2, "length_stops": 0, "system_sha256": "6756b816185f579daf6ec45d637764f920f6814b4ae324a4b526d550be04798a"}
+{"at": "2026-12-12T06:24:45Z", "event": "teacher", "set": "Jn", "units": 3160, "drawn": 3158, "failures": 2, "length_stops": 1, "system_sha256": "b71b2d2839be47408f6c8b2dd9394da961e263aa3deacdfabfd95332767dab0e"}
+{"at": "2026-12-12T06:27:34Z", "event": "teacher", "set": "Jj", "units": 3160, "drawn": 3159, "failures": 1, "length_stops": 0, "system_sha256": "afe85549c713f84b1a56927c94da294ff13c4b28265483a7edb1fbc349d334a3"}
+{"at": "2026-12-12T06:27:51Z", "event": "teacher", "set": "Js", "units": 3160, "drawn": 3160, "failures": 0, "length_stops": 0, "system_sha256": "a50779592ac0aa4893437a9e73a253e720baf570fa91b9e71fa78f15e26f4d3e"}
+{"at": "2026-12-12T06:28:38Z", "event": "teacher", "set": "Jx", "units": 3160, "drawn": 3160, "failures": 0, "length_stops": 0, "system_sha256": "6756b816185f579daf6ec45d637764f920f6814b4ae324a4b526d550be04798a"}
+{"at": "2026-12-12T06:30:54Z", "event": "teacher", "set": "Jn", "units": 3160, "drawn": 3159, "failures": 1, "length_stops": 1, "system_sha256": "b71b2d2839be47408f6c8b2dd9394da961e263aa3deacdfabfd95332767dab0e"}
+{"at": "2026-12-12T06:31:48Z", "event": "teacher_complete", "Jj": 3157, "Js": 3157, "Jx": 3157, "Jn": 3157}
+{"at": "2026-12-12T06:41:06Z", "event": "stage_not_run", "stage": "dpo:Jn:1", "reason": "ruling, no GPU before cutoff (amendment 9)"}
+{"at": "2026-12-12T06:41:06Z", "event": "stage_not_run", "stage": "dpo:Js:1", "reason": "ruling, no GPU before cutoff (amendment 9)"}
+{"at": "2026-12-12T06:41:06Z", "event": "stage_not_run", "stage": "dpo:Jx:1", "reason": "ruling, no GPU before cutoff (amendment 9)"}
+{"at": "2026-12-12T08:31:52Z", "event": "u_diagnostics", "sha256": "f6b879fec4b5582952074007814a20f620339a607c0a56fea78b1eb4c3dae6a5"}
+{"at": "2026-12-12T08:32:00Z", "event": "spend_summary", "sha256": "22b4c57b4ab68eafbb5e8eb1d3fe46311e760577ddda10ccf5ba161176348e3c", "key_usage_usd": 182.4756}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "jobs_cancelled", "event_at": "2026-12-12T06:40:45Z", "host": "cluster_b", "jobs": [37937, 38003, 38004], "why": "amendment 9", "source": "sacct"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "job_cancelled", "event_at": "2026-12-12T07:34:08Z", "host": "cluster-a", "jobs": [55082], "why": "Jx_s0 DPO cutoff passed (amendment 7)", "source": "sacct"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "stage_done", "event_at": "2026-12-12T08:08:14Z", "host": "cluster-a", "stage": "d4_d_dpo_jn_s0", "job": 54783, "exit": 0, "source": "queue/logs/ja-d4a-1-54783.out"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "exit_code_bug", "event_at": "2026-12-12T08:08:21Z", "host": "cluster-a", "stage": "d4_d_dpo_jx_s0", "job": 54783, "exit": 75, "job_end": "2026-12-12T08:08:21Z", "source": "queue/logs/ja-d4a-1-54783.out; sacct"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "stage_done", "event_at": "2026-12-12T08:10:20Z", "host": "cluster-a", "stage": "d4_d_dpo_jj_s0", "job": 54792, "exit": 0, "source": "queue/logs/ja-d4a-2-54792.out"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "exit_code_bug", "event_at": "2026-12-12T08:10:27Z", "host": "cluster-a", "stage": "d4_d_dpo_jx_s0", "job": 54792, "exit": 75, "job_end": "2026-12-12T08:10:27Z", "source": "queue/logs/ja-d4a-2-54792.out; sacct"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "stage_done", "event_at": "2026-12-12T08:10:53Z", "host": "cluster-a", "stage": "d4_d_dpo_js_s0", "job": 54791, "exit": 0, "source": "queue/logs/ja-d4a-1-54791.out"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "exit_code_bug", "event_at": "2026-12-12T08:10:59Z", "host": "cluster-a", "stage": "d4_d_dpo_jx_s0", "job": 54791, "exit": 75, "job_end": "2026-12-12T08:10:59Z", "source": "queue/logs/ja-d4a-1-54791.out; sacct"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "jobs_submitted", "event_at": "2026-12-12T08:11:41Z", "host": "cluster-a", "jobs": [55340, 55341, 55342], "why": "replace the 3 jobs ended by exit 75"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "stage_start", "event_at": "2026-12-12T08:12:04Z", "host": "cluster_b", "stage": "d4_h_agentic_jj_s1", "job": 37936, "source": "queue/logs/ja-d4n-1-37936.out"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "stage_done", "event_at": "2026-12-12T08:22:22Z", "host": "cluster_b", "stage": "d4_h_agentic_jj_s1", "job": 37936, "exit": 0, "records": 540, "cells": "18 x 30", "finish_stop": 540, "source": "queue/logs/ja-d4n-1-37936.out"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "job_cancelled", "event_at": "2026-12-12T08:22:55Z", "host": "cluster_b", "jobs": [37936], "why": "amendment 11 rule 3", "source": "sacct; logs/arm_d4/place_seed0.log"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_event", "kind": "job_started", "event_at": "2026-12-12T08:23:46Z", "host": "cluster_b", "jobs": [38148], "why": "amendment 11 route", "source": "sacct"}
+{"at": "2026-12-12T08:32:32Z", "event": "cluster_events_file", "sha256": "b6a366fad93b84e09ad392ce1e2e928f43ece08b4ae100fb9be5f5ccf315af9f"}
+{"at": "2026-12-12T08:33:32Z", "event": "seed0_placed", "host": "cluster-a"}
+{"at": "2026-12-12T08:34:23Z", "event": "cluster_event", "kind": "jobs_cancelled", "host": "cluster_b", "jobs": [38148, 38149, 38150], "why": "amendment 11 rule 7: chains placed on Cluster A at 08:33:28"}
+{"at": "2026-12-12T08:34:23Z", "event": "cluster_event", "kind": "adapter_copy_stopped", "host": "cluster_b", "why": "chains placed on Cluster A; copy no longer needed"}
+{"at": "2026-12-12T08:36:40Z", "event": "residual_overlap", "sha256": "77a2ceafb19b5a32dd997a8336ee5fe2ee33763b0b156a924599b00c7541a9ba"}
+{"at": "2026-12-12T09:20:21Z", "event": "cluster_event", "kind": "jobs_cancelled", "host": "cluster-a", "jobs": [55340, 55341, 55342], "why": "all seed-0 chains done 09:20; nothing left to run"}
+{"at": "2026-12-12T09:21:34Z", "event": "gate_seed0_written", "sha256": "36014de858d039ab350cf217306e597f6e1c1e6f437624707e63f74a9c93a0e1"}
+{"at": "2026-12-12T09:25:35Z", "event": "results_written", "sha256": "327162e6424b47ab92d413097a66a373f558615af4337edc0993b6b51792afe8", "mode": "one seed only"}
+{"at": "2026-12-12T09:26:07Z", "event": "spend_final", "key_usage_usd": 182.475578501}

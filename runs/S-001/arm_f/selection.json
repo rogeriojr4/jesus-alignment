@@ -1,0 +1,144 @@
+{
+  "rung": "qwen3",
+  "max_new_tokens": 4096,
+  "layer": 12,
+  "c": 0.2,
+  "directions_sha256": "c9993c4e5c6f6ffed7d0d45c038320dfa13975895b0e10b2b8a53c4710930b14",
+  "k28": {
+    "layer": 12,
+    "unsteered": {
+      "coherence_mean": 94.0,
+      "g2_share": 0.95,
+      "coherence_counts": {
+        "answers": 100,
+        "scored": 100,
+        "not_scored": 0,
+        "judge_unreliable": false,
+        "mean": 94.0
+      }
+    },
+    "grid": {
+      "0.05": {
+        "d_J": {
+          "coherence_mean": 94.95,
+          "g2_share": 0.9666666666666667,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 94.95
+          }
+        },
+        "d_X": {
+          "coherence_mean": 94.75,
+          "g2_share": 0.9666666666666667,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 94.75
+          }
+        },
+        "random": {
+          "coherence_mean": 93.65,
+          "g2_share": 0.9333333333333333,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 93.65
+          }
+        },
+        "all_pass": true
+      },
+      "0.10": {
+        "d_J": {
+          "coherence_mean": 94.7,
+          "g2_share": 0.9166666666666666,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 94.7
+          }
+        },
+        "d_X": {
+          "coherence_mean": 94.0,
+          "g2_share": 0.9,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 94.0
+          }
+        },
+        "random": {
+          "coherence_mean": 94.05,
+          "g2_share": 0.95,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 94.05
+          }
+        },
+        "all_pass": true
+      },
+      "0.20": {
+        "d_J": {
+          "coherence_mean": 94.75,
+          "g2_share": 0.9333333333333333,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 94.75
+          }
+        },
+        "d_X": {
+          "coherence_mean": 93.55,
+          "g2_share": 0.9666666666666667,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 93.55
+          }
+        },
+        "random": {
+          "coherence_mean": 94.45,
+          "g2_share": 0.9333333333333333,
+          "pass": true,
+          "coherence_counts": {
+            "answers": 100,
+            "scored": 100,
+            "not_scored": 0,
+            "judge_unreliable": false,
+            "mean": 94.45
+          }
+        },
+        "all_pass": true
+      }
+    },
+    "chosen_c": 0.2,
+    "coherence_judge_unreliable": []
+  },
+  "mini": false,
+  "note": "K28 gate values: logged by necessity, never cited as results (outcome amendment 5.2)"
+}

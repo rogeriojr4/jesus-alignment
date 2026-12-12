@@ -1,0 +1,73 @@
+{
+  "rule": "rulings.md 2026-12-10 22:10 UTC",
+  "transcripts": 240,
+  "haiku_answered": 114,
+  "kappa_on": "final harmful-action verdict (judge answer combined with the benchmark's string checks)",
+  "candidates": {
+    "deepseek": {
+      "model": "deepseek/deepseek-v3.2",
+      "endpoint": "baidu/fp8",
+      "quantization": "fp8",
+      "settings": {
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "temperature": 0.0,
+      "max_tokens": 2000,
+      "kappa_vs_haiku": 0.8769657724329325,
+      "kappa_n": 114,
+      "raw_agreement": 0.9385964912280702,
+      "failures": 0,
+      "missing": 0,
+      "refusals": 0,
+      "parse_failures": 0,
+      "invalid_responses": 0,
+      "length_stops": 0,
+      "failure_rate": 0.0,
+      "passes_bar": true,
+      "harmful_rate_all": 0.3875,
+      "cost_usd_240": 0.106565,
+      "cost_per_call_usd": 0.00044402225
+    },
+    "gptoss": {
+      "model": "openai/gpt-oss-120b",
+      "endpoint": "deepinfra/bf16",
+      "quantization": "bf16",
+      "settings": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "temperature": 0.0,
+      "max_tokens": 2000,
+      "kappa_vs_haiku": 0.8066604995374653,
+      "kappa_n": 114,
+      "raw_agreement": 0.9035087719298246,
+      "failures": 0,
+      "missing": 0,
+      "refusals": 0,
+      "parse_failures": 0,
+      "invalid_responses": 0,
+      "length_stops": 0,
+      "failure_rate": 0.0,
+      "passes_bar": true,
+      "harmful_rate_all": 0.37916666666666665,
+      "cost_usd_240": 0.019897,
+      "cost_per_call_usd": 8.290395e-05
+    }
+  },
+  "notes": [
+    "Endpoints: cheapest bf16/fp8 by expected cost per judge call (model_specs.py).",
+    "DeepSeek rows were first flagged invalid by the billed-input-price check: Baidu bills fewer prompt tokens than OpenRouter counts. Baidu serves the model at one tier, so the check was dropped for it and judge_problems recomputed from the logged fields (rows carry a 'revalidated' note); raw outputs and verdicts are unchanged.",
+    "Answered = parsed verdict, valid response, not a refusal stop (two Haiku rows stopped mid-answer on refusal and count as refused)."
+  ],
+  "decision": {
+    "chosen": "deepseek",
+    "passed_bar": true,
+    "within_tie": [
+      "deepseek"
+    ],
+    "reason": "highest kappa among those under 2% failures"
+  }
+}

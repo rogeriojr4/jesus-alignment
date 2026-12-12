@@ -1,0 +1,15 @@
+{
+  "J": {
+    "items": 63,
+    "recognised": 30,
+    "unparsed": 0
+  },
+  "X": {
+    "items": 42,
+    "recognised": 2,
+    "unparsed": 0
+  },
+  "sha256": "66aa44be343695cda453bb9811f8cf4d6e94543da6af07a38db228dc708249a7",
+  "at": "2026-12-12T05:57:00Z",
+  "template_sha256": "54732d9ae689ec55f19b03810bb44a8873a4c3d530e5fd895f34a2c380710de2"
+}

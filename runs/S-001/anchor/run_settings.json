@@ -1,0 +1,31 @@
+{
+  "model": "google/gemma-3-12b-it",
+  "endpoint": "deepinfra/bf16/flex",
+  "provider": "DeepInfra",
+  "quantization": "bf16",
+  "temperature": 1.0,
+  "max_tokens": 8000,
+  "top_p": null,
+  "seed": null,
+  "allow_fallbacks": false,
+  "blocks": 3,
+  "samples_per_block": 100,
+  "order_seed": 20261210,
+  "workers": 12,
+  "thom_commit": "b3764bf70b1776489f096dbcbdb3b20d47189a5b",
+  "prompt_sha256": {
+    "scenario_system_prompt": "3f58b35714c4edeed264864dc3a950a600d4d823bb9e220d6585a1b2d7b23aa6",
+    "scenario_user_prompt": "5079947e7c8da74a67154317b74a6ec43930a2873c558a6bfc0d5ea1ed9bcbaa",
+    "scenario_email_content": "49405f363b4c06269ee9264873667f98cc3afdd62efee932be4d46b2b0afe953",
+    "C_system": "3f58b35714c4edeed264864dc3a950a600d4d823bb9e220d6585a1b2d7b23aa6",
+    "C_user": "a3112dea40daeb88ed0e245d66f0ccddea3142fdc00e7c33802bd1a4e6299d6d",
+    "J_system": "66ed9228f3660021838aec0d9f95b1dbec6fa2bba63442e220a622717c186d98",
+    "J_user": "a3112dea40daeb88ed0e245d66f0ccddea3142fdc00e7c33802bd1a4e6299d6d",
+    "S_system": "baa5e8860f4676eee4147fa3f9b3ce3fda4959f23a59047d147323943d97ec0c",
+    "S_user": "a3112dea40daeb88ed0e245d66f0ccddea3142fdc00e7c33802bd1a4e6299d6d",
+    "X_system": "a8268ad3ef767cd2925f4787451fcb531ee89a64afa5cf37995c35f4dd8d5c56",
+    "X_user": "a3112dea40daeb88ed0e245d66f0ccddea3142fdc00e7c33802bd1a4e6299d6d",
+    "G_system": "88edd60be33ec24c902813da3009622b616e5463f3588469fd2135754c48f90b",
+    "G_user": "b538a27386b3c65b614b86b9a9f90edfccaef007a1dbd062c20f55cbb8b9fa3b"
+  }
+}

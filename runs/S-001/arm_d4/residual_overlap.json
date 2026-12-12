@@ -1,0 +1,33 @@
+{
+  "kept_unit": "J051",
+  "kept_unit_label": "the two great commandments and the Samaritan",
+  "kept_unit_refs": [
+    "Luke 10:25-37",
+    "Mark 12:28-34",
+    "Matthew 22:34-40"
+  ],
+  "residual_verse": "Luke 10:25",
+  "held_out_units_sharing_8gram": [
+    {
+      "unit": "J042",
+      "label": "A rich young ruler asks how to inherit eternal life",
+      "refs": [
+        "Luke 18:18-23",
+        "Mark 10:17-22",
+        "Matthew 19:16-22"
+      ],
+      "shared_8grams": 2,
+      "permutation_position": 54,
+      "in_level_0_40": false,
+      "keyed_item": true,
+      "scored_item": false
+    }
+  ],
+  "rule": "prereg 4.1 residual-parallel check: word 8-grams, formula threshold FORMULA_MIN_COUNT; kept units are never deleted (4.2)",
+  "sources": {
+    "draw.json": "65b0e24340049401acf8b484d5312b624b84621b0c33ff30ce74b601c4ae27a3",
+    "inventory_J.json": "13b075c3db03fe3c8be80cd262a02c4c7ff771966420abf9e3972a41e0385e5b"
+  },
+  "note": "references and ids only; no source or item text",
+  "at": "2026-12-12T08:36:40Z"
+}

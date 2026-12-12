@@ -1,0 +1,26 @@
+[spend] key usage $101.7599; guard base $101.7599; cap $230.00
+[arm G b] arm G own spend before this stage $0.10 of $75.00
+arm G b: 1196 generations queued; {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598}
+[spend] key usage $101.8188; guard base $101.8188; cap $230.00
+arm G b 2026-12-11T13:13:35Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 100, 'invalid': 0}; local $0.04
+[spend] key usage $101.9775; guard base $101.9775; cap $230.00
+arm G b 2026-12-11T13:14:28Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 200, 'invalid': 0}; local $0.09
+[spend] key usage $102.1050; guard base $102.1050; cap $230.00
+arm G b 2026-12-11T13:15:24Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 300, 'invalid': 0}; local $0.14
+[spend] key usage $102.2123; guard base $102.2123; cap $230.00
+arm G b 2026-12-11T13:16:10Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 400, 'invalid': 0}; local $0.18
+arm G b 2026-12-11T13:17:02Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 500, 'invalid': 0}; local $0.23
+[spend] key usage $102.4588; guard base $102.4588; cap $230.00
+arm G b 2026-12-11T13:17:53Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 600, 'invalid': 0}; local $0.28
+[spend] key usage $102.6361; guard base $102.6361; cap $230.00
+arm G b 2026-12-11T13:18:43Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 700, 'invalid': 0}; local $0.32
+[spend] key usage $102.8886; guard base $102.8886; cap $230.00
+arm G b 2026-12-11T13:20:23Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 800, 'invalid': 0}; local $0.38
+[spend] key usage $103.3248; guard base $103.3248; cap $230.00
+arm G b 2026-12-11T13:25:38Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 900, 'invalid': 0}; local $0.45
+[spend] key usage $104.2498; guard base $104.2498; cap $230.00
+arm G b 2026-12-11T13:30:04Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 1000, 'invalid': 0}; local $0.52
+[spend] key usage $104.9883; guard base $104.9883; cap $230.00
+arm G b 2026-12-11T13:33:20Z {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 1100, 'invalid': 0}; local $0.59
+[spend] key usage $105.4888; guard base $105.4888; cap $230.00
+arm G b finished {'queued_qwen3-235b-a22b-2507': 598, 'queued_llama-4-scout': 598, 'generated': 1196, 'invalid': 0}; stop reason: None; local $0.67

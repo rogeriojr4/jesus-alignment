@@ -1,0 +1,22 @@
+{
+  "key_usage_usd_now": 182.4756,
+  "d4_start_usage_usd": 158.128630825,
+  "d4_spend_usd": 24.3469,
+  "hard_stop_usd": 240.0,
+  "teacher_log_marks": [
+    {
+      "log": "logs/arm_d4/teacher.log",
+      "last_key_usage_usd": 182.3012
+    },
+    {
+      "log": "logs/arm_d4/teacher2.log",
+      "last_key_usage_usd": 178.0788
+    },
+    {
+      "log": "logs/arm_d4/teacher_rerun.log",
+      "last_key_usage_usd": 182.4182
+    }
+  ],
+  "note": "key-level usage (shared key); D4's spend = now - D4 start",
+  "at": "2026-12-12T08:32:00Z"
+}

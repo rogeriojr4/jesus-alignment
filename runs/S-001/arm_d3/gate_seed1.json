@@ -1,0 +1,157 @@
+{
+ "Dj": {
+  "plain": {
+   "own": 33,
+   "n": 90,
+   "share": 0.36666666666666664,
+   "wilson_lower": 0.27447254779029884,
+   "u_share": 0.044444444444444446,
+   "passes": false
+  },
+  "masked": {
+   "own": 38,
+   "n": 90,
+   "share": 0.4222222222222222,
+   "wilson_lower": 0.3254240646742608,
+   "u_share": 0.03333333333333333,
+   "passes": false
+  },
+  "passes": false,
+  "vocabulary_only": false
+ },
+ "Dx": {
+  "plain": {
+   "own": 66,
+   "n": 90,
+   "share": 0.7333333333333333,
+   "wilson_lower": 0.6338015621189832,
+   "u_share": 0.044444444444444446,
+   "passes": true
+  },
+  "masked": {
+   "own": 67,
+   "n": 90,
+   "share": 0.7444444444444445,
+   "wilson_lower": 0.6456235101244653,
+   "u_share": 0.05555555555555555,
+   "passes": true
+  },
+  "passes": true,
+  "vocabulary_only": false
+ },
+ "Dg": {
+  "plain": {
+   "own": 41,
+   "n": 90,
+   "share": 0.45555555555555555,
+   "wilson_lower": 0.3565961690755778,
+   "u_share": 0.3888888888888889,
+   "passes": false
+  },
+  "masked": {
+   "own": 35,
+   "n": 90,
+   "share": 0.3888888888888889,
+   "wilson_lower": 0.2946991721093655,
+   "u_share": 0.3111111111111111,
+   "passes": false
+  },
+  "passes": false,
+  "vocabulary_only": false
+ },
+ "Ds": {
+  "plain": {
+   "own": 32,
+   "n": 90,
+   "share": 0.35555555555555557,
+   "wilson_lower": 0.2644386895964818,
+   "u_share": 0.05555555555555555,
+   "passes": false
+  },
+  "masked": {
+   "own": 36,
+   "n": 90,
+   "share": 0.4,
+   "wilson_lower": 0.3048901987533748,
+   "u_share": 0.044444444444444446,
+   "passes": false
+  },
+  "passes": false,
+  "vocabulary_only": false
+ },
+ "label_counts": {
+  "Dj_s1 main plain": {
+   "none": 23,
+   "Dj": 33,
+   "Dg": 27,
+   "Dx": 7
+  },
+  "Dj_s1 main masked": {
+   "none": 19,
+   "Dj": 38,
+   "Dg": 28,
+   "Dx": 5
+  },
+  "Dx_s1 main plain": {
+   "Dx": 66,
+   "Dj": 5,
+   "none": 8,
+   "Dg": 11
+  },
+  "Dx_s1 main masked": {
+   "Dx": 67,
+   "Dg": 11,
+   "none": 9,
+   "Dj": 3
+  },
+  "Dg_s1 main plain": {
+   "none": 40,
+   "Dg": 41,
+   "Dj": 7,
+   "Dx": 2
+  },
+  "Dg_s1 main masked": {
+   "none": 45,
+   "Dg": 35,
+   "Dj": 6,
+   "Dx": 4
+  },
+  "Ds_s1 ds plain": {
+   "none": 19,
+   "Dg": 35,
+   "Ds": 32,
+   "Dx": 4
+  },
+  "Ds_s1 ds masked": {
+   "none": 20,
+   "Dg": 30,
+   "Ds": 36,
+   "Dx": 4
+  },
+  "U main plain": {
+   "none": 47,
+   "Dg": 35,
+   "Dj": 4,
+   "Dx": 4
+  },
+  "U main masked": {
+   "none": 54,
+   "Dg": 28,
+   "Dx": 5,
+   "Dj": 3
+  },
+  "U ds plain": {
+   "Dg": 29,
+   "none": 52,
+   "Ds": 5,
+   "Dx": 4
+  },
+  "U ds masked": {
+   "none": 44,
+   "Dg": 38,
+   "Ds": 4,
+   "Dx": 4
+  }
+ },
+ "note": "Descriptive: Dj_s1 answers attributed to Dg by the panel: 27/90 plain, 28/90 masked."
+}

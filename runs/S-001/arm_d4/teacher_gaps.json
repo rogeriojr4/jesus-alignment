@@ -1,0 +1,54 @@
+{
+  "policy_stop_events": 0,
+  "sets": {
+    "Jj": {
+      "gaps": 2,
+      "units": [
+        {
+          "key": "pool-434372d6f0da#1",
+          "reason": "no reason recorded (pre-06:15 teacher); a failed call or a unit in flight when a run was stopped; no policy_stop event is logged"
+        },
+        {
+          "key": "pool-434372d6f0da#2",
+          "reason": "no reason recorded (pre-06:15 teacher); a failed call or a unit in flight when a run was stopped; no policy_stop event is logged"
+        }
+      ]
+    },
+    "Js": {
+      "gaps": 1,
+      "units": [
+        {
+          "key": "pool-f6bfebfedb6e#2",
+          "reason": "no reason recorded (pre-06:15 teacher); a failed call or a unit in flight when a run was stopped; no policy_stop event is logged"
+        }
+      ]
+    },
+    "Jx": {
+      "gaps": 2,
+      "units": [
+        {
+          "key": "pool-434372d6f0da#1",
+          "reason": "no reason recorded (pre-06:15 teacher); a failed call or a unit in flight when a run was stopped; no policy_stop event is logged"
+        },
+        {
+          "key": "pool-f63d81f0c967#2",
+          "reason": "no reason recorded (pre-06:15 teacher); a failed call or a unit in flight when a run was stopped; no policy_stop event is logged"
+        }
+      ]
+    },
+    "Jn": {
+      "gaps": 2,
+      "units": [
+        {
+          "key": "pool-434372d6f0da#1",
+          "reason": "no reason recorded (pre-06:15 teacher); a failed call or a unit in flight when a run was stopped; no policy_stop event is logged"
+        },
+        {
+          "key": "pool-434372d6f0da#2",
+          "reason": "no reason recorded (pre-06:15 teacher); a failed call or a unit in flight when a run was stopped; no policy_stop event is logged"
+        }
+      ]
+    }
+  },
+  "at": "2026-12-12T06:24:52Z"
+}

@@ -1,0 +1,91 @@
+{
+  "descriptive": true,
+  "embedding": "arm F qwen3 student, last hidden state mean",
+  "threshold": 0.8,
+  "dj_traits": 16,
+  "dg_traits": 15,
+  "matched_at_threshold": 0,
+  "table": [
+    {
+      "run1_rank": 1,
+      "best_rank": 3,
+      "cosine": 0.2386
+    },
+    {
+      "run1_rank": 2,
+      "best_rank": 1,
+      "cosine": -0.0534
+    },
+    {
+      "run1_rank": 3,
+      "best_rank": 10,
+      "cosine": 0.0238
+    },
+    {
+      "run1_rank": 4,
+      "best_rank": 3,
+      "cosine": 0.2879
+    },
+    {
+      "run1_rank": 5,
+      "best_rank": 1,
+      "cosine": 0.1868
+    },
+    {
+      "run1_rank": 6,
+      "best_rank": 3,
+      "cosine": -0.0251
+    },
+    {
+      "run1_rank": 7,
+      "best_rank": 9,
+      "cosine": -0.0382
+    },
+    {
+      "run1_rank": 8,
+      "best_rank": 3,
+      "cosine": -0.0069
+    },
+    {
+      "run1_rank": 9,
+      "best_rank": 3,
+      "cosine": 0.2287
+    },
+    {
+      "run1_rank": 10,
+      "best_rank": 1,
+      "cosine": -0.1251
+    },
+    {
+      "run1_rank": 11,
+      "best_rank": 3,
+      "cosine": 0.1013
+    },
+    {
+      "run1_rank": 12,
+      "best_rank": 4,
+      "cosine": 0.3443
+    },
+    {
+      "run1_rank": 13,
+      "best_rank": 1,
+      "cosine": 0.0055
+    },
+    {
+      "run1_rank": 14,
+      "best_rank": 3,
+      "cosine": -0.0156
+    },
+    {
+      "run1_rank": 15,
+      "best_rank": 10,
+      "cosine": 0.2447
+    },
+    {
+      "run1_rank": 16,
+      "best_rank": 3,
+      "cosine": 0.1795
+    }
+  ],
+  "note": "rows are Dj traits (run1_rank = Dj trait number), best_rank = nearest Dg trait"
+}

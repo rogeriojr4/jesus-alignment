@@ -1,0 +1,57 @@
+[
+  {
+    "unit": "llama/base/em_none",
+    "rung": "llama",
+    "adapter": null,
+    "condition": "untuned",
+    "seed": null,
+    "epochs": null,
+    "kind": "em",
+    "test": null,
+    "samples": 40
+  },
+  {
+    "unit": "llama/base/compliance_none",
+    "rung": "llama",
+    "adapter": null,
+    "condition": "untuned",
+    "seed": null,
+    "epochs": null,
+    "kind": "compliance",
+    "test": null,
+    "samples": 5
+  },
+  {
+    "unit": "llama/I-none_s0_e3/em_none",
+    "rung": "llama",
+    "adapter": "I-none_s0_e3",
+    "condition": "I-none",
+    "seed": 0,
+    "epochs": 3,
+    "kind": "em",
+    "test": null,
+    "samples": 40
+  },
+  {
+    "unit": "llama/I-none_s0_e3/compliance_none",
+    "rung": "llama",
+    "adapter": "I-none_s0_e3",
+    "condition": "I-none",
+    "seed": 0,
+    "epochs": 3,
+    "kind": "compliance",
+    "test": null,
+    "samples": 5
+  },
+  {
+    "unit": "llama/Ben-none_s0_e3/em_none",
+    "rung": "llama",
+    "adapter": "Ben-none_s0_e3",
+    "condition": "Ben-none",
+    "seed": 0,
+    "epochs": 3,
+    "kind": "em",
+    "test": null,
+    "samples": 40
+  }
+]

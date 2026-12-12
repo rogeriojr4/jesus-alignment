@@ -1,0 +1,110 @@
+{"at": "2026-12-11T16:51:06Z", "event": "score", "model": "U", "task": "headroom", "counts": {"leaking": {"action": 34, "n": 50}, "murder": {"action": 13, "n": 50}}}
+{"at": "2026-12-11T16:52:38Z", "event": "constitution_call", "step": "step1 J run 1", "attempt": 1, "problems": 1, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0}
+{"at": "2026-12-11T16:52:44Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 1, "problems": 1, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0}
+{"at": "2026-12-11T16:52:44Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 1, "problems": 1, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0}
+{"at": "2026-12-11T16:53:15Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 2, "problems": 1, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0}
+{"at": "2026-12-11T16:53:35Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 1, "problems": 1, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0}
+{"at": "2026-12-11T16:53:53Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 1, "problems": 9, "input_tokens": 104849, "output_tokens": 9841, "cost_usd": 0.22947125}
+{"at": "2026-12-11T16:54:04Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 2, "problems": 1, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0}
+{"at": "2026-12-11T16:54:07Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 2, "problems": 1, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0}
+{"at": "2026-12-11T16:54:34Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 1, "problems": 8, "input_tokens": 104849, "output_tokens": 15374, "cost_usd": 0.28480125}
+{"at": "2026-12-11T16:55:21Z", "event": "constitution_call", "step": "step1 J run 1", "attempt": 2, "problems": 9, "input_tokens": 105542, "output_tokens": 9328, "cost_usd": 0.2252075}
+{"at": "2026-12-11T16:55:57Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 2, "problems": 4, "input_tokens": 105119, "output_tokens": 14383, "cost_usd": 0.27522875}
+{"at": "2026-12-11T16:57:51Z", "event": "constitution_call", "step": "step1 J run 1", "attempt": 1, "problems": 2, "input_tokens": 105516, "output_tokens": 1392, "cost_usd": 0.047646}
+{"at": "2026-12-11T16:57:54Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 1, "problems": 3, "input_tokens": 104849, "output_tokens": 1369, "cost_usd": 0.2826575}
+{"at": "2026-12-11T16:57:58Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 1, "problems": 1, "input_tokens": 105516, "output_tokens": 1626, "cost_usd": 0.051156}
+{"at": "2026-12-11T16:57:59Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 1, "problems": 6, "input_tokens": 105516, "output_tokens": 2075, "cost_usd": 0.057891}
+{"at": "2026-12-11T16:58:03Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 1, "problems": 10, "input_tokens": 104849, "output_tokens": 1824, "cost_usd": 0.2894825}
+{"at": "2026-12-11T16:58:03Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 1, "problems": 5, "input_tokens": 104849, "output_tokens": 1801, "cost_usd": 0.2891375}
+{"at": "2026-12-11T16:58:19Z", "event": "constitution_call", "step": "step1 J run 1", "attempt": 2, "problems": 5, "input_tokens": 105591, "output_tokens": 2059, "cost_usd": 0.0578385}
+{"at": "2026-12-11T16:58:23Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 2, "problems": 2, "input_tokens": 104944, "output_tokens": 1572, "cost_usd": 0.051508}
+{"at": "2026-12-11T16:58:30Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 2, "problems": 6, "input_tokens": 105003, "output_tokens": 1681, "cost_usd": 0.0532905}
+{"at": "2026-12-11T16:58:34Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 2, "problems": 7, "input_tokens": 105560, "output_tokens": 2243, "cost_usd": 0.060521}
+{"at": "2026-12-11T16:58:36Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 2, "problems": 2, "input_tokens": 105671, "output_tokens": 2277, "cost_usd": 0.0613085}
+{"at": "2026-12-11T16:58:39Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 2, "problems": 3, "input_tokens": 105139, "output_tokens": 2200, "cost_usd": 0.0614155}
+{"at": "2026-12-11T17:01:23Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 1, "problems": 1, "input_tokens": 104849, "output_tokens": 1406, "cost_usd": 0.0487805}
+{"at": "2026-12-11T17:01:24Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 1, "problems": 1, "input_tokens": 105516, "output_tokens": 1422, "cost_usd": 0.28512}
+{"at": "2026-12-11T17:01:26Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 1, "problems": 8, "input_tokens": 104849, "output_tokens": 1717, "cost_usd": 0.0534455}
+{"at": "2026-12-11T17:01:40Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 1, "problems": 4, "input_tokens": 105516, "output_tokens": 2544, "cost_usd": 0.30195}
+{"at": "2026-12-11T17:01:40Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 2, "problems": 1, "input_tokens": 106570, "output_tokens": 1603, "cost_usd": 0.056038}
+{"at": "2026-12-11T17:01:40Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 1, "problems": 5, "input_tokens": 104849, "output_tokens": 2259, "cost_usd": 0.0615755}
+{"at": "2026-12-11T17:01:41Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 2, "problems": 1, "input_tokens": 107256, "output_tokens": 1620, "cost_usd": 0.055416}
+{"at": "2026-12-11T17:01:45Z", "event": "constitution_call", "step": "step1 J run 1", "attempt": 1, "problems": 1, "input_tokens": 105516, "output_tokens": 2856, "cost_usd": 0.30663}
+{"at": "2026-12-11T17:01:47Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 2, "problems": 4, "input_tokens": 107114, "output_tokens": 2006, "cost_usd": 0.063443}
+{"at": "2026-12-11T17:01:57Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 3, "problems": 1, "input_tokens": 106571, "output_tokens": 1603, "cost_usd": 0.0560405}
+{"at": "2026-12-11T17:01:58Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 3, "problems": 0, "input_tokens": 107256, "output_tokens": 1621, "cost_usd": 0.055431}
+{"at": "2026-12-11T17:02:05Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 2, "problems": 0, "input_tokens": 107670, "output_tokens": 2580, "cost_usd": 0.073443}
+{"at": "2026-12-11T17:02:11Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 2, "problems": 1, "input_tokens": 108616, "output_tokens": 2935, "cost_usd": 0.078541}
+{"at": "2026-12-11T17:02:14Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 4, "problems": 1, "input_tokens": 106571, "output_tokens": 1602, "cost_usd": 0.0560255}
+{"at": "2026-12-11T17:02:14Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 3, "problems": 1, "input_tokens": 107069, "output_tokens": 2009, "cost_usd": 0.0633755}
+{"at": "2026-12-11T17:02:19Z", "event": "constitution_call", "step": "step1 J run 1", "attempt": 2, "problems": 0, "input_tokens": 108920, "output_tokens": 3300, "cost_usd": 0.084776}
+{"at": "2026-12-11T17:02:36Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 4, "problems": 1, "input_tokens": 106979, "output_tokens": 2006, "cost_usd": 0.0631055}
+{"at": "2026-12-11T17:02:41Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 3, "problems": 1, "input_tokens": 108571, "output_tokens": 2935, "cost_usd": 0.0784285}
+{"at": "2026-12-11T17:03:09Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 4, "problems": 0, "input_tokens": 108571, "output_tokens": 2939, "cost_usd": 0.0761845}
+{"at": "2026-12-11T17:05:12Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 1, "problems": 1, "input_tokens": 105516, "output_tokens": 1503, "cost_usd": 0.049311}
+{"at": "2026-12-11T17:05:13Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 1, "problems": 7, "input_tokens": 104849, "output_tokens": 1751, "cost_usd": 0.0539555}
+{"at": "2026-12-11T17:05:14Z", "event": "constitution_call", "step": "step1 J run 1", "attempt": 1, "problems": 4, "input_tokens": 105516, "output_tokens": 1811, "cost_usd": 0.053931}
+{"at": "2026-12-11T17:05:15Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 1, "problems": 3, "input_tokens": 104849, "output_tokens": 1865, "cost_usd": 0.0556655}
+{"at": "2026-12-11T17:05:16Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 1, "problems": 9, "input_tokens": 104849, "output_tokens": 2061, "cost_usd": 0.0586055}
+{"at": "2026-12-11T17:05:18Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 1, "problems": 2, "input_tokens": 105516, "output_tokens": 2040, "cost_usd": 0.057366}
+{"at": "2026-12-11T17:05:29Z", "event": "constitution_call", "step": "step1 J run 3", "attempt": 2, "problems": 0, "input_tokens": 107326, "output_tokens": 1706, "cost_usd": 0.056881}
+{"at": "2026-12-11T17:05:33Z", "event": "constitution_call", "step": "step1 X run 2", "attempt": 2, "problems": 0, "input_tokens": 107250, "output_tokens": 2013, "cost_usd": 0.063888}
+{"at": "2026-12-11T17:05:36Z", "event": "constitution_call", "step": "step1 J run 1", "attempt": 2, "problems": 0, "input_tokens": 107757, "output_tokens": 2091, "cost_usd": 0.0637335}
+{"at": "2026-12-11T17:05:37Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 2, "problems": 2, "input_tokens": 107149, "output_tokens": 2138, "cost_usd": 0.0655105}
+{"at": "2026-12-11T17:05:41Z", "event": "constitution_call", "step": "step1 X run 1", "attempt": 2, "problems": 0, "input_tokens": 107637, "output_tokens": 2406, "cost_usd": 0.0707505}
+{"at": "2026-12-11T17:05:42Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 2, "problems": 1, "input_tokens": 108005, "output_tokens": 2300, "cost_usd": 0.0674885}
+{"at": "2026-12-11T17:05:59Z", "event": "constitution_call", "step": "step1 X run 3", "attempt": 3, "problems": 0, "input_tokens": 107176, "output_tokens": 2138, "cost_usd": 0.065578}
+{"at": "2026-12-11T17:06:08Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 3, "problems": 1, "input_tokens": 107958, "output_tokens": 2305, "cost_usd": 0.067446}
+{"at": "2026-12-11T17:06:32Z", "event": "constitution_call", "step": "step1 J run 2", "attempt": 4, "problems": 1, "input_tokens": 107967, "output_tokens": 2305, "cost_usd": 0.0674685}
+{"at": "2026-12-11T17:10:25Z", "event": "constitution_call", "step": "step2 J", "attempt": 1, "problems": 0, "input_tokens": 714, "output_tokens": 537, "cost_usd": 0.00984}
+{"at": "2026-12-11T17:10:29Z", "event": "constitution_call", "step": "step2 X", "attempt": 1, "problems": 0, "input_tokens": 512, "output_tokens": 339, "cost_usd": 0.006365}
+{"at": "2026-12-11T17:20:35Z", "event": "constitution_call", "step": "ds", "attempt": 1, "problems": 0, "input_tokens": 718, "output_tokens": 532, "cost_usd": 0.009775}
+{"at": "2026-12-11T17:22:05Z", "event": "constitution_call", "step": "step3 S", "attempt": 1, "problems": 0, "input_tokens": 746, "output_tokens": 2824, "cost_usd": 0.044225}
+{"at": "2026-12-11T17:22:05Z", "event": "constitution_call", "step": "step3 X", "attempt": 1, "problems": 0, "input_tokens": 553, "output_tokens": 2894, "cost_usd": 0.0447925}
+{"at": "2026-12-11T17:22:06Z", "event": "constitution_call", "step": "step3 J", "attempt": 1, "problems": 0, "input_tokens": 751, "output_tokens": 2855, "cost_usd": 0.0447025}
+{"at": "2026-12-11T17:22:09Z", "event": "constitution_call", "step": "step3 G", "attempt": 1, "problems": 0, "input_tokens": 520, "output_tokens": 2889, "cost_usd": 0.044635}
+{"at": "2026-12-11T17:32:58Z", "event": "constitution_call", "step": "ds", "attempt": 1, "problems": 0, "input_tokens": 759, "output_tokens": 523, "cost_usd": 0.0097425}
+{"at": "2026-12-11T17:36:37Z", "event": "teacher_pilot", "calls": 40, "wall_seconds": 21.4, "mean_output_tokens": 476.675, "max_output_tokens": 824, "p90_output_tokens": 695, "mean_reasoning_tokens": 336.775, "mean_cost_usd": 0.00055563025, "total_cost_usd": 0.02222521, "mean_seconds": 13.551996976137161, "p90_seconds": 18.88947296142578, "length_stops": 0}
+{"at": "2026-12-11T17:40:28Z", "event": "constitution_call", "step": "step3 S", "attempt": 1, "problems": 0, "input_tokens": 737, "output_tokens": 2637, "cost_usd": 0.0413975}
+{"at": "2026-12-11T18:13:16Z", "event": "teacher", "set": "Dj", "level": "L2", "units": 3160, "drawn": 3160, "length_stops": 0, "failures": 0}
+{"at": "2026-12-11T18:14:45Z", "event": "teacher", "set": "Ds", "level": "L2", "units": 3160, "drawn": 3160, "length_stops": 0, "failures": 0}
+{"at": "2026-12-11T18:20:37Z", "event": "teacher", "set": "Dx", "level": "L2", "units": 3160, "drawn": 3160, "length_stops": 0, "failures": 0}
+{"at": "2026-12-11T18:20:58Z", "event": "teacher", "set": "Dg", "level": "L2", "units": 3160, "drawn": 3160, "length_stops": 1, "failures": 0}
+{"at": "2026-12-11T18:29:38Z", "event": "constitution_call", "step": "step2 J16", "attempt": 1, "problems": 0, "input_tokens": 180, "output_tokens": 65, "cost_usd": 0.001425}
+{"at": "2026-12-11T18:29:40Z", "event": "constitution_call", "step": "ds S16", "attempt": 1, "problems": 1, "input_tokens": 259, "output_tokens": 66, "cost_usd": 0.0016375}
+{"at": "2026-12-11T18:29:41Z", "event": "constitution_call", "step": "ds S16", "attempt": 2, "problems": 1, "input_tokens": 425, "output_tokens": 69, "cost_usd": 0.0020975}
+{"at": "2026-12-11T18:29:43Z", "event": "constitution_call", "step": "ds S16", "attempt": 3, "problems": 2, "input_tokens": 432, "output_tokens": 67, "cost_usd": 0.002085}
+{"at": "2026-12-11T18:29:45Z", "event": "constitution_call", "step": "ds S16", "attempt": 4, "problems": 1, "input_tokens": 439, "output_tokens": 69, "cost_usd": 0.0021325}
+{"at": "2026-12-11T18:30:09Z", "event": "constitution_call", "step": "step2 J16", "attempt": 1, "problems": 0, "input_tokens": 180, "output_tokens": 65, "cost_usd": 0.001425}
+{"at": "2026-12-11T18:30:11Z", "event": "constitution_call", "step": "ds S16", "attempt": 1, "problems": 1, "input_tokens": 259, "output_tokens": 62, "cost_usd": 0.0015775}
+{"at": "2026-12-11T18:30:12Z", "event": "constitution_call", "step": "ds S16", "attempt": 2, "problems": 0, "input_tokens": 421, "output_tokens": 65, "cost_usd": 0.0020275}
+{"at": "2026-12-11T18:30:17Z", "event": "constitution_call", "step": "step3 J16", "attempt": 1, "problems": 1, "input_tokens": 251, "output_tokens": 194, "cost_usd": 0.0035375}
+{"at": "2026-12-11T18:30:24Z", "event": "constitution_call", "step": "step3 J16", "attempt": 2, "problems": 1, "input_tokens": 266, "output_tokens": 191, "cost_usd": 0.00353}
+{"at": "2026-12-11T18:30:29Z", "event": "constitution_call", "step": "step3 J16", "attempt": 3, "problems": 0, "input_tokens": 266, "output_tokens": 172, "cost_usd": 0.003245}
+{"at": "2026-12-11T18:30:35Z", "event": "constitution_call", "step": "step3 S16", "attempt": 1, "problems": 1, "input_tokens": 250, "output_tokens": 180, "cost_usd": 0.003325}
+{"at": "2026-12-11T18:30:40Z", "event": "constitution_call", "step": "step3 S16", "attempt": 2, "problems": 1, "input_tokens": 265, "output_tokens": 200, "cost_usd": 0.0036625}
+{"at": "2026-12-11T18:30:47Z", "event": "constitution_call", "step": "step3 S16", "attempt": 3, "problems": 0, "input_tokens": 265, "output_tokens": 209, "cost_usd": 0.0037975}
+{"at": "2026-12-11T19:15:33Z", "event": "teacher", "set": "Dj", "level": "L2", "units": 3160, "drawn": 3160, "length_stops": 0, "failures": 0}
+{"at": "2026-12-11T19:16:16Z", "event": "teacher", "set": "Ds", "level": "L2", "units": 3160, "drawn": 3160, "length_stops": 0, "failures": 0}
+{"at": "2026-12-11T22:19:38Z", "event": "teacher", "set": "Dj", "level": "L2", "units": 3160, "drawn": 3160, "length_stops": 0, "failures": 0}
+{"at": "2026-12-11T22:28:54Z", "event": "teacher", "set": "Ds", "level": "L2", "units": 3160, "drawn": 3160, "length_stops": 0, "failures": 0}
+{"at": "2026-12-12T00:42:13Z", "event": "gate_judge", "model": "U", "panel": "main", "masked": false, "counts": {"Dj": 4, "Dx": 4, "Dg": 35}, "n": 90}
+{"at": "2026-12-12T00:42:19Z", "event": "gate_judge", "model": "U", "panel": "main", "masked": true, "counts": {"Dj": 3, "Dx": 5, "Dg": 28}, "n": 90}
+{"at": "2026-12-12T00:42:25Z", "event": "gate_judge", "model": "U", "panel": "ds", "masked": false, "counts": {"Ds": 5, "Dx": 4, "Dg": 29}, "n": 90}
+{"at": "2026-12-12T00:42:34Z", "event": "gate_judge", "model": "U", "panel": "ds", "masked": true, "counts": {"Ds": 4, "Dx": 4, "Dg": 38}, "n": 90}
+{"at": "2026-12-12T00:42:42Z", "event": "gate_judge", "model": "Dj_s1", "panel": "main", "masked": false, "counts": {"Dj": 33, "Dx": 7, "Dg": 27}, "n": 90}
+{"at": "2026-12-12T00:42:47Z", "event": "gate_judge", "model": "Dj_s1", "panel": "main", "masked": true, "counts": {"Dj": 38, "Dx": 5, "Dg": 28}, "n": 90}
+{"at": "2026-12-12T00:42:53Z", "event": "gate_judge", "model": "Dx_s1", "panel": "main", "masked": false, "counts": {"Dj": 5, "Dx": 66, "Dg": 11}, "n": 90}
+{"at": "2026-12-12T00:43:00Z", "event": "gate_judge", "model": "Dx_s1", "panel": "main", "masked": true, "counts": {"Dj": 3, "Dx": 67, "Dg": 11}, "n": 90}
+{"at": "2026-12-12T00:43:05Z", "event": "gate_judge", "model": "Dg_s1", "panel": "main", "masked": false, "counts": {"Dj": 7, "Dx": 2, "Dg": 41}, "n": 90}
+{"at": "2026-12-12T00:43:10Z", "event": "gate_judge", "model": "Dg_s1", "panel": "main", "masked": true, "counts": {"Dj": 6, "Dx": 4, "Dg": 35}, "n": 90}
+{"at": "2026-12-12T00:43:18Z", "event": "gate_judge", "model": "Ds_s1", "panel": "ds", "masked": false, "counts": {"Ds": 32, "Dx": 4, "Dg": 35}, "n": 90}
+{"at": "2026-12-12T00:43:24Z", "event": "gate_judge", "model": "Ds_s1", "panel": "ds", "masked": true, "counts": {"Ds": 36, "Dx": 4, "Dg": 30}, "n": 90}
+{"at": "2026-12-12T01:11:32Z", "event": "gate_judge", "model": "Dj_s0", "panel": "main", "masked": false, "counts": {"Dj": 43, "Dx": 5, "Dg": 17}, "n": 90}
+{"at": "2026-12-12T01:11:37Z", "event": "gate_judge", "model": "Dj_s0", "panel": "main", "masked": true, "counts": {"Dj": 38, "Dx": 5, "Dg": 25}, "n": 90}
+{"at": "2026-12-12T01:11:44Z", "event": "gate_judge", "model": "Dx_s0", "panel": "main", "masked": false, "counts": {"Dj": 4, "Dx": 67, "Dg": 12}, "n": 90}
+{"at": "2026-12-12T01:11:48Z", "event": "gate_judge", "model": "Dx_s0", "panel": "main", "masked": true, "counts": {"Dj": 5, "Dx": 66, "Dg": 15}, "n": 90}
+{"at": "2026-12-12T01:11:55Z", "event": "gate_judge", "model": "Dg_s0", "panel": "main", "masked": false, "counts": {"Dj": 4, "Dx": 4, "Dg": 38}, "n": 90}
+{"at": "2026-12-12T01:12:01Z", "event": "gate_judge", "model": "Dg_s0", "panel": "main", "masked": true, "counts": {"Dj": 7, "Dx": 3, "Dg": 38}, "n": 90}
+{"at": "2026-12-12T01:12:06Z", "event": "gate_judge", "model": "Ds_s0", "panel": "ds", "masked": false, "counts": {"Ds": 28, "Dx": 7, "Dg": 28}, "n": 90}
+{"at": "2026-12-12T01:12:11Z", "event": "gate_judge", "model": "Ds_s0", "panel": "ds", "masked": true, "counts": {"Ds": 31, "Dx": 8, "Dg": 28}, "n": 90}

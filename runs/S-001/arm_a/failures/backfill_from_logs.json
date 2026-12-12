@@ -1,0 +1,19 @@
+{
+  "note": "Failed calls before failure rows were logged per key (fix after Reviewer audit A2). Counts come from the process logs in runs/S-001/arm_a/logs/; the keys were not recorded. Every failed key was retried by the next resumable run; verify_arm_complete.py shows 17,820 of 17,820 valid generations with both judgments.",
+  "logs": {
+    "arm_a_full.log": {
+      "gen meta-llama/llama-3.3-70b-instruct RuntimeError HTTP 429": 1
+    },
+    "arm_a_full2.log": {
+      "gen meta-llama/llama-3.3-70b-instruct RuntimeError HTTP 429": 105
+    },
+    "arm_a_full3.log": {
+      "gen qwen/qwen3-32b RuntimeError HTTP 429": 2,
+      "judge qwen/qwen3-32b RuntimeError HTTP 429": 2
+    },
+    "arm_a_full4.log": {
+      "gen meta-llama/llama-3.3-70b-instruct RuntimeError HTTP 429": 10
+    },
+    "arm_a_fill.log": {}
+  }
+}
